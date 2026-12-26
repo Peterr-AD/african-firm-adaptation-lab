@@ -61,8 +61,11 @@ LINKS = (f"[Website]({address('website')}) | [Paper]({paper('paper')}) | "
 
 def start(title: str, intro: str) -> None:
     c = theme.now()
-    # White on the light blue of the dark theme is too pale
-    button = f'button[kind="primary"], button[kind="primary"] p {{color: {c.page};}}\n' if c.dark else ""
+    # White on the light blue of the dark theme is too pale. Dark text needs that light blue
+    # under the mouse too, where Streamlit would take a darker one
+    blue = st.get_option("theme.dark.primaryColor")
+    button = (f'button[kind="primary"], button[kind="primary"] p {{color: {c.page};}}\n'
+              f'button[kind="primary"]:hover {{background-color: {blue}; border-color: {blue};}}\n') if c.dark else ""
     st.html(STYLE.format(link=c.link, muted=c.muted, clear=c.clear, button=button))
     st.html(f'<div class="project">{PROJECT}</div>')
     st.title(title)

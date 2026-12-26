@@ -45,7 +45,7 @@ def show_prediction(tool: int, setting: dict) -> tuple[dict, object]:
 def show_fresh(tool: int, setting: dict, result: dict, lost) -> None:
     from src.dashboard.fresh_check import fresh_check
     st.markdown("**Do you trust the prediction?** Run the real model on this exact setting, with "
-                "new random numbers. It takes up to about 10 seconds.")
+                "new random numbers. It can take up to half a minute.")
     slot = f"fresh_{tool}"
     if st.button("Check this with a fresh simulation", key=f"check_{tool}", type="primary"):
         with st.spinner("Simulating new firms"):

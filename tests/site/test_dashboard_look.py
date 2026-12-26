@@ -73,6 +73,20 @@ def test_layout_and_contrast(chromium, dashboard, name, width, scheme):
     page.context.close()
 
 
+@pytest.mark.parametrize("scheme", ("light", "dark"))
+def test_the_button_can_be_read_under_the_mouse(chromium, dashboard, scheme):
+    page = pictures.open_page(chromium, dashboard, "test_a_firm", 1312, scheme)
+    button = page.get_by_role("button", name="Check this with a fresh simulation")
+    for step in (button.scroll_into_view_if_needed, button.hover, page.mouse.down):
+        step()
+        page.wait_for_timeout(400)                                                       # the color changes slowly
+        text, ground = (look._color(c)[0] for c in button.evaluate(
+            "(e) => [getComputedStyle(e.querySelector('p')).color, getComputedStyle(e).backgroundColor]"))
+        low, high = sorted((float(look._light(text)), float(look._light(ground))))
+        assert (high + 0.05) / (low + 0.05) > 4.5, (step, text, ground)
+    page.context.close()
+
+
 def test_a_visitor_can_switch_between_light_and_dark(chromium, dashboard):
     from components import theme
     page = pictures.open_page(chromium, dashboard, "", 1312, "light")
