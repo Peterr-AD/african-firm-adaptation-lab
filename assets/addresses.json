@@ -3,11 +3,11 @@
   "website": {
     "address": "https://peterr-ad.github.io/african-firm-adaptation-lab/",
     "local": "http://localhost:8000/",
-    "online": false
+    "online": true
   },
   "dashboard": {
-    "address": "",
+    "address": "https://african-firm-adaptation-lab.streamlit.app/",
     "local": "http://localhost:8501/",
-    "online": false
+    "online": true
   }
 }

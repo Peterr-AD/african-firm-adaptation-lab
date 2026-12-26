@@ -6,9 +6,10 @@ office, its units, a manager or an AI?**
 ![A city of 4,096 towers, one for each way to run a simulated company](site/preview.png)
 
 - **The website** explains the findings in plain words, with a small game and a simulation that runs in
-  the browser: <!-- address of the website -->*not online yet*<!-- end -->
-- **The dashboard** has every design, setting and table:
-  <!-- address of the dashboard -->*not online yet*<!-- end -->
+  the browser: <!-- address of the website -->[Open the website](https://peterr-ad.github.io/african-firm-adaptation-lab/)<!-- end -->
+- **The dashboard** has every design,
+  setting and table: <!-- address of the dashboard -->[Open the full research dashboard](https://african-firm-adaptation-lab.streamlit.app/)<!-- end -->.
+  It sleeps when nobody visits, so it may need a minute to start.
 - **Read:** the [paper](reports/paper.pdf) · the [two-page summary](reports/summary.pdf) ·
   the [technical report](reports/technical_report.md) with every result
 

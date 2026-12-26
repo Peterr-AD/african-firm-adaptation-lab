@@ -1,5 +1,4 @@
-"""The README, the workflow for GitHub Pages and the addresses,
-ready but not switched on."""
+"""The README, the workflow for GitHub Pages and the addresses."""
 
 import json
 import re
@@ -25,6 +24,13 @@ def test_the_readme_has_the_addresses_that_are_online_and_no_placeholder_for_the
     full = addresses.fill(README, online())
     assert "not online yet" not in full and "](https://a.example/lab/)" in full and "](https://b.example)" in full
     assert addresses.fill(full, A) == README
+
+
+def test_github_formats_every_line_with_an_address():
+    """A line that starts with a comment is shown as it is typed, and its link cannot be clicked."""
+    assert [line for line in README.splitlines() if line.lstrip(" -*").startswith("<!--")] == []
+    for name in ("website", "dashboard"):
+        assert re.search(rf"^.*\w.*<!-- address of the {name} -->", README, re.M)
 
 
 def test_an_address_cannot_be_forgotten():

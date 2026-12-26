@@ -239,7 +239,7 @@ def main() -> None:
     ask.add_argument("--port", type=int, default=8000)
     ask.add_argument("--games", action="store_true", help="play the game again and write its table")
     ask.add_argument("--as-if-online", action="store_true",
-                     help="with the card of the dashboard, before the dashboard is online")
+                     help="with the card of the dashboard, also if the dashboard is not online")
     chosen = ask.parse_args()
     if chosen.games:
         GAME_TABLE.write_text(play_games(), encoding="utf-8", newline="\n")

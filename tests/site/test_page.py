@@ -308,7 +308,7 @@ def test_links_work_in_a_subfolder(chromium, site):
         if written.startswith("#"):
             assert page.locator(written).count() == 1, written
         elif not full.startswith(site):
-            assert full in (a["repository"], a["website"]["address"]), full
+            assert full in (a["repository"], a["website"]["address"], a["dashboard"]["address"]), full
         else:
             assert page.request.get(full).status == 200, full
     for name in PDFS:

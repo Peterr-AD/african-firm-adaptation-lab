@@ -44,13 +44,13 @@ SWITCH = st.components.v2.component(
 
 
 def address(of: str) -> str:
-    """Where the website is: online, or on this computer until it is online."""
+    """Where the website is: online, or on this computer if it is not online."""
     here = ADDRESSES[of]
     return here["address"] if here["online"] else here["local"]
 
 
 def paper(name: str) -> str:
-    """The PDF of the website opens at once; until then the one in the repository."""
+    """The PDF of the website, which opens at once, or the one in the repository."""
     return (f"{address('website')}{name}.pdf" if ADDRESSES["website"]["online"]
             else f"{REPO}/blob/main/reports/{name}.pdf")
 

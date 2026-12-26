@@ -424,7 +424,7 @@ Two questions remain for the model. Do the results on units and on AI hold when 
 
 ## Data and code
 
-Code, experiment plans, tables and a technical report with all results are in the project repository, https://github.com/Peterr-AD/african-firm-adaptation-lab. The figures and numbers of this paper are rebuilt from the saved tables by script.
+Code, experiment plans, tables and a technical report with all results are in the project repository, https://github.com/Peterr-AD/african-firm-adaptation-lab. A website, https://peterr-ad.github.io/african-firm-adaptation-lab/, explains the findings in plain words and links to a dashboard with the detailed results. The figures and numbers of this paper are rebuilt from the saved tables by script.
 
 ## Statement on the use of AI tools
 

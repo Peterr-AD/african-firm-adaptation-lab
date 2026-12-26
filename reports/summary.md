@@ -43,6 +43,6 @@ Some results point the other way. In six data sets an AI alone was more accurate
 
 ## Read more
 
-The paper (`reports/paper.md`) gives the model, all tests and the references. The technical report (`reports/technical_report.md`) is the full record. Code and data: https://github.com/Peterr-AD/african-firm-adaptation-lab
+The paper (`reports/paper.md`) gives the model, all tests and the references. The technical report (`reports/technical_report.md`) is the full record. Code and data: https://github.com/Peterr-AD/african-firm-adaptation-lab. Website: https://peterr-ad.github.io/african-firm-adaptation-lab/
 
 *The code, the plans, the runs and the drafts were produced with Claude (Anthropic) under the author's direction. The paper says how the results were checked.*
