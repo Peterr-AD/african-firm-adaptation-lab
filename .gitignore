@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data: keep structure and docs, not large raw files
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/worldbank/
+!data/raw/data360/
+data/processed/*
+!data/processed/.gitkeep
+!data/processed/*.csv
+!data/processed/ml_hyperparameters.json
+!data/processed/ml_hyperparameters_v2.json
+
+# Outputs: keep structure, regenerate artifacts
+outputs/*.csv
+outputs/figures/*
+!outputs/figures/.gitkeep
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Raw results of the runs (REPRODUCE.md has the commands)
+outputs/*/
+!outputs/figures/
+outputs/*.log
+outputs/claims_check.md
+
+# Fitted models are never committed (refit from the CSVs: src/models/recommend.py)
+*.pkl
+*.joblib

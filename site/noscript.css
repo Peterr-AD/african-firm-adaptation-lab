@@ -1,0 +1,5 @@
+/* Without JavaScript: the text, the findings and the PDFs. What cannot work is left out. */
+#menu,#theme,.stage,.panel,.play,.run,.fig,.go .button,nav a[href="#play"],nav a[href="#run"]{display:none}
+nav{display:flex;flex-wrap:wrap}
+article,article.flip,.africa .wrap{grid-template-columns:1fr}article.flip .txt{order:0}
+.marks{display:none}

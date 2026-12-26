@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>African Firm Adaptation Lab</title>
+<meta name="description" content="How sure should a company be before it changes something? Simulated companies, a short game and four plain findings.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="icon.svg" type="image/svg+xml"><link rel="icon" href="icon.png" sizes="180x180"><link rel="apple-touch-icon" href="icon.png">
+<link rel="canonical" href="%website%">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="African Firm Adaptation Lab">
+<meta property="og:title" content="How sure should a company be before it changes something?">
+<meta property="og:description" content="Simulated companies, a short game and four plain findings.">
+<meta property="og:url" content="%website%">
+<meta property="og:image" content="%website%preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A 3D city of towers beside the question: How sure should a company be before it changes something?">
+<meta name="twitter:card" content="summary_large_image">
+<script>try{const t=localStorage.getItem("lab-theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+<noscript><link rel="stylesheet" href="noscript.css"></noscript>
+</head>
+<body>
+<a class="skip" href="#top">Skip to the content</a>
+
+<header>
+  <button id="menu" type="button" aria-label="Open the menu" aria-haspopup="dialog" aria-controls="side"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+  <a class="name" href="#top">African Firm Adaptation Lab</a>
+  <nav aria-label="Sections">
+    <a href="#play">Play</a><a href="#findings">Findings</a><a href="#run">Simulate</a><a href="#africa">Why Africa</a><a href="#read">Read more</a>
+  </nav>
+  <button id="theme" type="button" aria-live="polite">Dark mode</button>
+</header>
+<dialog id="side" aria-label="Menu">
+  <button id="side-close" type="button" aria-label="Close the menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg></button>
+  <div id="side-links"></div>
+</dialog>
+
+<main id="top">
+<section class="hero">
+  <div class="stage"><canvas id="city" role="img" tabindex="0" aria-label="A 3D city of towers. Each tower is one way to run a company, and taller towers perform better. Small balls are companies that move from tower to tower. The left and right arrow keys turn the city."></canvas>
+    <span class="tag" id="tag-best">Best possible</span>
+  </div>
+  <div class="intro">
+    <h1>How sure should a company be before it changes something?</h1>
+    <p class="lead">Sales reports can be wrong. Forecasts can be wrong. A change that looks good on paper can make a company worse. This project uses simulated companies to test which ways of deciding hold up best.</p>
+    <p class="go"><a class="button" href="#play">Play ten decisions</a><a class="quiet" href="#findings">See what was found</a></p>
+    <noscript><p class="lead">The city, the game and the charts need JavaScript. The findings can be read without it.</p></noscript>
+  </div>
+  <div class="panel">
+    <div class="score any"><b id="s-any">–</b><span>Companies that change as soon as something looks better</span></div>
+    <div class="score clear"><b id="s-clear">–</b><span>Companies that wait for a clearly bigger gain</span></div>
+    <div class="knobs">
+      <label for="fog">How foggy is the information? <output id="fog-out" for="fog">Foggy</output></label>
+      <input id="fog" type="range" min="2" max="15" step="1" value="10">
+      <div class="row"><button id="market" type="button">Change the market</button><button id="pause" type="button">Pause</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="key">
+  <h2>How to read the city</h2>
+  <dl>
+    <div><dt><svg viewBox="0 0 64 64" aria-hidden="true"><path class="s1" d="M10 58V34h12v24zM42 58V40h12v18z"/><path class="s2" d="M26 58V10h12v48z"/></svg>A tower</dt><dd>One way to run a company. There are 4,096 of them, because the company makes 12 yes-or-no decisions.</dd></div>
+    <div><dt><svg viewBox="0 0 64 64" aria-hidden="true"><path class="s1" d="M10 58V44h12v14z"/><path class="s1" d="M26 58V28h12v30z"/><path class="s2" d="M42 58V8h12v50z"/></svg>Its height</dt><dd>How well that way of running the company works, as a score out of 100. The best possible is 100. The differences are drawn bigger than they are, so that you can see them.</dd></div>
+    <div><dt><svg viewBox="0 0 64 64" aria-hidden="true"><path class="s1" d="M10 58V38h16v20zM38 58V38h16v20z"/><path class="ln" d="M18 26C24 8 40 8 46 26"/><circle class="s3" cx="46" cy="30" r="8"/></svg>A ball</dt><dd>One company. Each step it studies four possible changes and may jump to a new tower.</dd></div>
+    <div><dt><svg viewBox="0 0 64 64" aria-hidden="true"><path class="s2" d="M24 58V8h14v50z"/><path class="fg" d="M4 24h42M14 34h46M4 44h48M18 54h42"/></svg>The fog</dt><dd>Errors in the reports. The company never sees the real height of a new tower, only a guess that may be wrong.</dd></div>
+  </dl>
+</section>
+
+<section class="play" id="play">
+  <div class="wrap">
+    <div class="txt">
+      <h2>You are the boss. Ten decisions.</h2>
+      <p>Each round your team studies four possible changes and brings you the one that looks best. The report is often wrong, typically by about <b id="g-err">13</b> points. You see the truth only after you decide.</p>
+      <div class="meter"><span>Your company</span><b id="g-score">–</b><div class="bar"><i id="g-bar"></i></div></div>
+      <ol id="g-dots" aria-label="Your ten decisions"></ol>
+    </div>
+    <div class="cardbox">
+      <div class="card" id="card"><div class="face front" id="g-front"><span id="g-round">Decision 1 of 10</span><p>The report says this change is worth</p><b id="g-seen">+0</b><small id="g-more">points</small></div>
+      <div class="face back" id="g-back" aria-hidden="true"><span id="g-did">You changed</span><p id="g-truthtext">In truth it was worth</p><b id="g-true">0</b><small id="g-lesson">points</small></div></div>
+      <p class="unseen" id="g-live" aria-live="polite"></p>
+      <div class="acts" id="g-acts"><button id="g-yes" type="button">Change it</button><button id="g-no" type="button">Leave it</button><button id="g-check" type="button"><span>Check again (<span id="g-left">3</span> left)</span></button></div>
+      <div class="acts" id="g-nextbox" hidden><button id="g-next" type="button">Next decision</button></div>
+    </div>
+    <div class="result" id="g-result" hidden>
+      <h3 id="g-title"></h3>
+      <div class="race" id="g-race"></div>
+      <p id="g-note"></p>
+      <button id="g-again" type="button">Play again</button>
+    </div>
+  </div>
+</section>
+
+<section class="find" id="findings">
+  <h2 class="big">What the simulations show</h2>
+
+  <article>
+    <div class="txt">
+      <h3>Being harder to convince does most of the work</h3>
+      <p>When information is foggy, checking twice protects a company from bad changes. But part of the reason is simple: a company that checks twice says no more often. A company that just asks for a clearly bigger gain gets most of the same benefit, with no second check.</p>
+      <p>This does not hold everywhere. When information is very clear, being stricter does not pay. The company must also know how foggy its information is. If it first has to find that out, it gains less. It often gains less, too, if it remembers all its earlier reports, because a good memory is already a protection.</p>
+      <p class="ask"><span>Worth asking in any company</span>How far off were our last ten forecasts?</p>
+    </div>
+    <div class="fig">
+      <fieldset class="pick" id="who"><legend>Who does the second check?</legend>
+        <label><input type="radio" name="who" value="0.0" checked><span>Someone with fresh eyes</span></label><label><input type="radio" name="who" value="0.5"><span>Someone who shares part of the first mistake</span></label><label><input type="radio" name="who" value="0.8"><span>Someone who mostly repeats the first mistake</span></label></fieldset>
+      <div class="bars" id="bars1"></div>
+      <p class="cap">Points gained over a company that changes as soon as something looks better. One example case with foggy information.</p>
+    </div>
+    <details><summary>The exact numbers</summary><p>At a noise of 0.10, over 12 cases and two sets of random numbers, a suitable threshold gives 75% to 93% of the gain of a fresh second look. In separate runs with 18 cases, a firm that first has to measure its noise gets about 71% on average, and one that only learns from its disappointments about 59%. The chart shows one case: noise 0.10, decisions linked across units, each depending on 4 others, 4 options studied per period. At this noise, both protections add less if head office remembers everything it has seen. At a noise of 0.15 a threshold helps such a firm as much as one without memory (5.0 against 4.9 points). If head office also starts from a sensible view of untried options and knows its noise, a threshold adds nothing.</p></details>
+  </article>
+
+  <article class="flip">
+    <div class="txt">
+      <h3>Who should look for changes depends on how connected the departments are</h3>
+      <p>When departments are closely connected, a change in one keeps upsetting the others. Then head office usually does better, because it sees the whole company. When each department's problems are its own, the departments do better by themselves. When they are only loosely connected, the departments come out ahead a little more often.</p>
+      <p>There is also a mix: departments propose, head office picks. When everyone gets the same amount of attention to spend, this mix seldom comes first.</p>
+      <p class="ask"><span>Worth asking in any company</span>When one department changes something, who else feels it?</p>
+    </div>
+    <div class="fig">
+      <fieldset class="pick" id="links"><legend>How connected are the departments?</legend>
+        <label><input type="radio" name="links" value="none"><span>Not at all</span></label><label><input type="radio" name="links" value="few"><span>Loosely</span></label><label><input type="radio" name="links" value="many" checked><span>Closely</span></label></fieldset>
+      <svg id="org" viewBox="0 0 520 250" role="img" aria-label="Head office above three departments"></svg>
+      <div class="split" id="split"></div>
+    </div>
+    <details><summary>The exact numbers</summary><p>Both sides ask for the gain that suits their noise, and both may check twice. With several links to other units, head office does better in 352 of 384 simulated conditions. With one link the units do better in 37 of 64 and head office in 24. When problems are separate, the units do better in 191 of 192. If head office, the units and the mix all get the same 6, 9 or 12 looks per period, the mix comes first in 1, 6 and 14 of 160 conditions.</p></details>
+  </article>
+
+  <article>
+    <div class="txt">
+      <h3>The AI was never the best one to have the final say</h3>
+      <p>This AI learned from the company's own past data, with all its errors, and it goes out of date when conditions change. In 800 different situations it was never best to let it decide alone, or to let a manager only block its big mistakes.</p>
+      <p>It was still useful. It did best as an adviser or a partner, with a manager involved in the decision. When companies asked for a clear gain, it also did well as a source of options for the manager to choose from.</p>
+      <p class="ask"><span>Worth asking in any company</span>What did our AI learn from, and is it still true?</p>
+    </div>
+    <div class="fig">
+      <fieldset class="pick" id="rule3"><legend>When does the company change something?</legend>
+        <label><input type="radio" name="rule3" value="none" checked><span>As soon as it looks better</span></label><label><input type="radio" name="rule3" value="tuned"><span>Only for a clear gain</span></label></fieldset>
+      <svg id="dots" viewBox="0 0 520 252" role="img" aria-label="800 dots, one for each situation, colored by the best way to decide"></svg>
+      <ul class="list" id="list3"></ul>
+      <p class="cap">Each dot is one simulated situation. Its color shows which way of deciding came first.</p>
+    </div>
+    <details><summary>The exact numbers</summary><p>Ten designs were compared in 800 settings, and similar ones are grouped here. A second check does not change the group. Without thresholds the two designs led by the AI are best in 0 of 800, and with suitable thresholds also in 0 of 800. A much more accurate AI was tested only with the rule that any gain is enough. There it came first in some settings, but by less than 0.1 points. The settings spread every condition evenly over its range, so these are not shares of real companies.</p></details>
+  </article>
+
+  <article class="flip">
+    <div class="txt">
+      <h3>When the manager sees clearly, the AI's advice works better. In thick fog, deciding together is slightly ahead.</h3>
+      <p>Taking the AI's advice works better while the manager has good information. When the manager's information is very foggy, averaging both views works better.</p>
+      <p>But look at the second line. When both ways ask for a clear gain, most of that lead goes away, and what is left is too close to call. Part of the strength of deciding together is, again, being harder to convince.</p>
+      <p class="ask"><span>Worth asking in any company</span>How clearly do we see results before we decide?</p>
+    </div>
+    <div class="fig"><svg id="lines4" role="img" aria-label="Lead of advice over deciding together, from clear to foggy information"></svg></div>
+    <details><summary>The exact numbers</summary><p>Averages over all 800 settings, grouped by the noise in the manager's data. The manager checks twice in both designs. At a noise above 0.10 the joint decision leads by 0.9 points if any gain is enough, and by 0.35 points if each design has a suitable threshold. A lead below half a point counts as too close to call.</p></details>
+  </article>
+</section>
+
+<section class="run" id="run">
+  <div class="wrap">
+    <div class="txt">
+      <h2>Run it yourself</h2>
+      <p>This is the research model, running in your browser. Pick a question and a situation. It then simulates <b id="r-n">800 new companies</b> and lets each of them decide in every one of these ways, with the same market and the same luck.</p>
+      <fieldset class="pick" id="r-question"><legend>Pick a question</legend>
+        <label><input type="radio" name="question" value="sure" checked><span>How sure should it be?</span></label><label><input type="radio" name="question" value="search"><span>Who should look for changes?</span></label><label><input type="radio" name="question" value="decide"><span>Human or AI?</span></label></fieldset>
+      <div id="r-sliders"></div>
+      <button id="r-go" type="button">Simulate 800 companies</button>
+    </div>
+    <div class="fig">
+      <fieldset class="pick" id="r-rule" hidden><legend>When does the company change something?</legend>
+        <label><input type="radio" name="rule" value="0"><span>As soon as it looks better</span></label><label><input type="radio" name="rule" value="1" checked><span>Only for a clear gain</span></label><label><input type="radio" name="rule" value="2"><span>Checks twice</span></label></fieldset>
+      <svg id="r-chart" role="img" aria-label="Average performance over 60 periods, one line for each way of deciding"></svg>
+      <ul class="list" id="r-key"></ul>
+      <p id="r-say"></p>
+      <p class="cap">Average performance, out of the best possible. "A clear gain" here means a gain larger than the usual error in the reports. A small run like this can differ a little from the full study.</p>
+      <p class="cap" data-for="sure">Conditions change now and then, as in the study.</p>
+      <p class="cap" data-for="search" data-rule="0" hidden>The mix often comes first here, because it is the only one whose changes must convince two judges: the department and then head office. Choose "Checks twice" to give the others a second check too.</p>
+      <p class="cap" data-for="search" data-rule="2" hidden>Head office and the departments check twice here. The mix already has two judges, so it stays as it is.</p>
+      <p class="cap" data-for="search" data-links="1" hidden>With loose connections, head office leads more often here than in the finding above. There it often had fewer looks than the departments, and here everyone has the same number.</p>
+      <p class="cap" data-for="decide" hidden>The fog is in the manager's reports and also in the past cases that the AI learned from. The manager can study 4 changes at a time. The AI looks through all changes of up to three decisions, and it learns again every 20 periods.</p>
+      <p class="cap" data-for="decide" data-rule="0" hidden>In rare situations the AI alone can come first here: few connections, much fog, many past cases and few changes. Choose "Checks twice" to see what happens when the manager checks twice.</p>
+      <p class="cap" data-for="decide" data-rule="2" hidden>The manager checks twice here. When the AI decides alone, nobody checks its choice.</p>
+    </div>
+  </div>
+</section>
+
+<section class="africa" id="africa">
+  <div class="wrap">
+    <div class="txt">
+      <h2>Why Africa</h2>
+      <p>Companies do not all decide under the same conditions. Electricity, credit, internet access, corruption and political stability differ from country to country. That was the starting point of this project.</p>
+      <p>Eight simulated company profiles are built from public indicators for eight African countries. They let the same ways of deciding be tested under different conditions.</p>
+      <p>The site names no best way for any country. When companies ask for a clear gain instead of any gain, <b>13 of 24</b> country results change. So the answer depends on how companies decide, not only on where they are.</p>
+    </div>
+    <div class="fig"><div class="chips" id="chips" role="group" aria-label="Choose a profile"></div><div class="bars wide" id="prof"></div>
+    <p class="cap">0 means the least held back of these eight on that point, 100 the most. What each point sets in the model is a choice made for this study, not a measurement. This is not a ranking, and a profile is not a description of real companies in that country.</p></div>
+  </div>
+</section>
+
+<section class="honest">
+  <h2>What went wrong, and what this cannot tell you</h2>
+  <div class="two">
+    <div><div class="marks" id="marks" role="img" aria-label="Six predictions held and eight failed"></div>
+      <p><b>8 of 14 predictions failed.</b> Before the last tests were run, the author wrote down what he expected. Six held and eight did not. All of them are reported.</p></div>
+    <ul><li>The results come from simulated companies. No result here was measured in a real one. Only the country indicators come from real surveys and statistics.</li><li>It does not tell you what your company should do.</li><li>It cannot say how foggy the information of a real company is. That would have to be measured first.</li><li>The simulated companies do not have politics, fear or bad moods. Real ones do.</li></ul>
+  </div>
+</section>
+
+<section class="read" id="read">
+  <h2>Read more</h2>
+  <div class="links">
+    <a href="summary.pdf"><b>Two-page summary</b><span>The project in five minutes</span></a>
+    <a href="paper.pdf"><b>The paper</b><span>How Much Evidence Before a Change? 17 pages</span></a>
+    <a href="%repository%"><b>Code and data</b><span>Every number here can be rebuilt</span></a>
+    <!-- dashboard: left out by the build until the dashboard is online --><a href="%dashboard%"><b>Full research dashboard</b><span>Every design, setting and table</span></a><!-- /dashboard -->
+  </div>
+</section>
+</main>
+
+<footer><p>By Peter Adepoju, final-year computer engineering student at Haliç University, Istanbul. Built with Claude's help for most of the technical work.</p><p>Simulated companies. Not estimates, and not advice to real companies or governments.</p></footer>
+
+<script defer src="vendor/three.min.js"></script>
+<script defer src="engine.js"></script>
+<script defer src="data.js"></script>
+<script defer src="city.js"></script>
+<script defer src="runs.js"></script>
+<script defer src="app.js"></script>
+</body>
+</html>

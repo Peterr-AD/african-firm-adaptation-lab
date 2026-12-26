@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/Peterr-AD/african-firm-adaptation-lab",
+  "website": {
+    "address": "https://peterr-ad.github.io/african-firm-adaptation-lab/",
+    "local": "http://localhost:8000/",
+    "online": false
+  },
+  "dashboard": {
+    "address": "",
+    "local": "http://localhost:8501/",
+    "online": false
+  }
+}

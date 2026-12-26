@@ -1,0 +1,29 @@
+# Everything the project imports. Exact versions, for the same results on
+# every machine, are in requirements-lock.txt (built from this file, see
+# REPRODUCE.md). The dashboard alone needs only app/requirements.txt.
+
+# Data, simulation, statistics
+numpy
+pandas
+scipy
+requests
+
+# Machine learning
+scikit-learn
+lightgbm
+
+# Figures and dashboard
+matplotlib
+streamlit
+altair
+
+# PDFs of the paper and the summary (src/visualization/build_pdf.py), and the
+# test that reads them
+mistune
+typst
+pypdf
+
+# Notebooks, tests, checks
+jupyter
+pytest
+pyflakes

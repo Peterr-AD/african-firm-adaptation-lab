@@ -1,0 +1,20 @@
+column,sub_index,high_raw_value_means,invert,log1p,in_composite,note
+infra_electricity_access_pct,infrastructure,less constrained,True,False,True,
+infra_es_outages_per_month,infrastructure,more constrained,False,True,True,"Right-skewed count (newest rounds: 0.75 to 10.9 a month, three countries far above the rest); log1p keeps the ordering but stops the top values setting the scale."
+infra_es_outage_losses_sales_pct,infrastructure,more constrained,False,False,True,"Not published for the newest ES rounds; blank for every country, so the sub-index averages its other three indicators."
+infra_es_electricity_constraint_pct,infrastructure,more constrained,False,False,True,
+fin_private_credit_gdp_pct,finance,less constrained,True,False,True,
+fin_account_ownership_pct,finance,less constrained,True,False,True,
+fin_es_bank_loan_pct,finance,less constrained,True,False,True,
+fin_es_finance_constraint_pct,finance,more constrained,False,False,True,
+dig_internet_users_pct,digital,less constrained,True,False,True,
+dig_mobile_subs_per100,digital,less constrained,True,False,True,
+dig_es_website_pct,digital,less constrained,True,False,True,
+dig_es_email_pct,digital,less constrained,True,False,True,"Not published for the newest ES rounds; blank for every country, so the sub-index averages its other three indicators."
+fric_control_of_corruption_est,friction,less constrained,True,False,True,
+fric_regulatory_quality_est,friction,less constrained,True,False,True,
+fric_es_bribery_incidence_pct,friction,more constrained,False,False,True,
+fric_es_corruption_constraint_pct,friction,more constrained,False,False,True,
+turb_political_stability_est,turbulence,less constrained,True,False,False,
+turb_government_effectiveness_est,turbulence,less constrained,True,False,False,
+infra_es_generator_pct,,,False,False,False,Not used in the index.

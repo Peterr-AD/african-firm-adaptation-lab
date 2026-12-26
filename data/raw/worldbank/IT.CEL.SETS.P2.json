@@ -1,0 +1,3348 @@
+{
+ "code": "IT.CEL.SETS.P2",
+ "api_source_id": 2,
+ "url": "https://api.worldbank.org/v2/country/NGA;KEN;GHA;ZAF;RWA;ETH;SEN;TZA/indicator/IT.CEL.SETS.P2?source=2&date=2000:2026&format=json&per_page=1000",
+ "retrieved_utc": "2026-10-23T15:17:21+00:00",
+ "pages": [
+  [
+   {
+    "page": 1,
+    "pages": 1,
+    "per_page": 1000,
+    "total": 208,
+    "sourceid": "2",
+    "lastupdated": "2026-10-08"
+   },
+   [
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2024",
+     "value": 65.0825091944922,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2023",
+     "value": 59.8748744402242,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2022",
+     "value": 56.9642988837987,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2021",
+     "value": 52.8088633217211,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2020",
+     "value": 37.4208472347226,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2019",
+     "value": 36.2199307720652,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2018",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2017",
+     "value": 36.1094836260863,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2016",
+     "value": 47.9993274246983,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2015",
+     "value": 40.7363012371526,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2014",
+     "value": 30.1536033852735,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2013",
+     "value": 26.0536269908585,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2012",
+     "value": 21.4239594545095,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2011",
+     "value": 15.1655003216856,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2010",
+     "value": 7.57025899497312,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2009",
+     "value": 4.60380846952871,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2008",
+     "value": 2.28482954460171,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2007",
+     "value": 1.45421325867565,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2006",
+     "value": 1.07393125130028,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2005",
+     "value": 0.523980166770728,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2004",
+     "value": 0.204442313509778,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2003",
+     "value": 0.0695139494020418,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2002",
+     "value": 0.0703128868323795,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2001",
+     "value": 0.0395753139955781,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2000",
+     "value": 0.026341205254997,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2024",
+     "value": 113.647966704673,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2023",
+     "value": 98.8059221412722,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2022",
+     "value": 120.803416027053,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2021",
+     "value": 124.402625384529,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2020",
+     "value": 126.887391353856,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2019",
+     "value": 130.70523333401,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2018",
+     "value": 133.609992432498,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2017",
+     "value": 122.471765695646,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2016",
+     "value": 130.481366086196,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2015",
+     "value": 121.997156544235,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2014",
+     "value": 108.270496910446,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2013",
+     "value": 102.337999297675,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2012",
+     "value": 95.8261770997433,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2011",
+     "value": 81.1104488323626,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2010",
+     "value": 68.4473107845556,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2009",
+     "value": 60.7694975888344,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2008",
+     "value": 47.7132196500561,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2007",
+     "value": 32.1629441899404,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2006",
+     "value": 22.6001881366288,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2005",
+     "value": 12.8045967119533,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2004",
+     "value": 7.75094614130464,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2003",
+     "value": 3.73545578999193,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2002",
+     "value": 1.86582932404951,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2001",
+     "value": 1.20888662601392,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2000",
+     "value": 0.662241808064506,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2024",
+     "value": 126.477706000949,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2023",
+     "value": 120.612416887959,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2022",
+     "value": 121.168999135357,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2021",
+     "value": 122.297519656734,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2020",
+     "value": 117.602526394779,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2019",
+     "value": 106.547822056778,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2018",
+     "value": 98.5944679106884,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2017",
+     "value": 87.026530838819,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2016",
+     "value": 80.9772361004341,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2015",
+     "value": 80.0958263165851,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2014",
+     "value": 73.0327455558393,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2013",
+     "value": 70.7541086893706,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2012",
+     "value": 70.0226527327794,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2011",
+     "value": 65.6730161546273,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2010",
+     "value": 60.0234402305252,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2009",
+     "value": 47.9215304374475,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2008",
+     "value": 41.5840102028368,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2007",
+     "value": 29.8383317494537,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2006",
+     "value": 19.8902975525043,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2005",
+     "value": 12.8838631190706,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2004",
+     "value": 7.33478416366219,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2003",
+     "value": 4.72713199362788,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2002",
+     "value": 3.63815196215681,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2001",
+     "value": 1.89758301688501,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2000",
+     "value": 0.415770183556447,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2024",
+     "value": 70.7619057835431,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2023",
+     "value": 98.4772822731425,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2022",
+     "value": 99.5852151989567,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2021",
+     "value": 89.2915858426408,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2020",
+     "value": 95.4356648074949,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2019",
+     "value": 88.1169010528984,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2018",
+     "value": 84.2840110939485,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2017",
+     "value": 72.3679681751497,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2016",
+     "value": 78.970142296733,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2015",
+     "value": 79.1045279367312,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2014",
+     "value": 74.7512781478918,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2013",
+     "value": 70.282509513161,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2012",
+     "value": 64.0053263148187,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2011",
+     "value": 55.5301267540609,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2010",
+     "value": 52.3861480651505,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2009",
+     "value": 45.9848876760246,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2008",
+     "value": 39.9685817471357,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2007",
+     "value": 26.3563208061766,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2006",
+     "value": 21.6814998851536,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2005",
+     "value": 12.8170956320625,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2004",
+     "value": 6.48475870170114,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2003",
+     "value": 2.29549001985705,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2002",
+     "value": 1.17556500937436,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2001",
+     "value": 0.205186874634686,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2000",
+     "value": 0.0237374647789432,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2024",
+     "value": 93.201462876722,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2023",
+     "value": 91.4622704078141,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2022",
+     "value": 80.5952224850433,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2021",
+     "value": 81.6381635400584,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2020",
+     "value": 81.2378724761376,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2019",
+     "value": 75.5985451901883,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2018",
+     "value": 77.679469147812,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2017",
+     "value": 72.2764598764471,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2016",
+     "value": 74.8502057565523,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2015",
+     "value": 75.2543165296423,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2014",
+     "value": 68.1670448387062,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2013",
+     "value": 60.2988640030865,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2012",
+     "value": 52.5466576287262,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2011",
+     "value": 42.049425685328,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2010",
+     "value": 34.395374562166,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2009",
+     "value": 24.1465972832976,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2008",
+     "value": 13.4904193265199,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2007",
+     "value": 6.650695873992,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2006",
+     "value": 3.37877931178506,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2005",
+     "value": 2.46261318094107,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2004",
+     "value": 1.55691764536154,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2003",
+     "value": 1.52232331319601,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2002",
+     "value": 0.980824220433372,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2001",
+     "value": 0.784352150464324,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2000",
+     "value": 0.474803111932642,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2024",
+     "value": 123.894453697506,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2023",
+     "value": 123.911572643075,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2022",
+     "value": 118.150293497239,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2021",
+     "value": 115.325093678501,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2020",
+     "value": 113.638091206029,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2019",
+     "value": 109.341890091569,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2018",
+     "value": 104.055698143919,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2017",
+     "value": 101.831108002442,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2016",
+     "value": 101.010767153806,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2015",
+     "value": 102.508995376039,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2014",
+     "value": 101.608432443463,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2013",
+     "value": 95.7910921489982,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2012",
+     "value": 86.1774562103062,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2011",
+     "value": 72.1733338879073,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2010",
+     "value": 66.0343828887904,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2009",
+     "value": 55.9396481702895,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2008",
+     "value": 44.7269593995631,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2007",
+     "value": 30.8470508593462,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2006",
+     "value": 25.9356401782455,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2005",
+     "value": 15.3986054168441,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2004",
+     "value": 10.2163287202352,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2003",
+     "value": 7.29792142205295,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2002",
+     "value": 5.28795799512603,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2001",
+     "value": 2.9551817683876,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2000",
+     "value": 2.51047825799086,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2024",
+     "value": 126.559163217786,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2023",
+     "value": 105.40028112088,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2022",
+     "value": 93.0159746238635,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2021",
+     "value": 86.0162814148027,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2020",
+     "value": 84.0050558283384,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2019",
+     "value": 80.5835569684446,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2018",
+     "value": 75.7301934140355,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2017",
+     "value": 71.7911684370749,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2016",
+     "value": 74.3983656514054,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2015",
+     "value": 76.2492627491202,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2014",
+     "value": 63.2804353521698,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2013",
+     "value": 56.2075025692215,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2012",
+     "value": 57.4558483868666,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2011",
+     "value": 55.7610427273527,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2010",
+     "value": 46.8823991552172,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2009",
+     "value": 40.036423904653,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2008",
+     "value": 30.5533722608643,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2007",
+     "value": 19.9152842614808,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2006",
+     "value": 13.9198750253816,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2005",
+     "value": 7.56468340268647,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2004",
+     "value": 5.09581977990467,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2003",
+     "value": 3.49963756642537,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2002",
+     "value": 1.68005839434811,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2001",
+     "value": 0.782878740816424,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2000",
+     "value": 0.322584797452223,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2024",
+     "value": 179.336329840585,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2023",
+     "value": 171.508619260428,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2022",
+     "value": 160.728511675754,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2021",
+     "value": 163.12806305125,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2020",
+     "value": 158.447269436121,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2019",
+     "value": 162.73854828041,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2018",
+     "value": 157.691905248121,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2017",
+     "value": 153.547950468153,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2016",
+     "value": 143.92861725374,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2015",
+     "value": 155.137526067883,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2014",
+     "value": 142.60448245213,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2013",
+     "value": 140.576037974212,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2012",
+     "value": 127.16760060932,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2011",
+     "value": 120.765642853915,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2010",
+     "value": 96.2325212467793,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2009",
+     "value": 89.7686684071896,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2008",
+     "value": 88.0374704690533,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2007",
+     "value": 83.7149918944889,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2006",
+     "value": 79.3267335992398,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2005",
+     "value": 68.6197925954101,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2004",
+     "value": 42.5360187041727,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2003",
+     "value": 34.762637167057,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2002",
+     "value": 28.5342918067619,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2001",
+     "value": 22.6775818427979,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.CEL.SETS.P2",
+      "value": "Mobile cellular subscriptions (per 100 people)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2000",
+     "value": 17.6824632903347,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    }
+   ]
+  ]
+ ]
+}

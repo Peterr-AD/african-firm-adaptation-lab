@@ -1,0 +1,645 @@
+section,seed,variant,k,cell,item,value,lo,hi,text
+verdict,8010,main,,,P4a,,,,not supported
+verdict,8010,main,,,P4b,,,,not supported
+verdict,8010,main,,,P5,,,,not supported
+verdict,8010,main,,,P6,,,,supported
+verdict,8010,main,,,P7,,,,not supported
+P4a,8010,main,2.0,"MB turb 0, n_train 800",authority - CON (strongest rival),-0.00418,-0.00509,-0.00327,best: CON
+P4a,8010,main,2.0,D u = 0,authority - ADV (strongest rival),-0.01997,-0.02283,-0.01712,best: ADV
+P4a,8010,main,4.0,"MB turb 0, n_train 800",authority - VOT (strongest rival),-0.03331,-0.03599,-0.03064,best: VOT
+P4a,8010,main,4.0,D u = 0,authority - ADV (strongest rival),-0.08397,-0.0884,-0.07955,best: ADV
+P4a,8010,main,6.0,"MB turb 0, n_train 800",authority - ADV (strongest rival),-0.07502,-0.07882,-0.07122,best: ADV
+P4a,8010,main,6.0,D u = 0,authority - ADV (strongest rival),-0.11689,-0.12124,-0.11255,best: ADV
+P4b,8010,main,2.0,"MB n_train 800, turb 0 vs 0.3",degradation: authority - AI only,-8e-05,-0.00016,0.0,largest: AI (0.0671); authority 0.0670
+P4b,8010,main,4.0,"MB n_train 800, turb 0 vs 0.3",degradation: authority - AI only,0.00415,0.0025,0.0058,largest: CON (0.0655); authority 0.0546
+P4b,8010,main,6.0,"MB n_train 800, turb 0 vs 0.3",degradation: authority - AI only,0.01022,0.00792,0.01253,largest: CON (0.0553); authority 0.0405
+P5,8010,main,2.0,O turb 0.3,P10: contestation - VOT (top),-0.02266,-0.02516,-0.01991,"P10 contestation 0.8362, top VOT 0.8589"
+P5,8010,main,4.0,O turb 0.3,P10: contestation - ADV (top),-0.06235,-0.06558,-0.05894,"P10 contestation 0.7496, top ADV 0.8119"
+P5,8010,main,6.0,O turb 0.3,P10: contestation - ADV (top),-0.09482,-0.09817,-0.0903,"P10 contestation 0.6957, top ADV 0.7905"
+P6,8010,main,2.0,"L, 40 settings",advisory - VOT (strongest rival),-0.00781,-0.00808,-0.00754,best on average: VOT
+P6,8010,main,4.0,"L, 40 settings",advisory - VOT (strongest rival),0.00139,0.00108,0.0017,best on average: ADV
+P6,8010,main,6.0,"L, 40 settings",advisory - VOT (strongest rival),0.00224,0.00198,0.00251,best on average: ADV
+P6,8010,main,2.0,"L, 40 settings",share of settings advisory best,0.15,,,
+P6,8010,main,2.0,"L, 40 settings",share of settings advisory significantly worse than best,0.775,,,
+P6,8010,main,4.0,"L, 40 settings",share of settings advisory best,0.5,,,
+P6,8010,main,4.0,"L, 40 settings",share of settings advisory significantly worse than best,0.475,,,
+P6,8010,main,6.0,"L, 40 settings",share of settings advisory best,0.725,,,
+P6,8010,main,6.0,"L, 40 settings",share of settings advisory significantly worse than best,0.2,,,
+P7,8010,main,2.0,"D, u* = 0.125","synergy gap(u*) - gap(0), odd half",-0.00232,-0.00566,0.00103,
+P7,8010,main,2.0,"D, u* = 0.125","synergy gap(u*) - gap(1), odd half",0.00928,0.00696,0.01161,
+P7,8010,main,4.0,"D, u* = 0.625","synergy gap(u*) - gap(0), odd half",0.0166,0.01259,0.02061,
+P7,8010,main,4.0,"D, u* = 0.625","synergy gap(u*) - gap(1), odd half",0.01545,0.0121,0.01881,
+P7,8010,main,6.0,"D, u* = 0.875","synergy gap(u*) - gap(0), odd half",0.00311,-0.0011,0.00732,
+P7,8010,main,6.0,"D, u* = 0.875","synergy gap(u*) - gap(1), odd half",0.00043,-0.00281,0.00367,
+P7 curve,8010,main,0.0,u=0,synergy of best hybrid,0.00035,0.0003,0.0004,best hybrid CON
+P7 curve,8010,main,0.0,u=0.125,synergy of best hybrid,0.00026,0.0002,0.00033,best hybrid CON
+P7 curve,8010,main,0.0,u=0.25,synergy of best hybrid,0.0002,0.00013,0.00027,best hybrid CON
+P7 curve,8010,main,0.0,u=0.375,synergy of best hybrid,0.00016,8e-05,0.00025,best hybrid CON
+P7 curve,8010,main,0.0,u=0.5,synergy of best hybrid,0.00015,7e-05,0.00024,best hybrid CON
+P7 curve,8010,main,0.0,u=0.625,synergy of best hybrid,0.0001,1e-05,0.00021,best hybrid CON
+P7 curve,8010,main,0.0,u=0.75,synergy of best hybrid,0.0,-0.0,1e-05,best hybrid AUT
+P7 curve,8010,main,0.0,u=0.875,synergy of best hybrid,-3e-05,-5e-05,-2e-05,best hybrid AUT
+P7 curve,8010,main,0.0,u=1,synergy of best hybrid,0.00026,0.00012,0.00041,best hybrid CON
+P7 curve,8010,main,2.0,u=0,synergy of best hybrid,0.01692,0.01495,0.01889,best hybrid ADV
+P7 curve,8010,main,2.0,u=0.125,synergy of best hybrid,0.01621,0.01469,0.01781,best hybrid VOT
+P7 curve,8010,main,2.0,u=0.25,synergy of best hybrid,0.01258,0.01152,0.01371,best hybrid VOT
+P7 curve,8010,main,2.0,u=0.375,synergy of best hybrid,0.01026,0.00938,0.01115,best hybrid VOT
+P7 curve,8010,main,2.0,u=0.5,synergy of best hybrid,0.00787,0.00706,0.0087,best hybrid VOT
+P7 curve,8010,main,2.0,u=0.625,synergy of best hybrid,0.00527,0.00448,0.00609,best hybrid VOT
+P7 curve,8010,main,2.0,u=0.75,synergy of best hybrid,0.00353,0.00289,0.00424,best hybrid VOT
+P7 curve,8010,main,2.0,u=0.875,synergy of best hybrid,0.00296,0.00216,0.00376,best hybrid VOT
+P7 curve,8010,main,2.0,u=1,synergy of best hybrid,0.00466,0.0038,0.00548,best hybrid VOT
+P7 curve,8010,main,4.0,u=0,synergy of best hybrid,0.02643,0.02408,0.02888,best hybrid ADV
+P7 curve,8010,main,4.0,u=0.125,synergy of best hybrid,0.01987,0.01794,0.0218,best hybrid ADV
+P7 curve,8010,main,4.0,u=0.25,synergy of best hybrid,0.02067,0.01895,0.02242,best hybrid ADV
+P7 curve,8010,main,4.0,u=0.375,synergy of best hybrid,0.02863,0.02677,0.03055,best hybrid ADV
+P7 curve,8010,main,4.0,u=0.5,synergy of best hybrid,0.03432,0.03277,0.03619,best hybrid ADV
+P7 curve,8010,main,4.0,u=0.625,synergy of best hybrid,0.04225,0.04051,0.04405,best hybrid VOT
+P7 curve,8010,main,4.0,u=0.75,synergy of best hybrid,0.03701,0.03542,0.03864,best hybrid VOT
+P7 curve,8010,main,4.0,u=0.875,synergy of best hybrid,0.03048,0.02919,0.03189,best hybrid VOT
+P7 curve,8010,main,4.0,u=1,synergy of best hybrid,0.0298,0.0284,0.03145,best hybrid ADV
+P7 curve,8010,main,6.0,u=0,synergy of best hybrid,0.02146,0.01913,0.02388,best hybrid ADV
+P7 curve,8010,main,6.0,u=0.125,synergy of best hybrid,0.01675,0.01477,0.01875,best hybrid ADV
+P7 curve,8010,main,6.0,u=0.25,synergy of best hybrid,0.01366,0.01186,0.01547,best hybrid ADV
+P7 curve,8010,main,6.0,u=0.375,synergy of best hybrid,0.01506,0.01315,0.017,best hybrid ADV
+P7 curve,8010,main,6.0,u=0.5,synergy of best hybrid,0.01606,0.01427,0.01778,best hybrid ADV
+P7 curve,8010,main,6.0,u=0.625,synergy of best hybrid,0.02048,0.01868,0.02232,best hybrid ADV
+P7 curve,8010,main,6.0,u=0.75,synergy of best hybrid,0.02221,0.02087,0.02383,best hybrid ADV
+P7 curve,8010,main,6.0,u=0.875,synergy of best hybrid,0.02516,0.02342,0.02696,best hybrid ADV
+P7 curve,8010,main,6.0,u=1,synergy of best hybrid,0.02291,0.02121,0.02453,best hybrid ADV
+P7 curve,8010,main,8.0,u=0,synergy of best hybrid,0.01869,0.01678,0.0208,best hybrid VOT
+P7 curve,8010,main,8.0,u=0.125,synergy of best hybrid,0.01315,0.01127,0.01516,best hybrid VOT
+P7 curve,8010,main,8.0,u=0.25,synergy of best hybrid,0.00841,0.0066,0.0103,best hybrid ADV
+P7 curve,8010,main,8.0,u=0.375,synergy of best hybrid,0.01025,0.00821,0.01235,best hybrid ADV
+P7 curve,8010,main,8.0,u=0.5,synergy of best hybrid,0.00916,0.00718,0.01127,best hybrid ADV
+P7 curve,8010,main,8.0,u=0.625,synergy of best hybrid,0.00816,0.00661,0.01006,best hybrid ADV
+P7 curve,8010,main,8.0,u=0.75,synergy of best hybrid,0.00937,0.00786,0.01095,best hybrid ADV
+P7 curve,8010,main,8.0,u=0.875,synergy of best hybrid,0.0084,0.00654,0.01027,best hybrid ADV
+P7 curve,8010,main,8.0,u=1,synergy of best hybrid,0.00852,0.00684,0.01017,best hybrid ADV
+P7 mechanism,8010,main,2.0,"MA corner sigma_h 0.12, n_train 100",synergy: corner - mean of adjacent one-bad corners,0.00245,0.00152,0.00338,corner is the minimum cell: False
+P7 mechanism,8010,main,4.0,"MA corner sigma_h 0.12, n_train 100",synergy: corner - mean of adjacent one-bad corners,0.02046,0.01826,0.02266,corner is the minimum cell: False
+P7 mechanism,8010,main,6.0,"MA corner sigma_h 0.12, n_train 100",synergy: corner - mean of adjacent one-bad corners,-0.00224,-0.00395,-0.00053,corner is the minimum cell: False
+split,8010,main,2.0,u=0,information,0.01354,0.01171,0.01538,
+split,8010,main,2.0,u=0,breadth,0.00338,0.00227,0.00449,
+split,8010,main,2.0,u=0,reach,0.01065,0.00874,0.01255,
+split,8010,main,2.0,u=0.25,information,0.03442,0.03299,0.03585,
+split,8010,main,2.0,u=0.25,breadth,-0.00072,-0.00217,0.00074,
+split,8010,main,2.0,u=0.25,reach,0.00876,0.00777,0.00975,
+split,8010,main,2.0,u=0.5,information,0.06348,0.06181,0.06516,
+split,8010,main,2.0,u=0.5,breadth,-0.00213,-0.00377,-0.00049,
+split,8010,main,2.0,u=0.5,reach,0.01388,0.01281,0.01495,
+split,8010,main,2.0,u=0.75,information,0.08431,0.08263,0.08598,
+split,8010,main,2.0,u=0.75,breadth,-0.00132,-0.00295,0.00031,
+split,8010,main,2.0,u=0.75,reach,0.01654,0.01534,0.01773,
+split,8010,main,2.0,u=1,information,0.08285,0.08107,0.08462,
+split,8010,main,2.0,u=1,breadth,0.00123,-0.00071,0.00318,
+split,8010,main,2.0,u=1,reach,0.0154,0.01407,0.01673,
+split,8010,main,4.0,u=0,information,0.01868,0.01649,0.02088,
+split,8010,main,4.0,u=0,breadth,0.00774,0.00618,0.00931,
+split,8010,main,4.0,u=0,reach,0.02018,0.01803,0.02233,
+split,8010,main,4.0,u=0.25,information,0.02061,0.01894,0.02228,
+split,8010,main,4.0,u=0.25,breadth,6e-05,-0.00176,0.00187,
+split,8010,main,4.0,u=0.25,reach,0.00738,0.00582,0.00894,
+split,8010,main,4.0,u=0.5,information,0.03558,0.03376,0.0374,
+split,8010,main,4.0,u=0.5,breadth,-0.00126,-0.0032,0.00068,
+split,8010,main,4.0,u=0.5,reach,0.00731,0.00584,0.00879,
+split,8010,main,4.0,u=0.75,information,0.04754,0.04586,0.04922,
+split,8010,main,4.0,u=0.75,breadth,-0.00276,-0.00455,-0.00097,
+split,8010,main,4.0,u=0.75,reach,0.00798,0.00649,0.00948,
+split,8010,main,4.0,u=1,information,0.04378,0.04188,0.04569,
+split,8010,main,4.0,u=1,breadth,-0.0006,-0.00246,0.00125,
+split,8010,main,4.0,u=1,reach,0.0082,0.00662,0.00978,
+split,8010,main,6.0,u=0,information,0.01097,0.00881,0.01314,
+split,8010,main,6.0,u=0,breadth,0.01049,0.0088,0.01218,
+split,8010,main,6.0,u=0,reach,0.01661,0.0146,0.01861,
+split,8010,main,6.0,u=0.25,information,0.01192,0.01006,0.01377,
+split,8010,main,6.0,u=0.25,breadth,0.00174,1e-05,0.00347,
+split,8010,main,6.0,u=0.25,reach,0.00737,0.00558,0.00915,
+split,8010,main,6.0,u=0.5,information,0.01817,0.01639,0.01994,
+split,8010,main,6.0,u=0.5,breadth,-0.0021,-0.00396,-0.00025,
+split,8010,main,6.0,u=0.5,reach,0.00419,0.0026,0.00578,
+split,8010,main,6.0,u=0.75,information,0.02415,0.02241,0.02589,
+split,8010,main,6.0,u=0.75,breadth,-0.00194,-0.00359,-0.00029,
+split,8010,main,6.0,u=0.75,reach,0.00458,0.00311,0.00604,
+split,8010,main,6.0,u=1,information,0.02167,0.02008,0.02326,
+split,8010,main,6.0,u=1,breadth,0.00124,-0.00045,0.00292,
+split,8010,main,6.0,u=1,reach,0.00676,0.00545,0.00807,
+split,8010,main,8.0,u=0,information,-7e-05,-0.00184,0.0017,
+split,8010,main,8.0,u=0,breadth,0.0155,0.01394,0.01706,
+split,8010,main,8.0,u=0,reach,0.01451,0.01267,0.01635,
+split,8010,main,8.0,u=0.25,information,0.00464,0.00282,0.00645,
+split,8010,main,8.0,u=0.25,breadth,0.00378,0.00203,0.00552,
+split,8010,main,8.0,u=0.25,reach,0.00707,0.00542,0.00872,
+split,8010,main,8.0,u=0.5,information,0.01005,0.00805,0.01205,
+split,8010,main,8.0,u=0.5,breadth,-0.00089,-0.00268,0.0009,
+split,8010,main,8.0,u=0.5,reach,0.00286,0.00104,0.00469,
+split,8010,main,8.0,u=0.75,information,0.0106,0.00901,0.01219,
+split,8010,main,8.0,u=0.75,breadth,-0.00123,-0.00297,0.00051,
+split,8010,main,8.0,u=0.75,reach,0.00289,0.00127,0.00451,
+split,8010,main,8.0,u=1,information,0.00856,0.00684,0.01027,
+split,8010,main,8.0,u=1,breadth,-3e-05,-0.00169,0.00162,
+split,8010,main,8.0,u=1,reach,0.00638,0.0048,0.00796,
+prototype check,8010,main,,,C1,,,,holds: 10 of 10 cells: information > breadth
+prototype check,8010,main,,,C2,,,,"holds: K=8, u=0: breadth > 0 and information not > 0"
+prototype check,8010,main,,,C3,,,,"fails: K=6 and K=8 at u=1: information < 0 (CI); K=6: +0.0217 [+0.0201, +0.0233]; K=8: +0.0086 [+0.0068, +0.0103]"
+map MA,8010,main,2.0,"sigma_h=0.02, n_train=800",winner ADV - runner-up VOT,0.00918,0.00859,0.00977,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.02, n_train=625",winner ADV - runner-up VOT,0.00947,0.00887,0.01006,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.02, n_train=450",winner ADV - runner-up VOT,0.00998,0.00936,0.0106,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.02, n_train=275",winner ADV - runner-up VOT,0.01148,0.01078,0.01217,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.02, n_train=100",winner ADV - runner-up HUM,0.01072,0.00953,0.01191,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.045, n_train=800",winner VOT - runner-up ADV,0.00271,0.00212,0.00331,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.045, n_train=625",winner VOT - runner-up ADV,0.00274,0.0021,0.00339,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.045, n_train=450",winner VOT - runner-up ADV,0.00256,0.00194,0.00318,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.045, n_train=275",winner VOT - runner-up ADV,0.00142,0.00075,0.0021,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.045, n_train=100",winner ADV - runner-up VOT,0.00515,0.00429,0.006,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.07, n_train=800",winner VOT - runner-up CON,0.00281,0.00207,0.00356,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.07, n_train=625",winner VOT - runner-up CON,0.00293,0.00218,0.00368,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.07, n_train=450",winner VOT - runner-up CON,0.00281,0.00204,0.00357,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.07, n_train=275",winner VOT - runner-up CON,0.0026,0.00181,0.00339,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.07, n_train=100",winner VOT - runner-up CON,0.00468,0.00348,0.00588,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.095, n_train=800",winner CON - runner-up AUT,0.00198,0.00161,0.00236,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.095, n_train=625",winner CON - runner-up AUT,0.0025,0.0021,0.0029,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.095, n_train=450",winner CON - runner-up AUT,0.00329,0.00285,0.00372,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.095, n_train=275",winner CON - runner-up AUT,0.00365,0.00313,0.00416,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.095, n_train=100",winner CON - runner-up VOT,0.00173,0.0006,0.00286,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.12, n_train=800",winner CON - runner-up AUT,0.00106,0.00078,0.00133,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.12, n_train=625",winner CON - runner-up AUT,0.00137,0.00106,0.00168,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.12, n_train=450",winner CON - runner-up AUT,0.00206,0.00169,0.00243,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.12, n_train=275",winner CON - runner-up AUT,0.00223,0.00185,0.00261,distinguishable
+map MA,8010,main,2.0,"sigma_h=0.12, n_train=100",winner CON - runner-up VOT,0.00726,0.0062,0.00832,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.02, n_train=800",winner ADV - runner-up VOT,0.01158,0.01045,0.01271,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.02, n_train=625",winner ADV - runner-up VOT,0.01285,0.0116,0.01409,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.02, n_train=450",winner ADV - runner-up VOT,0.0127,0.01146,0.01393,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.02, n_train=275",winner ADV - runner-up VOT,0.0132,0.01189,0.0145,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.02, n_train=100",winner ADV - runner-up HUM,0.01034,0.00872,0.01195,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.045, n_train=800",winner ADV - runner-up VOT,0.00731,0.00613,0.00849,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.045, n_train=625",winner ADV - runner-up VOT,0.00894,0.00786,0.01002,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.045, n_train=450",winner ADV - runner-up VOT,0.00882,0.00774,0.00991,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.045, n_train=275",winner ADV - runner-up VOT,0.00905,0.00789,0.0102,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.045, n_train=100",winner ADV - runner-up VOT,0.01179,0.01044,0.01315,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.07, n_train=800",winner VOT - runner-up ADV,0.00194,0.00081,0.00306,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.07, n_train=625",winner VOT - runner-up ADV,0.00175,0.00068,0.00281,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.07, n_train=450",winner ADV - runner-up VOT,0.00021,-0.00087,0.0013,not distinguishable
+map MA,8010,main,4.0,"sigma_h=0.07, n_train=275",winner ADV - runner-up VOT,0.00119,0.00013,0.00226,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.07, n_train=100",winner ADV - runner-up VOT,0.00459,0.00331,0.00587,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.095, n_train=800",winner VOT - runner-up ADV,0.008,0.00699,0.00901,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.095, n_train=625",winner VOT - runner-up ADV,0.00772,0.00672,0.00873,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.095, n_train=450",winner VOT - runner-up ADV,0.00637,0.00536,0.00737,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.095, n_train=275",winner VOT - runner-up ADV,0.00506,0.00395,0.00617,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.095, n_train=100",winner VOT - runner-up ADV,0.00192,0.00077,0.00308,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.12, n_train=800",winner VOT - runner-up CON,0.00406,0.00254,0.00557,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.12, n_train=625",winner VOT - runner-up CON,0.00329,0.00175,0.00483,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.12, n_train=450",winner VOT - runner-up CON,0.00226,0.00073,0.00378,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.12, n_train=275",winner VOT - runner-up CON,0.0034,0.00178,0.00502,distinguishable
+map MA,8010,main,4.0,"sigma_h=0.12, n_train=100",winner VOT - runner-up CON,0.00265,0.00097,0.00433,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.02, n_train=800",winner ADV - runner-up VOT,0.00405,0.00278,0.00532,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.02, n_train=625",winner ADV - runner-up VOT,0.00449,0.00324,0.00573,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.02, n_train=450",winner ADV - runner-up VOT,0.00347,0.00215,0.00479,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.02, n_train=275",winner ADV - runner-up VOT,0.00305,0.00173,0.00437,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.02, n_train=100",winner ADV - runner-up VOT,0.00315,0.00192,0.00437,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.045, n_train=800",winner ADV - runner-up VOT,0.00577,0.00443,0.00712,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.045, n_train=625",winner ADV - runner-up VOT,0.00582,0.0044,0.00724,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.045, n_train=450",winner ADV - runner-up VOT,0.00746,0.00603,0.0089,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.045, n_train=275",winner ADV - runner-up VOT,0.00492,0.00355,0.00628,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.045, n_train=100",winner ADV - runner-up VOT,0.00528,0.00393,0.00663,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.07, n_train=800",winner ADV - runner-up VOT,0.00083,-0.00062,0.00227,not distinguishable
+map MA,8010,main,6.0,"sigma_h=0.07, n_train=625",winner ADV - runner-up VOT,0.00223,0.00095,0.00351,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.07, n_train=450",winner ADV - runner-up VOT,0.00152,0.0001,0.00295,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.07, n_train=275",winner ADV - runner-up VOT,0.00291,0.00156,0.00426,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.07, n_train=100",winner ADV - runner-up VOT,0.00335,0.00211,0.00458,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.095, n_train=800",winner VOT - runner-up ADV,0.0032,0.00205,0.00436,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.095, n_train=625",winner VOT - runner-up ADV,0.00106,-0.00028,0.00239,not distinguishable
+map MA,8010,main,6.0,"sigma_h=0.095, n_train=450",winner VOT - runner-up ADV,0.00175,0.0006,0.0029,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.095, n_train=275",winner VOT - runner-up ADV,0.00053,-0.00058,0.00164,not distinguishable
+map MA,8010,main,6.0,"sigma_h=0.095, n_train=100",winner ADV - runner-up VOT,0.00147,0.00036,0.00258,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.12, n_train=800",winner VOT - runner-up ADV,0.00605,0.00488,0.00722,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.12, n_train=625",winner VOT - runner-up ADV,0.00478,0.00365,0.00592,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.12, n_train=450",winner VOT - runner-up ADV,0.00349,0.00246,0.00451,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.12, n_train=275",winner VOT - runner-up ADV,0.00258,0.00148,0.00368,distinguishable
+map MA,8010,main,6.0,"sigma_h=0.12, n_train=100",winner VOT - runner-up ADV,0.00104,-2e-05,0.00211,not distinguishable
+country range LC,8010,main,2.0,all 40,winner CON - runner-up VOT,0.0008,0.0003,0.00129,"distinguishable; settings won: CON 55%, VOT 32%, ADV 12%"
+country range LC,8010,main,4.0,all 40,winner ADV - runner-up VOT,0.00514,0.00457,0.0057,"distinguishable; settings won: ADV 72%, VOT 28%"
+country range LC,8010,main,6.0,all 40,winner ADV - runner-up VOT,0.00558,0.00518,0.00598,"distinguishable; settings won: ADV 98%, VOT 2%"
+country range LC,8010,main,2.0,B >= 2,winner CON - runner-up VOT,0.0014,0.00082,0.00197,"distinguishable; settings won: CON 67%, VOT 23%, ADV 10%"
+country range LC,8010,main,4.0,B >= 2,winner ADV - runner-up VOT,0.00427,0.00363,0.00492,"distinguishable; settings won: ADV 63%, VOT 37%"
+country range LC,8010,main,6.0,B >= 2,winner ADV - runner-up VOT,0.00522,0.00476,0.00568,"distinguishable; settings won: ADV 97%, VOT 3%"
+verdict,8011,main,,,P4a,,,,not supported
+verdict,8011,main,,,P4b,,,,not supported
+verdict,8011,main,,,P5,,,,not supported
+verdict,8011,main,,,P6,,,,supported
+verdict,8011,main,,,P7,,,,not supported
+P4a,8011,main,2.0,"MB turb 0, n_train 800",authority - CON (strongest rival),-0.00461,-0.00548,-0.00374,best: CON
+P4a,8011,main,2.0,D u = 0,authority - ADV (strongest rival),-0.02193,-0.02489,-0.01896,best: ADV
+P4a,8011,main,4.0,"MB turb 0, n_train 800",authority - VOT (strongest rival),-0.03403,-0.03717,-0.0309,best: VOT
+P4a,8011,main,4.0,D u = 0,authority - ADV (strongest rival),-0.08587,-0.09039,-0.08135,best: ADV
+P4a,8011,main,6.0,"MB turb 0, n_train 800",authority - ADV (strongest rival),-0.07165,-0.07524,-0.06806,best: ADV
+P4a,8011,main,6.0,D u = 0,authority - ADV (strongest rival),-0.11675,-0.12056,-0.11293,best: ADV
+P4b,8011,main,2.0,"MB n_train 800, turb 0 vs 0.3",degradation: authority - AI only,-0.0001,-0.0002,-0.0,largest: CON (0.0672); authority 0.0667
+P4b,8011,main,4.0,"MB n_train 800, turb 0 vs 0.3",degradation: authority - AI only,0.00251,0.00124,0.00377,largest: CON (0.0618); authority 0.0513
+P4b,8011,main,6.0,"MB n_train 800, turb 0 vs 0.3",degradation: authority - AI only,0.01054,0.00823,0.01285,largest: CON (0.0529); authority 0.0422
+P5,8011,main,2.0,O turb 0.3,P10: contestation - VOT (top),-0.02318,-0.02583,-0.02121,"P10 contestation 0.8369, top VOT 0.8601"
+P5,8011,main,4.0,O turb 0.3,P10: contestation - ADV (top),-0.06261,-0.06612,-0.05994,"P10 contestation 0.7512, top ADV 0.8139"
+P5,8011,main,6.0,O turb 0.3,P10: contestation - ADV (top),-0.09326,-0.09593,-0.08892,"P10 contestation 0.6953, top ADV 0.7886"
+P6,8011,main,2.0,"L, 40 settings",advisory - VOT (strongest rival),-0.00746,-0.00776,-0.00716,best on average: VOT
+P6,8011,main,4.0,"L, 40 settings",advisory - VOT (strongest rival),0.00142,0.0011,0.00174,best on average: ADV
+P6,8011,main,6.0,"L, 40 settings",advisory - VOT (strongest rival),0.00222,0.00194,0.00249,best on average: ADV
+P6,8011,main,2.0,"L, 40 settings",share of settings advisory best,0.175,,,
+P6,8011,main,2.0,"L, 40 settings",share of settings advisory significantly worse than best,0.75,,,
+P6,8011,main,4.0,"L, 40 settings",share of settings advisory best,0.475,,,
+P6,8011,main,4.0,"L, 40 settings",share of settings advisory significantly worse than best,0.475,,,
+P6,8011,main,6.0,"L, 40 settings",share of settings advisory best,0.75,,,
+P6,8011,main,6.0,"L, 40 settings",share of settings advisory significantly worse than best,0.2,,,
+P7,8011,main,2.0,"D, u* = 0.125","synergy gap(u*) - gap(0), odd half",-0.00059,-0.00383,0.00264,
+P7,8011,main,2.0,"D, u* = 0.125","synergy gap(u*) - gap(1), odd half",0.01258,0.01013,0.01504,
+P7,8011,main,4.0,"D, u* = 0.625","synergy gap(u*) - gap(0), odd half",0.01808,0.01361,0.02254,
+P7,8011,main,4.0,"D, u* = 0.625","synergy gap(u*) - gap(1), odd half",0.00893,0.00544,0.01241,
+P7,8011,main,6.0,"D, u* = 0.75","synergy gap(u*) - gap(0), odd half",-0.00453,-0.00851,-0.00054,
+P7,8011,main,6.0,"D, u* = 0.75","synergy gap(u*) - gap(1), odd half",-0.00064,-0.00396,0.00267,
+P7 curve,8011,main,0.0,u=0,synergy of best hybrid,0.00041,0.00035,0.00048,best hybrid CON
+P7 curve,8011,main,0.0,u=0.125,synergy of best hybrid,0.00022,0.00017,0.00027,best hybrid CON
+P7 curve,8011,main,0.0,u=0.25,synergy of best hybrid,0.00016,0.0001,0.00022,best hybrid CON
+P7 curve,8011,main,0.0,u=0.375,synergy of best hybrid,0.00011,4e-05,0.00019,best hybrid CON
+P7 curve,8011,main,0.0,u=0.5,synergy of best hybrid,2e-05,0.0,0.0001,best hybrid CON
+P7 curve,8011,main,0.0,u=0.625,synergy of best hybrid,0.0,-0.0,7e-05,best hybrid AUT
+P7 curve,8011,main,0.0,u=0.75,synergy of best hybrid,1e-05,0.0,1e-05,best hybrid AUT
+P7 curve,8011,main,0.0,u=0.875,synergy of best hybrid,-2e-05,-4e-05,-1e-05,best hybrid AUT
+P7 curve,8011,main,0.0,u=1,synergy of best hybrid,0.00012,3e-05,0.00026,best hybrid CON
+P7 curve,8011,main,2.0,u=0,synergy of best hybrid,0.01703,0.01523,0.01898,best hybrid ADV
+P7 curve,8011,main,2.0,u=0.125,synergy of best hybrid,0.01669,0.01517,0.01831,best hybrid VOT
+P7 curve,8011,main,2.0,u=0.25,synergy of best hybrid,0.01376,0.01264,0.01493,best hybrid VOT
+P7 curve,8011,main,2.0,u=0.375,synergy of best hybrid,0.00998,0.00903,0.01096,best hybrid VOT
+P7 curve,8011,main,2.0,u=0.5,synergy of best hybrid,0.00741,0.00654,0.00837,best hybrid VOT
+P7 curve,8011,main,2.0,u=0.625,synergy of best hybrid,0.00615,0.00527,0.007,best hybrid VOT
+P7 curve,8011,main,2.0,u=0.75,synergy of best hybrid,0.00471,0.00393,0.0055,best hybrid VOT
+P7 curve,8011,main,2.0,u=0.875,synergy of best hybrid,0.00381,0.00307,0.00452,best hybrid VOT
+P7 curve,8011,main,2.0,u=1,synergy of best hybrid,0.00493,0.00405,0.0059,best hybrid VOT
+P7 curve,8011,main,4.0,u=0,synergy of best hybrid,0.02269,0.02,0.0255,best hybrid ADV
+P7 curve,8011,main,4.0,u=0.125,synergy of best hybrid,0.0177,0.01575,0.01981,best hybrid ADV
+P7 curve,8011,main,4.0,u=0.25,synergy of best hybrid,0.01958,0.01752,0.02147,best hybrid ADV
+P7 curve,8011,main,4.0,u=0.375,synergy of best hybrid,0.02777,0.02599,0.0296,best hybrid ADV
+P7 curve,8011,main,4.0,u=0.5,synergy of best hybrid,0.03382,0.03186,0.03568,best hybrid VOT
+P7 curve,8011,main,4.0,u=0.625,synergy of best hybrid,0.04082,0.039,0.04275,best hybrid VOT
+P7 curve,8011,main,4.0,u=0.75,synergy of best hybrid,0.03766,0.03604,0.03929,best hybrid VOT
+P7 curve,8011,main,4.0,u=0.875,synergy of best hybrid,0.03054,0.02914,0.03206,best hybrid VOT
+P7 curve,8011,main,4.0,u=1,synergy of best hybrid,0.03118,0.0296,0.03283,best hybrid ADV
+P7 curve,8011,main,6.0,u=0,synergy of best hybrid,0.02272,0.02031,0.02513,best hybrid ADV
+P7 curve,8011,main,6.0,u=0.125,synergy of best hybrid,0.01566,0.01357,0.01776,best hybrid ADV
+P7 curve,8011,main,6.0,u=0.25,synergy of best hybrid,0.01462,0.01263,0.01672,best hybrid ADV
+P7 curve,8011,main,6.0,u=0.375,synergy of best hybrid,0.01699,0.01487,0.01902,best hybrid ADV
+P7 curve,8011,main,6.0,u=0.5,synergy of best hybrid,0.0189,0.01704,0.02086,best hybrid ADV
+P7 curve,8011,main,6.0,u=0.625,synergy of best hybrid,0.01973,0.01804,0.02136,best hybrid ADV
+P7 curve,8011,main,6.0,u=0.75,synergy of best hybrid,0.02273,0.02101,0.02446,best hybrid ADV
+P7 curve,8011,main,6.0,u=0.875,synergy of best hybrid,0.0235,0.02164,0.02538,best hybrid ADV
+P7 curve,8011,main,6.0,u=1,synergy of best hybrid,0.02007,0.0183,0.0218,best hybrid ADV
+P7 curve,8011,main,8.0,u=0,synergy of best hybrid,0.01965,0.01752,0.02188,best hybrid VOT
+P7 curve,8011,main,8.0,u=0.125,synergy of best hybrid,0.01118,0.00953,0.01317,best hybrid VOT
+P7 curve,8011,main,8.0,u=0.25,synergy of best hybrid,0.01056,0.00884,0.01221,best hybrid ADV
+P7 curve,8011,main,8.0,u=0.375,synergy of best hybrid,0.00976,0.00774,0.01174,best hybrid ADV
+P7 curve,8011,main,8.0,u=0.5,synergy of best hybrid,0.0095,0.00771,0.01118,best hybrid ADV
+P7 curve,8011,main,8.0,u=0.625,synergy of best hybrid,0.00809,0.00652,0.00991,best hybrid ADV
+P7 curve,8011,main,8.0,u=0.75,synergy of best hybrid,0.00926,0.0075,0.01101,best hybrid ADV
+P7 curve,8011,main,8.0,u=0.875,synergy of best hybrid,0.01099,0.00929,0.01283,best hybrid ADV
+P7 curve,8011,main,8.0,u=1,synergy of best hybrid,0.00959,0.00782,0.01128,best hybrid ADV
+P7 mechanism,8011,main,2.0,"MA corner sigma_h 0.12, n_train 100",synergy: corner - mean of adjacent one-bad corners,0.00216,0.00108,0.00325,corner is the minimum cell: False
+P7 mechanism,8011,main,4.0,"MA corner sigma_h 0.12, n_train 100",synergy: corner - mean of adjacent one-bad corners,0.01917,0.01699,0.02135,corner is the minimum cell: False
+P7 mechanism,8011,main,6.0,"MA corner sigma_h 0.12, n_train 100",synergy: corner - mean of adjacent one-bad corners,-0.00095,-0.00259,0.00068,corner is the minimum cell: False
+split,8011,main,2.0,u=0,information,0.014,0.01234,0.01566,
+split,8011,main,2.0,u=0,breadth,0.00303,0.0019,0.00416,
+split,8011,main,2.0,u=0,reach,0.00998,0.00816,0.01181,
+split,8011,main,2.0,u=0.25,information,0.03396,0.03255,0.03538,
+split,8011,main,2.0,u=0.25,breadth,-0.00059,-0.00191,0.00074,
+split,8011,main,2.0,u=0.25,reach,0.00761,0.00662,0.0086,
+split,8011,main,2.0,u=0.5,information,0.06418,0.06265,0.06571,
+split,8011,main,2.0,u=0.5,breadth,-0.00377,-0.00518,-0.00235,
+split,8011,main,2.0,u=0.5,reach,0.01358,0.01248,0.01467,
+split,8011,main,2.0,u=0.75,information,0.08308,0.08154,0.08462,
+split,8011,main,2.0,u=0.75,breadth,-0.00378,-0.00551,-0.00206,
+split,8011,main,2.0,u=0.75,reach,0.01673,0.01565,0.0178,
+split,8011,main,2.0,u=1,information,0.07912,0.07719,0.08104,
+split,8011,main,2.0,u=1,breadth,0.00232,0.00052,0.00412,
+split,8011,main,2.0,u=1,reach,0.01302,0.01153,0.0145,
+split,8011,main,4.0,u=0,information,0.01808,0.01562,0.02054,
+split,8011,main,4.0,u=0,breadth,0.00461,0.00302,0.0062,
+split,8011,main,4.0,u=0,reach,0.01713,0.0149,0.01936,
+split,8011,main,4.0,u=0.25,information,0.01818,0.01636,0.02,
+split,8011,main,4.0,u=0.25,breadth,0.0014,-0.00023,0.00303,
+split,8011,main,4.0,u=0.25,reach,0.00538,0.00376,0.00699,
+split,8011,main,4.0,u=0.5,information,0.0341,0.03231,0.03588,
+split,8011,main,4.0,u=0.5,breadth,-0.00163,-0.0033,5e-05,
+split,8011,main,4.0,u=0.5,reach,0.00487,0.00353,0.00621,
+split,8011,main,4.0,u=0.75,information,0.0457,0.04405,0.04735,
+split,8011,main,4.0,u=0.75,breadth,-0.00196,-0.0037,-0.00023,
+split,8011,main,4.0,u=0.75,reach,0.00691,0.00552,0.0083,
+split,8011,main,4.0,u=1,information,0.0444,0.04247,0.04633,
+split,8011,main,4.0,u=1,breadth,0.00098,-0.0007,0.00266,
+split,8011,main,4.0,u=1,reach,0.00925,0.00778,0.01072,
+split,8011,main,6.0,u=0,information,0.01174,0.00941,0.01407,
+split,8011,main,6.0,u=0,breadth,0.01098,0.00933,0.01262,
+split,8011,main,6.0,u=0,reach,0.01873,0.0167,0.02077,
+split,8011,main,6.0,u=0.25,information,0.01106,0.00908,0.01304,
+split,8011,main,6.0,u=0.25,breadth,0.00356,0.00168,0.00544,
+split,8011,main,6.0,u=0.25,reach,0.0079,0.0061,0.00971,
+split,8011,main,6.0,u=0.5,information,0.01846,0.01658,0.02033,
+split,8011,main,6.0,u=0.5,breadth,0.00045,-0.00136,0.00225,
+split,8011,main,6.0,u=0.5,reach,0.00534,0.00356,0.00712,
+split,8011,main,6.0,u=0.75,information,0.02458,0.02284,0.02632,
+split,8011,main,6.0,u=0.75,breadth,-0.00185,-0.00348,-0.00022,
+split,8011,main,6.0,u=0.75,reach,0.00458,0.00305,0.00612,
+split,8011,main,6.0,u=1,information,0.02153,0.01981,0.02326,
+split,8011,main,6.0,u=1,breadth,-0.00146,-0.00312,0.0002,
+split,8011,main,6.0,u=1,reach,0.00596,0.00417,0.00775,
+split,8011,main,8.0,u=0,information,-0.00072,-0.00245,0.00101,
+split,8011,main,8.0,u=0,breadth,0.01793,0.01623,0.01962,
+split,8011,main,8.0,u=0,reach,0.01587,0.01409,0.01764,
+split,8011,main,8.0,u=0.25,information,0.00508,0.0033,0.00687,
+split,8011,main,8.0,u=0.25,breadth,0.00548,0.00372,0.00724,
+split,8011,main,8.0,u=0.25,reach,0.00631,0.0046,0.00802,
+split,8011,main,8.0,u=0.5,information,0.00986,0.00805,0.01168,
+split,8011,main,8.0,u=0.5,breadth,-0.00036,-0.00223,0.00151,
+split,8011,main,8.0,u=0.5,reach,0.00365,0.00186,0.00545,
+split,8011,main,8.0,u=0.75,information,0.00997,0.00812,0.01182,
+split,8011,main,8.0,u=0.75,breadth,-0.00071,-0.00243,0.00101,
+split,8011,main,8.0,u=0.75,reach,0.00148,-0.00027,0.00322,
+split,8011,main,8.0,u=1,information,0.00966,0.00798,0.01133,
+split,8011,main,8.0,u=1,breadth,-7e-05,-0.00166,0.00152,
+split,8011,main,8.0,u=1,reach,0.00607,0.0044,0.00773,
+prototype check,8011,main,,,C1,,,,holds: 10 of 10 cells: information > breadth
+prototype check,8011,main,,,C2,,,,"holds: K=8, u=0: breadth > 0 and information not > 0"
+prototype check,8011,main,,,C3,,,,"fails: K=6 and K=8 at u=1: information < 0 (CI); K=6: +0.0215 [+0.0198, +0.0233]; K=8: +0.0097 [+0.0080, +0.0113]"
+map MA,8011,main,2.0,"sigma_h=0.02, n_train=800",winner ADV - runner-up VOT,0.00994,0.00923,0.01065,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.02, n_train=625",winner ADV - runner-up VOT,0.01031,0.00969,0.01093,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.02, n_train=450",winner ADV - runner-up VOT,0.01018,0.00951,0.01086,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.02, n_train=275",winner ADV - runner-up VOT,0.01096,0.01027,0.01164,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.02, n_train=100",winner ADV - runner-up HUM,0.01098,0.00981,0.01214,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.045, n_train=800",winner VOT - runner-up ADV,0.00281,0.00215,0.00348,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.045, n_train=625",winner VOT - runner-up ADV,0.0021,0.00146,0.00274,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.045, n_train=450",winner VOT - runner-up ADV,0.00179,0.00117,0.00241,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.045, n_train=275",winner VOT - runner-up ADV,0.00116,0.00043,0.00189,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.045, n_train=100",winner ADV - runner-up VOT,0.00607,0.00513,0.007,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.07, n_train=800",winner VOT - runner-up CON,0.00277,0.00193,0.00361,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.07, n_train=625",winner VOT - runner-up CON,0.0027,0.00184,0.00355,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.07, n_train=450",winner VOT - runner-up CON,0.00248,0.00163,0.00332,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.07, n_train=275",winner VOT - runner-up CON,0.00336,0.00241,0.00431,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.07, n_train=100",winner VOT - runner-up ADV,0.00469,0.00382,0.00556,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.095, n_train=800",winner CON - runner-up AUT,0.00257,0.00213,0.00302,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.095, n_train=625",winner CON - runner-up AUT,0.00273,0.0023,0.00316,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.095, n_train=450",winner CON - runner-up AUT,0.00303,0.00255,0.00351,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.095, n_train=275",winner CON - runner-up VOT,0.00378,0.00289,0.00467,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.095, n_train=100",winner CON - runner-up VOT,0.00177,0.00069,0.00285,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.12, n_train=800",winner CON - runner-up AUT,0.00172,0.00134,0.00209,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.12, n_train=625",winner CON - runner-up AUT,0.00173,0.00135,0.0021,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.12, n_train=450",winner CON - runner-up AUT,0.00198,0.0016,0.00237,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.12, n_train=275",winner CON - runner-up AUT,0.00299,0.00246,0.00352,distinguishable
+map MA,8011,main,2.0,"sigma_h=0.12, n_train=100",winner CON - runner-up VOT,0.00735,0.00623,0.00847,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.02, n_train=800",winner ADV - runner-up VOT,0.013,0.01186,0.01413,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.02, n_train=625",winner ADV - runner-up VOT,0.01131,0.01005,0.01258,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.02, n_train=450",winner ADV - runner-up VOT,0.01285,0.01177,0.01392,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.02, n_train=275",winner ADV - runner-up VOT,0.01193,0.01071,0.01315,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.02, n_train=100",winner ADV - runner-up HUM,0.00923,0.00768,0.01079,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.045, n_train=800",winner ADV - runner-up VOT,0.00781,0.00669,0.00893,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.045, n_train=625",winner ADV - runner-up VOT,0.00836,0.00727,0.00946,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.045, n_train=450",winner ADV - runner-up VOT,0.00913,0.00798,0.01029,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.045, n_train=275",winner ADV - runner-up VOT,0.00961,0.00842,0.01079,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.045, n_train=100",winner ADV - runner-up HUM,0.01091,0.00919,0.01264,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.07, n_train=800",winner VOT - runner-up ADV,0.00205,0.00108,0.00303,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.07, n_train=625",winner VOT - runner-up ADV,0.00213,0.00106,0.0032,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.07, n_train=450",winner VOT - runner-up ADV,0.00135,0.00022,0.00248,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.07, n_train=275",winner ADV - runner-up VOT,0.00029,-0.00074,0.00131,not distinguishable
+map MA,8011,main,4.0,"sigma_h=0.07, n_train=100",winner ADV - runner-up VOT,0.00386,0.00262,0.0051,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.095, n_train=800",winner VOT - runner-up ADV,0.00832,0.00734,0.0093,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.095, n_train=625",winner VOT - runner-up ADV,0.00808,0.00716,0.009,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.095, n_train=450",winner VOT - runner-up ADV,0.00791,0.00681,0.009,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.095, n_train=275",winner VOT - runner-up ADV,0.00668,0.0056,0.00777,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.095, n_train=100",winner VOT - runner-up ADV,0.0019,0.00068,0.00311,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.12, n_train=800",winner VOT - runner-up CON,0.00334,0.00196,0.00473,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.12, n_train=625",winner VOT - runner-up CON,0.00274,0.0013,0.00418,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.12, n_train=450",winner VOT - runner-up CON,0.00247,0.00113,0.00381,distinguishable
+map MA,8011,main,4.0,"sigma_h=0.12, n_train=275",winner VOT - runner-up CON,0.00088,-0.00083,0.00259,not distinguishable
+map MA,8011,main,4.0,"sigma_h=0.12, n_train=100",winner VOT - runner-up CON,0.00148,-0.00046,0.00341,not distinguishable
+map MA,8011,main,6.0,"sigma_h=0.02, n_train=800",winner ADV - runner-up VOT,0.00418,0.00286,0.0055,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.02, n_train=625",winner ADV - runner-up VOT,0.00424,0.00277,0.00572,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.02, n_train=450",winner ADV - runner-up VOT,0.00362,0.00231,0.00493,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.02, n_train=275",winner ADV - runner-up VOT,0.00457,0.00316,0.00598,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.02, n_train=100",winner ADV - runner-up VOT,0.00384,0.00248,0.0052,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.045, n_train=800",winner ADV - runner-up VOT,0.0054,0.00399,0.0068,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.045, n_train=625",winner ADV - runner-up VOT,0.00772,0.00626,0.00918,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.045, n_train=450",winner ADV - runner-up VOT,0.0059,0.00462,0.00717,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.045, n_train=275",winner ADV - runner-up VOT,0.00554,0.00394,0.00714,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.045, n_train=100",winner ADV - runner-up VOT,0.00627,0.0049,0.00764,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.07, n_train=800",winner ADV - runner-up VOT,0.00096,-0.00023,0.00215,not distinguishable
+map MA,8011,main,6.0,"sigma_h=0.07, n_train=625",winner ADV - runner-up VOT,0.00227,0.00092,0.00361,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.07, n_train=450",winner ADV - runner-up VOT,0.00133,-0.00018,0.00283,not distinguishable
+map MA,8011,main,6.0,"sigma_h=0.07, n_train=275",winner ADV - runner-up VOT,0.0026,0.00119,0.00401,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.07, n_train=100",winner ADV - runner-up VOT,0.00418,0.00279,0.00557,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.095, n_train=800",winner VOT - runner-up ADV,0.0025,0.00138,0.00363,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.095, n_train=625",winner VOT - runner-up ADV,0.00267,0.0015,0.00384,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.095, n_train=450",winner VOT - runner-up ADV,0.00158,0.00042,0.00273,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.095, n_train=275",winner VOT - runner-up ADV,0.00119,2e-05,0.00237,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.095, n_train=100",winner ADV - runner-up VOT,0.00106,0.0,0.00212,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.12, n_train=800",winner VOT - runner-up ADV,0.00504,0.00391,0.00617,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.12, n_train=625",winner VOT - runner-up ADV,0.00495,0.00392,0.00599,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.12, n_train=450",winner VOT - runner-up ADV,0.00414,0.00305,0.00524,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.12, n_train=275",winner VOT - runner-up ADV,0.00279,0.00171,0.00387,distinguishable
+map MA,8011,main,6.0,"sigma_h=0.12, n_train=100",winner VOT - runner-up ADV,0.00144,0.00035,0.00253,distinguishable
+country range LC,8011,main,2.0,all 40,winner CON - runner-up VOT,0.00144,0.00098,0.00191,"distinguishable; settings won: CON 55%, VOT 30%, ADV 15%"
+country range LC,8011,main,4.0,all 40,winner ADV - runner-up VOT,0.00502,0.00445,0.00559,"distinguishable; settings won: ADV 75%, VOT 25%"
+country range LC,8011,main,6.0,all 40,winner ADV - runner-up VOT,0.00629,0.00586,0.00671,"distinguishable; settings won: ADV 98%, HUM 2%"
+country range LC,8011,main,2.0,B >= 2,winner CON - runner-up VOT,0.00219,0.00165,0.00272,"distinguishable; settings won: CON 67%, VOT 20%, ADV 13%"
+country range LC,8011,main,4.0,B >= 2,winner ADV - runner-up VOT,0.00424,0.00359,0.0049,"distinguishable; settings won: ADV 67%, VOT 33%"
+country range LC,8011,main,6.0,B >= 2,winner ADV - runner-up VOT,0.00589,0.00539,0.00639,distinguishable; settings won: ADV 100%
+robustness,8010,block,,,P4a,,,,not supported
+robustness,8010,block,,,P4b,,,,not supported
+robustness,8010,block,,,P5,,,,not supported
+robustness,8010,block,,,P6,,,,supported
+robustness,8010,block,,,P7,,,,not distinguished
+robustness,8010,block,,,C1,,,,holds
+robustness,8010,block,,,C2,,,,holds
+robustness,8010,block,,,C3,,,,fails
+robustness,8010,block,,,info_k2_u05,0.06279,,,
+robustness,8010,block,,,info_k6_u1,0.02247,,,
+robustness,8010,block,,,info_k8_u1,0.01028,,,
+robustness,8010,block,,,breadth_k8_u0,0.0153,,,
+robustness,8010,retrain5,,,P4a,,,,not supported
+robustness,8010,retrain5,,,P4b,,,,not supported
+robustness,8010,retrain5,,,P5,,,,not supported
+robustness,8010,retrain5,,,P6,,,,not supported
+robustness,8010,retrain5,,,P7,,,,not supported
+robustness,8010,retrain5,,,C1,,,,holds
+robustness,8010,retrain5,,,C2,,,,fails
+robustness,8010,retrain5,,,C3,,,,fails
+robustness,8010,retrain5,,,info_k2_u05,0.07914,,,
+robustness,8010,retrain5,,,info_k6_u1,0.03702,,,
+robustness,8010,retrain5,,,info_k8_u1,0.02002,,,
+robustness,8010,retrain5,,,breadth_k8_u0,0.0155,,,
+robustness,8010,retrain10,,,P4a,,,,not supported
+robustness,8010,retrain10,,,P4b,,,,not supported
+robustness,8010,retrain10,,,P5,,,,not supported
+robustness,8010,retrain10,,,P6,,,,not distinguished
+robustness,8010,retrain10,,,P7,,,,supported
+robustness,8010,retrain10,,,C1,,,,holds
+robustness,8010,retrain10,,,C2,,,,fails
+robustness,8010,retrain10,,,C3,,,,fails
+robustness,8010,retrain10,,,info_k2_u05,0.07283,,,
+robustness,8010,retrain10,,,info_k6_u1,0.03022,,,
+robustness,8010,retrain10,,,info_k8_u1,0.01423,,,
+robustness,8010,retrain10,,,breadth_k8_u0,0.0155,,,
+robustness,8010,retrain40,,,P4a,,,,not supported
+robustness,8010,retrain40,,,P4b,,,,not supported
+robustness,8010,retrain40,,,P5,,,,not supported
+robustness,8010,retrain40,,,P6,,,,supported
+robustness,8010,retrain40,,,P7,,,,not distinguished
+robustness,8010,retrain40,,,C1,,,,holds
+robustness,8010,retrain40,,,C2,,,,holds
+robustness,8010,retrain40,,,C3,,,,fails
+robustness,8010,retrain40,,,info_k2_u05,0.04929,,,
+robustness,8010,retrain40,,,info_k6_u1,0.01063,,,
+robustness,8010,retrain40,,,info_k8_u1,0.00368,,,
+robustness,8010,retrain40,,,breadth_k8_u0,0.0155,,,
+robustness,8010,retrain_never,,,P4a,,,,not supported
+robustness,8010,retrain_never,,,P4b,,,,not supported
+robustness,8010,retrain_never,,,P5,,,,not supported
+robustness,8010,retrain_never,,,P6,,,,supported
+robustness,8010,retrain_never,,,P7,,,,not supported
+robustness,8010,retrain_never,,,C1,,,,holds
+robustness,8010,retrain_never,,,C2,,,,holds
+robustness,8010,retrain_never,,,C3,,,,fails
+robustness,8010,retrain_never,,,info_k2_u05,0.02907,,,
+robustness,8010,retrain_never,,,info_k6_u1,-0.0018,,,
+robustness,8010,retrain_never,,,info_k8_u1,-0.00452,,,
+robustness,8010,retrain_never,,,breadth_k8_u0,0.0155,,,
+robustness,8010,flag0.02,,,P4a,,,,not supported
+robustness,8010,flag0.02,,,P4b,,,,not supported
+robustness,8010,flag0.02,,,P5,,,,not supported
+robustness,8010,flag0.02,,,P6,,,,supported
+robustness,8010,flag0.02,,,P7,,,,not supported
+robustness,8010,flag0.02,,,C1,,,,holds
+robustness,8010,flag0.02,,,C2,,,,holds
+robustness,8010,flag0.02,,,C3,,,,fails
+robustness,8010,flag0.02,,,info_k2_u05,0.06348,,,
+robustness,8010,flag0.02,,,info_k6_u1,0.02167,,,
+robustness,8010,flag0.02,,,info_k8_u1,0.00856,,,
+robustness,8010,flag0.02,,,breadth_k8_u0,0.0155,,,
+robustness,8010,flag0.05,,,P4a,,,,not supported
+robustness,8010,flag0.05,,,P4b,,,,not supported
+robustness,8010,flag0.05,,,P5,,,,not supported
+robustness,8010,flag0.05,,,P6,,,,supported
+robustness,8010,flag0.05,,,P7,,,,not supported
+robustness,8010,flag0.05,,,C1,,,,holds
+robustness,8010,flag0.05,,,C2,,,,holds
+robustness,8010,flag0.05,,,C3,,,,fails
+robustness,8010,flag0.05,,,info_k2_u05,0.06348,,,
+robustness,8010,flag0.05,,,info_k6_u1,0.02167,,,
+robustness,8010,flag0.05,,,info_k8_u1,0.00856,,,
+robustness,8010,flag0.05,,,breadth_k8_u0,0.0155,,,
+robustness,8010,flag0.20,,,P4a,,,,not supported
+robustness,8010,flag0.20,,,P4b,,,,not supported
+robustness,8010,flag0.20,,,P5,,,,not supported
+robustness,8010,flag0.20,,,P6,,,,supported
+robustness,8010,flag0.20,,,P7,,,,not supported
+robustness,8010,flag0.20,,,C1,,,,holds
+robustness,8010,flag0.20,,,C2,,,,holds
+robustness,8010,flag0.20,,,C3,,,,fails
+robustness,8010,flag0.20,,,info_k2_u05,0.06348,,,
+robustness,8010,flag0.20,,,info_k6_u1,0.02167,,,
+robustness,8010,flag0.20,,,info_k8_u1,0.00856,,,
+robustness,8010,flag0.20,,,breadth_k8_u0,0.0155,,,
+robustness,8010,radius1,,,P4a,,,,not supported
+robustness,8010,radius1,,,P4b,,,,not supported
+robustness,8010,radius1,,,P5,,,,not supported
+robustness,8010,radius1,,,P6,,,,not supported
+robustness,8010,radius1,,,P7,,,,supported
+robustness,8010,radius1,,,C1,,,,holds
+robustness,8010,radius1,,,C2,,,,fails
+robustness,8010,radius1,,,C3,,,,fails
+robustness,8010,radius1,,,info_k2_u05,0.04668,,,
+robustness,8010,radius1,,,info_k6_u1,0.01537,,,
+robustness,8010,radius1,,,info_k8_u1,0.00389,,,
+robustness,8010,radius1,,,breadth_k8_u0,-0.0013,,,
+robustness,8010,radius2,,,P4a,,,,not supported
+robustness,8010,radius2,,,P4b,,,,not supported
+robustness,8010,radius2,,,P5,,,,not supported
+robustness,8010,radius2,,,P6,,,,supported
+robustness,8010,radius2,,,P7,,,,not distinguished
+robustness,8010,radius2,,,C1,,,,holds
+robustness,8010,radius2,,,C2,,,,holds
+robustness,8010,radius2,,,C3,,,,fails
+robustness,8010,radius2,,,info_k2_u05,0.0616,,,
+robustness,8010,radius2,,,info_k6_u1,0.02028,,,
+robustness,8010,radius2,,,info_k8_u1,0.00766,,,
+robustness,8010,radius2,,,breadth_k8_u0,0.00998,,,
+robustness,8010,radius4,,,P4a,,,,not supported
+robustness,8010,radius4,,,P4b,,,,not supported
+robustness,8010,radius4,,,P5,,,,not supported
+robustness,8010,radius4,,,P6,,,,supported
+robustness,8010,radius4,,,P7,,,,not supported
+robustness,8010,radius4,,,C1,,,,holds
+robustness,8010,radius4,,,C2,,,,holds
+robustness,8010,radius4,,,C3,,,,fails
+robustness,8010,radius4,,,info_k2_u05,0.06322,,,
+robustness,8010,radius4,,,info_k6_u1,0.02315,,,
+robustness,8010,radius4,,,info_k8_u1,0.00956,,,
+robustness,8010,radius4,,,breadth_k8_u0,0.01812,,,
+robustness,8010,ai_order3,,,P4a,,,,not supported
+robustness,8010,ai_order3,,,P4b,,,,not supported
+robustness,8010,ai_order3,,,P5,,,,not supported
+robustness,8010,ai_order3,,,P6,,,,not supported
+robustness,8010,ai_order3,,,P7,,,,not supported
+robustness,8010,ai_order3,,,C1,,,,holds
+robustness,8010,ai_order3,,,C2,,,,fails
+robustness,8010,ai_order3,,,C3,,,,fails
+robustness,8010,ai_order3,,,info_k2_u05,0.06992,,,
+robustness,8010,ai_order3,,,info_k6_u1,0.04406,,,
+robustness,8010,ai_order3,,,info_k8_u1,0.03637,,,
+robustness,8010,ai_order3,,,breadth_k8_u0,0.0155,,,
+robustness,8010,own_history,,,P4a,,,,not supported
+robustness,8010,own_history,,,P4b,,,,not distinguished
+robustness,8010,own_history,,,P5,,,,not supported
+robustness,8010,own_history,,,P6,,,,supported
+robustness,8010,own_history,,,P7,,,,not supported
+robustness,8010,own_history,,,C1,,,,holds
+robustness,8010,own_history,,,C2,,,,holds
+robustness,8010,own_history,,,C3,,,,fails
+robustness,8010,own_history,,,info_k2_u05,0.03935,,,
+robustness,8010,own_history,,,info_k6_u1,0.02017,,,
+robustness,8010,own_history,,,info_k8_u1,0.0131,,,
+robustness,8010,own_history,,,breadth_k8_u0,0.0155,,,
+robustness,8010,T120,,,P4a,,,,not supported
+robustness,8010,T120,,,P4b,,,,not supported
+robustness,8010,T120,,,P5,,,,not supported
+robustness,8010,T120,,,P6,,,,supported
+robustness,8010,T120,,,P7,,,,not distinguished
+robustness,8010,T120,,,C1,,,,holds
+robustness,8010,T120,,,C2,,,,holds
+robustness,8010,T120,,,C3,,,,fails
+robustness,8010,T120,,,info_k2_u05,0.06322,,,
+robustness,8010,T120,,,info_k6_u1,0.0226,,,
+robustness,8010,T120,,,info_k8_u1,0.00981,,,
+robustness,8010,T120,,,breadth_k8_u0,0.01985,,,
+robustness,8010,untuned,,,P4a,,,,not supported
+robustness,8010,untuned,,,P4b,,,,not supported
+robustness,8010,untuned,,,P5,,,,not supported
+robustness,8010,untuned,,,P6,,,,supported
+robustness,8010,untuned,,,P7,,,,not supported
+robustness,8010,untuned,,,C1,,,,holds
+robustness,8010,untuned,,,C2,,,,holds
+robustness,8010,untuned,,,C3,,,,holds
+robustness,8010,untuned,,,info_k2_u05,0.0636,,,
+robustness,8010,untuned,,,info_k6_u1,-0.00321,,,
+robustness,8010,untuned,,,info_k8_u1,-0.00829,,,
+robustness,8010,untuned,,,breadth_k8_u0,0.0155,,,
+superseded verdict,8008,untuned AI,,,P4a,,,,not supported (superseded by Amendment 2)
+superseded verdict,8008,untuned AI,,,P4b,,,,not supported (superseded by Amendment 2)
+superseded verdict,8008,untuned AI,,,P5,,,,not supported (superseded by Amendment 2)
+superseded verdict,8008,untuned AI,,,P6,,,,supported (superseded by Amendment 2)
+superseded verdict,8008,untuned AI,,,P7,,,,not supported (superseded by Amendment 2)
+superseded verdict,8008,untuned AI,,,C1,,,,holds (superseded by Amendment 2)
+superseded verdict,8008,untuned AI,,,C2,,,,holds (superseded by Amendment 2)
+superseded verdict,8008,untuned AI,,,C3,,,,holds (superseded by Amendment 2)
+superseded verdict,8009,untuned AI,,,P4a,,,,not supported (superseded by Amendment 2)
+superseded verdict,8009,untuned AI,,,P4b,,,,not supported (superseded by Amendment 2)
+superseded verdict,8009,untuned AI,,,P5,,,,not supported (superseded by Amendment 2)
+superseded verdict,8009,untuned AI,,,P6,,,,supported (superseded by Amendment 2)
+superseded verdict,8009,untuned AI,,,P7,,,,not supported (superseded by Amendment 2)
+superseded verdict,8009,untuned AI,,,C1,,,,holds (superseded by Amendment 2)
+superseded verdict,8009,untuned AI,,,C2,,,,holds (superseded by Amendment 2)
+superseded verdict,8009,untuned AI,,,C3,,,,holds (superseded by Amendment 2)

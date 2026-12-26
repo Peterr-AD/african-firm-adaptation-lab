@@ -1,0 +1,76 @@
+# The dashboard's look: the colors and fonts of the website (site/style.css).
+# With a light and a dark theme, Streamlit follows the visitor's device and
+# shows its own switch in the menu at the top right.
+
+[server]
+enableStaticServing = true          # serves the fonts in app/static
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+font = "Red Hat Text, sans-serif"
+headingFont = "Red Hat Display, sans-serif"
+baseRadius = "6px"
+headingFontWeights = [800, 800, 700, 700, 700, 700]
+headingFontSizes = ["2.6rem", "1.75rem", "1.3rem", "1.1rem", "1rem", "1rem"]
+
+[[theme.fontFaces]]
+family = "Red Hat Display"
+url = "app/static/red-hat-display-700.woff2"
+weight = 700
+
+[[theme.fontFaces]]
+family = "Red Hat Display"
+url = "app/static/red-hat-display-800.woff2"
+weight = 800
+
+[[theme.fontFaces]]
+family = "Red Hat Text"
+url = "app/static/red-hat-text-400.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Red Hat Text"
+url = "app/static/red-hat-text-500.woff2"
+weight = 500
+
+[[theme.fontFaces]]
+family = "Red Hat Text"
+url = "app/static/red-hat-text-700.woff2"
+weight = 700
+
+[theme.light]
+primaryColor = "#2149c9"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#eef2ff"
+textColor = "#11162b"
+linkColor = "#2149c9"
+borderColor = "#d5d9e8"
+
+[theme.light.sidebar]
+primaryColor = "#ffd23f"
+backgroundColor = "#2149c9"
+secondaryBackgroundColor = "#1a3aa3"
+textColor = "#ffffff"
+linkColor = "#ffffff"
+borderColor = "#1a3aa3"
+
+[theme.dark]
+primaryColor = "#5f82f5"
+backgroundColor = "#0c1022"
+secondaryBackgroundColor = "#141a35"
+textColor = "#eef0fa"
+linkColor = "#8ba7ff"
+borderColor = "#2b3357"
+
+[theme.dark.sidebar]
+primaryColor = "#ffd23f"
+backgroundColor = "#0a0e20"
+secondaryBackgroundColor = "#1c2447"
+textColor = "#ffffff"
+linkColor = "#ffffff"
+borderColor = "#2b3357"

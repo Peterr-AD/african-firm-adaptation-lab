@@ -1,0 +1,51 @@
+# Builds the website and puts it on GitHub Pages:
+# https://peterr-ad.github.io/african-firm-adaptation-lab/
+#
+# It starts only by hand (Actions, "website", "Run workflow"). On a free account GitHub
+# Pages needs a public repository, and in Settings, Pages, the source must be
+# "GitHub Actions".
+name: website
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: website
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-lock.txt
+      - run: pip install -r requirements-lock.txt
+      - run: python -m src.site.build
+      - name: The numbers in the repository are those of the tables
+        run: git diff --exit-code
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: outputs/site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

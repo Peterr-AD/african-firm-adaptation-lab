@@ -1,0 +1,9 @@
+# Only what the dashboard needs, pinned. Used by Streamlit Community Cloud,
+# which reads this file before the one in the repo root. Python 3.13.
+streamlit==1.69.0
+altair==6.4.0
+numpy==2.3.3
+pandas==2.3.3
+scipy==1.18.1
+scikit-learn==1.6.1
+lightgbm==4.6.0

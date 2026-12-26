@@ -1,0 +1,13 @@
+level,r,version,stable,leaning,open
+design,0.0,none,6,11,7
+design,0.0,simple,15,5,4
+design,0.0,tuned,7,6,11
+design,0.8,none,1,9,14
+design,0.8,simple,15,5,4
+design,0.8,tuned,11,6,7
+family,0.0,none,14,8,2
+family,0.0,simple,15,5,4
+family,0.0,tuned,18,5,1
+family,0.8,none,10,8,6
+family,0.8,simple,15,5,4
+family,0.8,tuned,13,6,5

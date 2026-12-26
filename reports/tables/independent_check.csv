@@ -1,0 +1,19 @@
+cell,reading,design,structure,k,turbulence,settings,independent,main,difference,se,z
+1,as read,centralized,random,4,0.050000,"noise 0.05, looks 12",0.915142,0.916060,-0.000918,0.001043,-0.880628
+2,as read,centralized,block,6,0.050000,"noise 0.1, looks 4",0.791167,0.791712,-0.000545,0.001196,-0.455366
+3,as read,centralized,random,2,0.050000,"noise 0.02, looks 2",0.936508,0.935357,0.001151,0.001273,0.904718
+4,as read,"centralized, rechecks",random,4,0.050000,"noise 0.1, looks 12",0.884762,0.885804,-0.001041,0.001266,-0.822547
+5,as read,"centralized, rechecks",block,4,0.050000,"noise 0.05, looks 4",0.899438,0.898648,0.000790,0.001383,0.570851
+6,as read,"centralized, rechecks",random,6,0.050000,"noise 0.1, looks 4, r 0.8",0.809065,0.808276,0.000789,0.001287,0.613106
+7,as read,decentralized,random,4,0.050000,"noise 0.05, rho 1",0.723215,0.724076,-0.000861,0.001846,-0.466627
+8,as read,decentralized,block,2,0.050000,"noise 0.1, rho 0.577",0.894935,0.893530,0.001406,0.001045,1.345554
+9,as read,human only,random,4,0.150000,"noise 0.07, looks 4",0.840960,0.839643,0.001317,0.001022,1.288619
+10,as read,AI advisory,random,2,0.150000,"noise 0.07, looks 4, cases 450, label_noise 0.02",0.916202,0.916657,-0.000455,0.000927,-0.490639
+11,as read,AI advisory,random,4,0.050000,"noise 0.05, looks 4, cases 450, label_noise 0.02",0.911392,0.910719,0.000673,0.001430,0.470553
+12,as read,AI advisory,random,6,0.050000,"noise 0.1, looks 3, cases 100, label_noise 0.1",0.796240,0.796713,-0.000472,0.001330,-0.354922
+10,0/1 coding,AI advisory,random,2,0.150000,"noise 0.07, looks 4, cases 450, label_noise 0.02",0.916041,0.916657,-0.000616,0.000942,-0.653282
+11,0/1 coding,AI advisory,random,4,0.050000,"noise 0.05, looks 4, cases 450, label_noise 0.02",0.911387,0.910719,0.000667,0.001457,0.457891
+12,0/1 coding,AI advisory,random,6,0.050000,"noise 0.1, looks 3, cases 100, label_noise 0.1",0.788100,0.796713,-0.008613,0.001411,-6.102224
+10,no extra own option,AI advisory,random,2,0.150000,"noise 0.07, looks 4, cases 450, label_noise 0.02",0.916439,0.916657,-0.000217,0.000987,-0.220416
+11,no extra own option,AI advisory,random,4,0.050000,"noise 0.05, looks 4, cases 450, label_noise 0.02",0.908991,0.910719,-0.001728,0.001414,-1.222611
+12,no extra own option,AI advisory,random,6,0.050000,"noise 0.1, looks 3, cases 100, label_noise 0.1",0.796210,0.796713,-0.000503,0.001277,-0.393877

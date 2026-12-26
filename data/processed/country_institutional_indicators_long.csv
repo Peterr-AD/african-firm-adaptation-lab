@@ -1,0 +1,138 @@
+country_iso3,country_name,column,code,source,year,value,obs_status,retrieved_utc,flag,used
+ETH,Ethiopia,dig_es_website_pct,WB_ES_T_T5,World Bank Enterprise Surveys (Data360),2025,23.632769,A,2026-10-24T16:44:54+00:00,,True
+ETH,Ethiopia,dig_internet_users_pct,IT.NET.USER.ZS,World Bank WDI,2024,21.94129944,,2026-10-23T15:17:20+00:00,,True
+ETH,Ethiopia,dig_mobile_subs_per100,IT.CEL.SETS.P2,World Bank WDI,2024,65.0825091944922,,2026-10-23T15:17:21+00:00,,True
+ETH,Ethiopia,fin_account_ownership_pct,FX.OWN.TOTL.ZS,Global Findex (via WDI),2024,48.8302767819942,,2026-10-23T15:17:19+00:00,,True
+ETH,Ethiopia,fin_es_bank_loan_pct,WB_ES_T_FIN14,World Bank Enterprise Surveys (Data360),2025,23.451155,A,2026-10-24T16:44:42+00:00,,True
+ETH,Ethiopia,fin_es_finance_constraint_pct,WB_ES_T_FIN16,World Bank Enterprise Surveys (Data360),2025,56.806171,A,2026-10-24T16:44:48+00:00,,True
+ETH,Ethiopia,fin_private_credit_gdp_pct,FS.AST.PRVT.GD.ZS,World Bank WDI,2008,17.7101483486321,,2026-10-23T15:17:17+00:00,"SUPERSEDED by IMF Country Report No. 26/20 (Jan 2026), Ethiopia: Fourth Review under the ECF; data from National Bank of Ethiopia (2024)",False
+ETH,Ethiopia,fric_control_of_corruption_est,GOV_WGI_CC.EST,Worldwide Governance Indicators,2025,-0.3743932,,2026-10-23T15:17:22+00:00,,True
+ETH,Ethiopia,fric_es_bribery_incidence_pct,WB_ES_T_GRAFT3,World Bank Enterprise Surveys (Data360),2025,17.677547,A,2026-10-24T16:45:00+00:00,,True
+ETH,Ethiopia,fric_es_corruption_constraint_pct,WB_ES_T_CORR11,World Bank Enterprise Surveys (Data360),2025,17.062647,A,2026-10-24T16:45:07+00:00,,True
+ETH,Ethiopia,fric_regulatory_quality_est,GOV_WGI_RQ.EST,Worldwide Governance Indicators,2025,-0.7298898,,2026-10-23T15:17:23+00:00,,True
+ETH,Ethiopia,infra_electricity_access_pct,EG.ELC.ACCS.ZS,World Bank WDI,2024,56.6,,2026-10-23T15:17:16+00:00,,True
+ETH,Ethiopia,infra_es_electricity_constraint_pct,WB_ES_T_IN12,World Bank Enterprise Surveys (Data360),2025,27.169868,A,2026-10-24T16:44:30+00:00,,True
+ETH,Ethiopia,infra_es_generator_pct,WB_ES_T_BREADY_IN9,World Bank Enterprise Surveys (Data360),2025,52.949966,A,2026-10-24T16:44:36+00:00,,True
+ETH,Ethiopia,infra_es_outages_per_month,WB_ES_T_BREADY_IN2,World Bank Enterprise Surveys (Data360),2025,6.63803,A,2026-10-24T16:44:23+00:00,,True
+ETH,Ethiopia,turb_government_effectiveness_est,GOV_WGI_GE.EST,Worldwide Governance Indicators,2025,-0.6157847,,2026-10-23T15:17:25+00:00,,True
+ETH,Ethiopia,turb_political_stability_est,GOV_WGI_PV.EST,Worldwide Governance Indicators,2025,-1.8541502,,2026-10-23T15:17:24+00:00,,True
+GHA,Ghana,dig_es_website_pct,WB_ES_T_T5,World Bank Enterprise Surveys (Data360),2023,64.005035,A,2026-10-24T16:44:52+00:00,,True
+GHA,Ghana,dig_internet_users_pct,IT.NET.USER.ZS,World Bank WDI,2024,72.17569733,,2026-10-23T15:17:20+00:00,,True
+GHA,Ghana,dig_mobile_subs_per100,IT.CEL.SETS.P2,World Bank WDI,2024,113.647966704673,,2026-10-23T15:17:21+00:00,,True
+GHA,Ghana,fin_account_ownership_pct,FX.OWN.TOTL.ZS,Global Findex (via WDI),2024,81.2430252454858,,2026-10-23T15:17:19+00:00,,True
+GHA,Ghana,fin_es_bank_loan_pct,WB_ES_T_FIN14,World Bank Enterprise Surveys (Data360),2023,21.878616,A,2026-10-24T16:44:40+00:00,,True
+GHA,Ghana,fin_es_finance_constraint_pct,WB_ES_T_FIN16,World Bank Enterprise Surveys (Data360),2023,32.730301,A,2026-10-24T16:44:45+00:00,,True
+GHA,Ghana,fin_private_credit_gdp_pct,FS.AST.PRVT.GD.ZS,World Bank WDI,2025,7.91391167163457,,2026-10-23T15:17:17+00:00,,True
+GHA,Ghana,fric_control_of_corruption_est,GOV_WGI_CC.EST,Worldwide Governance Indicators,2025,-0.1114278,,2026-10-23T15:17:22+00:00,,True
+GHA,Ghana,fric_es_bribery_incidence_pct,WB_ES_T_GRAFT3,World Bank Enterprise Surveys (Data360),2023,16.956995,A,2026-10-24T16:44:58+00:00,,True
+GHA,Ghana,fric_es_corruption_constraint_pct,WB_ES_T_CORR11,World Bank Enterprise Surveys (Data360),2023,16.826239,A,2026-10-24T16:45:04+00:00,,True
+GHA,Ghana,fric_regulatory_quality_est,GOV_WGI_RQ.EST,Worldwide Governance Indicators,2025,-0.1842491,,2026-10-23T15:17:23+00:00,,True
+GHA,Ghana,infra_electricity_access_pct,EG.ELC.ACCS.ZS,World Bank WDI,2024,91.9,,2026-10-23T15:17:16+00:00,,True
+GHA,Ghana,infra_es_electricity_constraint_pct,WB_ES_T_IN12,World Bank Enterprise Surveys (Data360),2023,24.163651,A,2026-10-24T16:44:27+00:00,,True
+GHA,Ghana,infra_es_generator_pct,WB_ES_T_BREADY_IN9,World Bank Enterprise Surveys (Data360),2023,67.939972,A,2026-10-24T16:44:34+00:00,,True
+GHA,Ghana,infra_es_outages_per_month,WB_ES_T_BREADY_IN2,World Bank Enterprise Surveys (Data360),2023,2.910855,A,2026-10-24T16:44:21+00:00,,True
+GHA,Ghana,turb_government_effectiveness_est,GOV_WGI_GE.EST,Worldwide Governance Indicators,2025,0.1344768,,2026-10-23T15:17:25+00:00,,True
+GHA,Ghana,turb_political_stability_est,GOV_WGI_PV.EST,Worldwide Governance Indicators,2025,0.0877364,,2026-10-23T15:17:24+00:00,,True
+KEN,Kenya,dig_es_website_pct,WB_ES_T_T5,World Bank Enterprise Surveys (Data360),2025,73.89315,A,2026-10-24T16:44:51+00:00,,True
+KEN,Kenya,dig_internet_users_pct,IT.NET.USER.ZS,World Bank WDI,2024,34.97622513,,2026-10-23T15:17:20+00:00,,True
+KEN,Kenya,dig_mobile_subs_per100,IT.CEL.SETS.P2,World Bank WDI,2024,126.477706000949,,2026-10-23T15:17:21+00:00,,True
+KEN,Kenya,fin_account_ownership_pct,FX.OWN.TOTL.ZS,Global Findex (via WDI),2024,90.1199173733613,,2026-10-23T15:17:19+00:00,,True
+KEN,Kenya,fin_es_bank_loan_pct,WB_ES_T_FIN14,World Bank Enterprise Surveys (Data360),2025,46.84536,A,2026-10-24T16:44:39+00:00,,True
+KEN,Kenya,fin_es_finance_constraint_pct,WB_ES_T_FIN16,World Bank Enterprise Surveys (Data360),2025,38.495033,A,2026-10-24T16:44:45+00:00,,True
+KEN,Kenya,fin_private_credit_gdp_pct,FS.AST.PRVT.GD.ZS,World Bank WDI,2025,29.3641941252911,,2026-10-23T15:17:17+00:00,,True
+KEN,Kenya,fric_control_of_corruption_est,GOV_WGI_CC.EST,Worldwide Governance Indicators,2025,-0.8551308,,2026-10-23T15:17:22+00:00,,True
+KEN,Kenya,fric_es_bribery_incidence_pct,WB_ES_T_GRAFT3,World Bank Enterprise Surveys (Data360),2025,33.194267,A,2026-10-24T16:44:57+00:00,,True
+KEN,Kenya,fric_es_corruption_constraint_pct,WB_ES_T_CORR11,World Bank Enterprise Surveys (Data360),2025,40.761322,A,2026-10-24T16:45:03+00:00,,True
+KEN,Kenya,fric_regulatory_quality_est,GOV_WGI_RQ.EST,Worldwide Governance Indicators,2025,-0.3732571,,2026-10-23T15:17:23+00:00,,True
+KEN,Kenya,infra_electricity_access_pct,EG.ELC.ACCS.ZS,World Bank WDI,2024,77.0,,2026-10-23T15:17:16+00:00,,True
+KEN,Kenya,infra_es_electricity_constraint_pct,WB_ES_T_IN12,World Bank Enterprise Surveys (Data360),2025,17.660223,A,2026-10-24T16:44:26+00:00,,True
+KEN,Kenya,infra_es_generator_pct,WB_ES_T_BREADY_IN9,World Bank Enterprise Surveys (Data360),2025,60.706459,A,2026-10-24T16:44:33+00:00,,True
+KEN,Kenya,infra_es_outages_per_month,WB_ES_T_BREADY_IN2,World Bank Enterprise Surveys (Data360),2025,2.756261,A,2026-10-24T16:44:20+00:00,,True
+KEN,Kenya,turb_government_effectiveness_est,GOV_WGI_GE.EST,Worldwide Governance Indicators,2025,-0.0893561,,2026-10-23T15:17:25+00:00,,True
+KEN,Kenya,turb_political_stability_est,GOV_WGI_PV.EST,Worldwide Governance Indicators,2025,-1.1188748,,2026-10-23T15:17:24+00:00,,True
+NGA,Nigeria,dig_es_website_pct,WB_ES_T_T5,World Bank Enterprise Surveys (Data360),2025,35.676746,A,2026-10-24T16:44:50+00:00,,True
+NGA,Nigeria,dig_internet_users_pct,IT.NET.USER.ZS,World Bank WDI,2024,41.21139908,,2026-10-23T15:17:20+00:00,,True
+NGA,Nigeria,dig_mobile_subs_per100,IT.CEL.SETS.P2,World Bank WDI,2024,70.7619057835431,,2026-10-23T15:17:21+00:00,,True
+NGA,Nigeria,fin_account_ownership_pct,FX.OWN.TOTL.ZS,Global Findex (via WDI),2024,63.2613514491542,,2026-10-23T15:17:19+00:00,,True
+NGA,Nigeria,fin_es_bank_loan_pct,WB_ES_T_FIN14,World Bank Enterprise Surveys (Data360),2025,20.823803,A,2026-10-24T16:44:38+00:00,,True
+NGA,Nigeria,fin_es_finance_constraint_pct,WB_ES_T_FIN16,World Bank Enterprise Surveys (Data360),2025,39.577522,A,2026-10-24T16:44:44+00:00,,True
+NGA,Nigeria,fin_private_credit_gdp_pct,FS.AST.PRVT.GD.ZS,World Bank WDI,2023,13.2056830253208,,2026-10-23T15:17:17+00:00,,True
+NGA,Nigeria,fric_control_of_corruption_est,GOV_WGI_CC.EST,Worldwide Governance Indicators,2025,-1.0679334,,2026-10-23T15:17:22+00:00,,True
+NGA,Nigeria,fric_es_bribery_incidence_pct,WB_ES_T_GRAFT3,World Bank Enterprise Surveys (Data360),2025,22.394791,A,2026-10-24T16:44:56+00:00,,True
+NGA,Nigeria,fric_es_corruption_constraint_pct,WB_ES_T_CORR11,World Bank Enterprise Surveys (Data360),2025,25.395971,A,2026-10-24T16:45:02+00:00,,True
+NGA,Nigeria,fric_regulatory_quality_est,GOV_WGI_RQ.EST,Worldwide Governance Indicators,2025,-0.6455435,,2026-10-23T15:17:23+00:00,,True
+NGA,Nigeria,infra_electricity_access_pct,EG.ELC.ACCS.ZS,World Bank WDI,2024,62.5,,2026-10-23T15:17:16+00:00,,True
+NGA,Nigeria,infra_es_electricity_constraint_pct,WB_ES_T_IN12,World Bank Enterprise Surveys (Data360),2025,51.595135,A,2026-10-24T16:44:25+00:00,,True
+NGA,Nigeria,infra_es_generator_pct,WB_ES_T_BREADY_IN9,World Bank Enterprise Surveys (Data360),2025,86.298119,A,2026-10-24T16:44:32+00:00,,True
+NGA,Nigeria,infra_es_outages_per_month,WB_ES_T_BREADY_IN2,World Bank Enterprise Surveys (Data360),2025,10.90404,A,2026-10-24T16:44:19+00:00,,True
+NGA,Nigeria,turb_government_effectiveness_est,GOV_WGI_GE.EST,Worldwide Governance Indicators,2025,-0.9134031,,2026-10-23T15:17:25+00:00,,True
+NGA,Nigeria,turb_political_stability_est,GOV_WGI_PV.EST,Worldwide Governance Indicators,2025,-1.7386216,,2026-10-23T15:17:24+00:00,,True
+RWA,Rwanda,dig_es_website_pct,WB_ES_T_T5,World Bank Enterprise Surveys (Data360),2023,42.611092,A,2026-10-24T16:44:53+00:00,,True
+RWA,Rwanda,dig_internet_users_pct,IT.NET.USER.ZS,World Bank WDI,2024,31.70330048,,2026-10-23T15:17:20+00:00,,True
+RWA,Rwanda,dig_mobile_subs_per100,IT.CEL.SETS.P2,World Bank WDI,2024,93.201462876722,,2026-10-23T15:17:21+00:00,,True
+RWA,Rwanda,fin_account_ownership_pct,FX.OWN.TOTL.ZS,Global Findex (via WDI),2017,50.019793696102,,2026-10-23T15:17:19+00:00,Rwanda not in the 2021 or 2024 Findex rounds; value is from 2017.,True
+RWA,Rwanda,fin_es_bank_loan_pct,WB_ES_T_FIN14,World Bank Enterprise Surveys (Data360),2023,42.671116,A,2026-10-24T16:44:41+00:00,,True
+RWA,Rwanda,fin_es_finance_constraint_pct,WB_ES_T_FIN16,World Bank Enterprise Surveys (Data360),2023,23.163797,A,2026-10-24T16:44:47+00:00,,True
+RWA,Rwanda,fin_private_credit_gdp_pct,FS.AST.PRVT.GD.ZS,World Bank WDI,2025,22.0867382294523,,2026-10-23T15:17:17+00:00,,True
+RWA,Rwanda,fric_control_of_corruption_est,GOV_WGI_CC.EST,Worldwide Governance Indicators,2025,0.6361903,,2026-10-23T15:17:22+00:00,,True
+RWA,Rwanda,fric_es_bribery_incidence_pct,WB_ES_T_GRAFT3,World Bank Enterprise Surveys (Data360),2023,12.320023,A,2026-10-24T16:44:59+00:00,,True
+RWA,Rwanda,fric_es_corruption_constraint_pct,WB_ES_T_CORR11,World Bank Enterprise Surveys (Data360),2023,13.526391,A,2026-10-24T16:45:06+00:00,,True
+RWA,Rwanda,fric_regulatory_quality_est,GOV_WGI_RQ.EST,Worldwide Governance Indicators,2025,0.2546363,,2026-10-23T15:17:23+00:00,,True
+RWA,Rwanda,infra_electricity_access_pct,EG.ELC.ACCS.ZS,World Bank WDI,2024,72.0,,2026-10-23T15:17:16+00:00,,True
+RWA,Rwanda,infra_es_electricity_constraint_pct,WB_ES_T_IN12,World Bank Enterprise Surveys (Data360),2023,16.284187,A,2026-10-24T16:44:29+00:00,,True
+RWA,Rwanda,infra_es_generator_pct,WB_ES_T_BREADY_IN9,World Bank Enterprise Surveys (Data360),2023,22.935678,A,2026-10-24T16:44:35+00:00,,True
+RWA,Rwanda,infra_es_outages_per_month,WB_ES_T_BREADY_IN2,World Bank Enterprise Surveys (Data360),2023,1.817564,A,2026-10-24T16:44:22+00:00,,True
+RWA,Rwanda,turb_government_effectiveness_est,GOV_WGI_GE.EST,Worldwide Governance Indicators,2025,0.3614725,,2026-10-23T15:17:25+00:00,,True
+RWA,Rwanda,turb_political_stability_est,GOV_WGI_PV.EST,Worldwide Governance Indicators,2025,0.1219671,,2026-10-23T15:17:24+00:00,,True
+SEN,Senegal,dig_es_website_pct,WB_ES_T_T5,World Bank Enterprise Surveys (Data360),2024,42.293648,A,2026-10-24T16:44:55+00:00,,True
+SEN,Senegal,dig_internet_users_pct,IT.NET.USER.ZS,World Bank WDI,2024,60.11780167,,2026-10-23T15:17:20+00:00,,True
+SEN,Senegal,dig_mobile_subs_per100,IT.CEL.SETS.P2,World Bank WDI,2024,123.894453697506,,2026-10-23T15:17:21+00:00,,True
+SEN,Senegal,fin_account_ownership_pct,FX.OWN.TOTL.ZS,Global Findex (via WDI),2024,76.4609257473503,,2026-10-23T15:17:19+00:00,,True
+SEN,Senegal,fin_es_bank_loan_pct,WB_ES_T_FIN14,World Bank Enterprise Surveys (Data360),2024,18.801329,A,2026-10-24T16:44:42+00:00,,True
+SEN,Senegal,fin_es_finance_constraint_pct,WB_ES_T_FIN16,World Bank Enterprise Surveys (Data360),2024,49.616104,A,2026-10-24T16:44:48+00:00,,True
+SEN,Senegal,fin_private_credit_gdp_pct,FS.AST.PRVT.GD.ZS,World Bank WDI,2025,30.8840419671112,,2026-10-23T15:17:17+00:00,,True
+SEN,Senegal,fric_control_of_corruption_est,GOV_WGI_CC.EST,Worldwide Governance Indicators,2025,0.1501107,,2026-10-23T15:17:22+00:00,,True
+SEN,Senegal,fric_es_bribery_incidence_pct,WB_ES_T_GRAFT3,World Bank Enterprise Surveys (Data360),2024,0.997686,A,2026-10-24T16:45:01+00:00,,True
+SEN,Senegal,fric_es_corruption_constraint_pct,WB_ES_T_CORR11,World Bank Enterprise Surveys (Data360),2024,30.182858,A,2026-10-24T16:45:07+00:00,,True
+SEN,Senegal,fric_regulatory_quality_est,GOV_WGI_RQ.EST,Worldwide Governance Indicators,2025,-0.2630801,,2026-10-23T15:17:23+00:00,,True
+SEN,Senegal,infra_electricity_access_pct,EG.ELC.ACCS.ZS,World Bank WDI,2024,82.9,,2026-10-23T15:17:16+00:00,,True
+SEN,Senegal,infra_es_electricity_constraint_pct,WB_ES_T_IN12,World Bank Enterprise Surveys (Data360),2024,43.693256,A,2026-10-24T16:44:31+00:00,,True
+SEN,Senegal,infra_es_generator_pct,WB_ES_T_BREADY_IN9,World Bank Enterprise Surveys (Data360),2024,30.541779,A,2026-10-24T16:44:36+00:00,,True
+SEN,Senegal,infra_es_outages_per_month,WB_ES_T_BREADY_IN2,World Bank Enterprise Surveys (Data360),2024,1.838515,A,2026-10-24T16:44:24+00:00,,True
+SEN,Senegal,turb_government_effectiveness_est,GOV_WGI_GE.EST,Worldwide Governance Indicators,2025,0.2506006,,2026-10-23T15:17:25+00:00,,True
+SEN,Senegal,turb_political_stability_est,GOV_WGI_PV.EST,Worldwide Governance Indicators,2025,-0.1664247,,2026-10-23T15:17:24+00:00,,True
+TZA,Tanzania,dig_es_website_pct,WB_ES_T_T5,World Bank Enterprise Surveys (Data360),2023,34.280109,A,2026-10-24T16:44:55+00:00,,True
+TZA,Tanzania,dig_internet_users_pct,IT.NET.USER.ZS,World Bank WDI,2024,31.16209984,,2026-10-23T15:17:20+00:00,,True
+TZA,Tanzania,dig_mobile_subs_per100,IT.CEL.SETS.P2,World Bank WDI,2024,126.559163217786,,2026-10-23T15:17:21+00:00,,True
+TZA,Tanzania,fin_account_ownership_pct,FX.OWN.TOTL.ZS,Global Findex (via WDI),2024,59.8275253090773,,2026-10-23T15:17:19+00:00,,True
+TZA,Tanzania,fin_es_bank_loan_pct,WB_ES_T_FIN14,World Bank Enterprise Surveys (Data360),2023,16.666502,A,2026-10-24T16:44:43+00:00,,True
+TZA,Tanzania,fin_es_finance_constraint_pct,WB_ES_T_FIN16,World Bank Enterprise Surveys (Data360),2023,40.492367,A,2026-10-24T16:44:49+00:00,,True
+TZA,Tanzania,fin_private_credit_gdp_pct,FS.AST.PRVT.GD.ZS,World Bank WDI,2025,18.4490764193422,,2026-10-23T15:17:17+00:00,,True
+TZA,Tanzania,fric_control_of_corruption_est,GOV_WGI_CC.EST,Worldwide Governance Indicators,2025,-0.3339407,,2026-10-23T15:17:22+00:00,,True
+TZA,Tanzania,fric_es_bribery_incidence_pct,WB_ES_T_GRAFT3,World Bank Enterprise Surveys (Data360),2023,6.89034,A,2026-10-24T16:45:02+00:00,,True
+TZA,Tanzania,fric_es_corruption_constraint_pct,WB_ES_T_CORR11,World Bank Enterprise Surveys (Data360),2023,25.476618,A,2026-10-24T16:45:08+00:00,,True
+TZA,Tanzania,fric_regulatory_quality_est,GOV_WGI_RQ.EST,Worldwide Governance Indicators,2025,-0.493739,,2026-10-23T15:17:23+00:00,,True
+TZA,Tanzania,infra_electricity_access_pct,EG.ELC.ACCS.ZS,World Bank WDI,2024,52.4,,2026-10-23T15:17:16+00:00,,True
+TZA,Tanzania,infra_es_electricity_constraint_pct,WB_ES_T_IN12,World Bank Enterprise Surveys (Data360),2023,42.161755,A,2026-10-24T16:44:31+00:00,,True
+TZA,Tanzania,infra_es_generator_pct,WB_ES_T_BREADY_IN9,World Bank Enterprise Surveys (Data360),2023,38.748077,A,2026-10-24T16:44:37+00:00,,True
+TZA,Tanzania,infra_es_outages_per_month,WB_ES_T_BREADY_IN2,World Bank Enterprise Surveys (Data360),2023,0.746057,A,2026-10-24T16:44:25+00:00,,True
+TZA,Tanzania,turb_government_effectiveness_est,GOV_WGI_GE.EST,Worldwide Governance Indicators,2025,-0.2554783,,2026-10-23T15:17:25+00:00,,True
+TZA,Tanzania,turb_political_stability_est,GOV_WGI_PV.EST,Worldwide Governance Indicators,2025,-0.4762071,,2026-10-23T15:17:24+00:00,,True
+ZAF,South Africa,dig_es_website_pct,WB_ES_T_T5,World Bank Enterprise Surveys (Data360),2020,79.600479,A,2026-10-24T16:44:52+00:00,,True
+ZAF,South Africa,dig_internet_users_pct,IT.NET.USER.ZS,World Bank WDI,2024,78.35759735,,2026-10-23T15:17:20+00:00,,True
+ZAF,South Africa,dig_mobile_subs_per100,IT.CEL.SETS.P2,World Bank WDI,2024,179.336329840585,,2026-10-23T15:17:21+00:00,,True
+ZAF,South Africa,fin_account_ownership_pct,FX.OWN.TOTL.ZS,Global Findex (via WDI),2024,81.1259662052011,,2026-10-23T15:17:19+00:00,,True
+ZAF,South Africa,fin_es_bank_loan_pct,WB_ES_T_FIN14,World Bank Enterprise Surveys (Data360),2020,4.781012,A,2026-10-24T16:44:40+00:00,,True
+ZAF,South Africa,fin_es_finance_constraint_pct,WB_ES_T_FIN16,World Bank Enterprise Surveys (Data360),2020,8.6729,A,2026-10-24T16:44:46+00:00,,True
+ZAF,South Africa,fin_private_credit_gdp_pct,FS.AST.PRVT.GD.ZS,World Bank WDI,2024,89.4476360173443,,2026-10-23T15:17:17+00:00,,True
+ZAF,South Africa,fric_control_of_corruption_est,GOV_WGI_CC.EST,Worldwide Governance Indicators,2025,-0.1334379,,2026-10-23T15:17:22+00:00,,True
+ZAF,South Africa,fric_es_bribery_incidence_pct,WB_ES_T_GRAFT3,World Bank Enterprise Surveys (Data360),2020,1.537615,A,2026-10-24T16:44:59+00:00,,True
+ZAF,South Africa,fric_es_corruption_constraint_pct,WB_ES_T_CORR11,World Bank Enterprise Surveys (Data360),2020,13.649351,A,2026-10-24T16:45:05+00:00,,True
+ZAF,South Africa,fric_regulatory_quality_est,GOV_WGI_RQ.EST,Worldwide Governance Indicators,2025,-0.0682228,,2026-10-23T15:17:23+00:00,,True
+ZAF,South Africa,infra_electricity_access_pct,EG.ELC.ACCS.ZS,World Bank WDI,2024,90.2,,2026-10-23T15:17:16+00:00,,True
+ZAF,South Africa,infra_es_electricity_constraint_pct,WB_ES_T_IN12,World Bank Enterprise Surveys (Data360),2020,19.418581,A,2026-10-24T16:44:28+00:00,,True
+ZAF,South Africa,infra_es_generator_pct,WB_ES_T_BREADY_IN9,World Bank Enterprise Surveys (Data360),2020,63.25362,A,2026-10-24T16:44:34+00:00,,True
+ZAF,South Africa,infra_es_outages_per_month,WB_ES_T_BREADY_IN2,World Bank Enterprise Surveys (Data360),2020,7.671727,A,2026-10-24T16:44:22+00:00,,True
+ZAF,South Africa,turb_government_effectiveness_est,GOV_WGI_GE.EST,Worldwide Governance Indicators,2025,-0.0230339,,2026-10-23T15:17:25+00:00,,True
+ZAF,South Africa,turb_political_stability_est,GOV_WGI_PV.EST,Worldwide Governance Indicators,2025,-0.3816822,,2026-10-23T15:17:24+00:00,,True
+ETH,Ethiopia,fin_private_credit_gdp_pct,,"IMF Country Report No. 26/20 (Jan 2026), Ethiopia: Fourth Review under the ECF; data from National Bank of Ethiopia",2024,11.1155,,,"SUBSTITUTE: Replaces the 2008 WDI value (17.71). Banking-system (depository corporations) claims on the private sector, excluding public enterprises (6.4% of GDP, reported separately). Year = end of fiscal year 2023/24 (July 2024).",True

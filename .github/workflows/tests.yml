@@ -1,0 +1,80 @@
+# The full test suite, the dashboard page tests, the quick reproduction check
+# and the website in a real browser, on Linux, at every push.
+name: tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:                        # one thread per process: faster on few cores
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: simulation and models
+            command: python -m pytest -q --ignore=tests/test_dashboard_app.py --ignore=tests/site --durations=10
+          - name: dashboard pages
+            command: python -m pytest -q tests/test_dashboard_app.py --durations=10
+          - name: quick reproduction
+            command: make quick
+    name: ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-lock.txt
+      - name: Install libgomp (LightGBM needs it)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq libgomp1
+      - run: pip install -r requirements-lock.txt
+      - run: ${{ matrix.command }}
+
+  website:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - name: website layout, light
+            tests: tests/site/test_layout.py -k "light or fail"
+          - name: website layout, dark
+            tests: tests/site/test_layout.py -k dark
+          - name: website model and behavior
+            tests: tests/site --ignore=tests/site/test_layout.py --ignore=tests/site/test_dashboard_look.py
+          - name: dashboard in a browser
+            tests: tests/site/test_dashboard_look.py
+    name: ${{ matrix.name }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: requirements-*.txt
+      - run: pip install -r requirements-lock.txt -r requirements-site.txt
+      - run: playwright install --with-deps chromium
+      - run: node --version && python -m pytest -q ${{ matrix.tests }} --durations=5
+      # A picture and a trace of each page test that failed: tests/site/conftest.py
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: failures ${{ matrix.name }}
+          path: outputs/site_failures/
+          if-no-files-found: ignore
+          retention-days: 30

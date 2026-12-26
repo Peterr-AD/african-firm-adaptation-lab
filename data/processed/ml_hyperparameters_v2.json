@@ -1,0 +1,42 @@
+{
+  "1": {
+    "best_single": {},
+    "hand_rule": {},
+    "logistic": {
+      "C": 100.0
+    },
+    "tree3": {
+      "min_samples_leaf": 1
+    },
+    "forest": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 3
+    },
+    "boosting": {
+      "n_estimators": 1000,
+      "num_leaves": 7,
+      "min_child_samples": 30
+    },
+    "oracle": {}
+  },
+  "2": {
+    "best_single": {},
+    "hand_rule": {},
+    "logistic": {
+      "C": 10.0
+    },
+    "tree3": {
+      "min_samples_leaf": 20
+    },
+    "forest": {
+      "max_features": "sqrt",
+      "min_samples_leaf": 1
+    },
+    "boosting": {
+      "n_estimators": 1000,
+      "num_leaves": 15,
+      "min_child_samples": 10
+    },
+    "oracle": {}
+  }
+}

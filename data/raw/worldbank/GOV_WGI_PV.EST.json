@@ -1,0 +1,3220 @@
+{
+ "code": "GOV_WGI_PV.EST",
+ "api_source_id": 3,
+ "url": "https://api.worldbank.org/v2/country/NGA;KEN;GHA;ZAF;RWA;ETH;SEN;TZA/indicator/GOV_WGI_PV.EST?source=3&date=2000:2026&format=json&per_page=1000",
+ "retrieved_utc": "2026-10-23T15:17:24+00:00",
+ "pages": [
+  [
+   {
+    "page": 1,
+    "pages": 1,
+    "per_page": 1000,
+    "total": 200,
+    "sourceid": "3",
+    "lastupdated": "2026-09-25"
+   },
+   [
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2025",
+     "value": -1.8541502,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2024",
+     "value": -1.8381671,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2023",
+     "value": -1.8676145,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2022",
+     "value": -1.8558897,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2021",
+     "value": -1.9894166,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2020",
+     "value": -1.5886579,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2019",
+     "value": -1.1841631,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2018",
+     "value": -1.2097319,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2017",
+     "value": -1.5144128,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2016",
+     "value": -1.4445206,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2015",
+     "value": -1.2651586,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2014",
+     "value": -1.1741419,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2013",
+     "value": -1.3652661,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2012",
+     "value": -1.5764065,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2011",
+     "value": -1.4980403,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2010",
+     "value": -1.5517847,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2009",
+     "value": -1.277176,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2008",
+     "value": -1.6270972,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2007",
+     "value": -1.6485857,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2006",
+     "value": -1.6556479,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2005",
+     "value": -1.6108174,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2004",
+     "value": -1.2104119,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2003",
+     "value": -1.5138851,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2002",
+     "value": -1.5023143,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2000",
+     "value": -1.3095723,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2025",
+     "value": 0.0877364,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2024",
+     "value": 0.1192449,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2023",
+     "value": -0.0555562,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2022",
+     "value": -0.1813476,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2021",
+     "value": -0.159405,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2020",
+     "value": 0.0568926,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2019",
+     "value": 0.0130959,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2018",
+     "value": -0.03378,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2017",
+     "value": 0.0700965,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2016",
+     "value": -0.1319817,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2015",
+     "value": -0.0167981,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2014",
+     "value": -0.1125816,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2013",
+     "value": 0.0096014,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2012",
+     "value": 0.0165549,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2011",
+     "value": 0.0852343,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2010",
+     "value": -0.0476497,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2009",
+     "value": 0.1586585,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2008",
+     "value": -0.1274878,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2007",
+     "value": -0.1007008,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2006",
+     "value": -0.0612509,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2005",
+     "value": 0.0470336,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2004",
+     "value": -0.1169339,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2003",
+     "value": -0.2396124,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2002",
+     "value": -0.2683698,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2000",
+     "value": -0.4793261,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2025",
+     "value": -1.1188748,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2024",
+     "value": -1.2554662,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2023",
+     "value": -0.9778015,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2022",
+     "value": -0.9892186,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2021",
+     "value": -1.1328447,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2020",
+     "value": -1.0743592,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2019",
+     "value": -1.0969155,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2018",
+     "value": -1.1422326,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2017",
+     "value": -1.1573399,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2016",
+     "value": -1.1945339,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2015",
+     "value": -1.2584286,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2014",
+     "value": -1.2808004,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2013",
+     "value": -1.1611803,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2012",
+     "value": -1.4889062,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2011",
+     "value": -1.4871702,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2010",
+     "value": -1.3775512,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2009",
+     "value": -1.5523103,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2008",
+     "value": -1.6195938,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2007",
+     "value": -1.4157174,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2006",
+     "value": -1.0240182,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2005",
+     "value": -1.0862254,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2004",
+     "value": -0.9463036,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2003",
+     "value": -1.2325496,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2002",
+     "value": -1.2215015,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2000",
+     "value": -1.3608261,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2025",
+     "value": -1.7386216,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2024",
+     "value": -1.8469458,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2023",
+     "value": -1.9021059,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2022",
+     "value": -1.944621,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2021",
+     "value": -2.0060053,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2020",
+     "value": -2.0004809,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2019",
+     "value": -1.9640632,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2018",
+     "value": -1.8726363,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2017",
+     "value": -1.8983328,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2016",
+     "value": -1.7029054,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2015",
+     "value": -1.6584169,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2014",
+     "value": -2.1894887,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2013",
+     "value": -1.9894768,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2012",
+     "value": -2.1014995,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2011",
+     "value": -1.9350022,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2010",
+     "value": -2.0200245,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2009",
+     "value": -1.4546458,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2008",
+     "value": -1.5727909,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2007",
+     "value": -1.6779834,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2006",
+     "value": -1.814809,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2005",
+     "value": -1.724277,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2004",
+     "value": -1.7009835,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2003",
+     "value": -1.8127579,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2002",
+     "value": -1.9966442,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2000",
+     "value": -1.6528776,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2025",
+     "value": 0.1219671,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2024",
+     "value": -0.0639592,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2023",
+     "value": 0.0192909,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2022",
+     "value": 0.0110895,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2021",
+     "value": 0.1013835,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2020",
+     "value": 0.1456464,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2019",
+     "value": 0.1068759,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2018",
+     "value": 0.1455729,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2017",
+     "value": 0.0932031,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2016",
+     "value": -0.0342876,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2015",
+     "value": 0.1164617,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2014",
+     "value": -0.1077383,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2013",
+     "value": -0.2865396,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2012",
+     "value": -0.2404228,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2011",
+     "value": -0.282495,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2010",
+     "value": -0.1865826,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2009",
+     "value": -0.2073539,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2008",
+     "value": -0.2268887,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2007",
+     "value": -0.3506908,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2006",
+     "value": -0.6023189,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2005",
+     "value": -1.1138786,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2004",
+     "value": -1.2632597,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2003",
+     "value": -1.230589,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2002",
+     "value": -1.950661,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2000",
+     "value": -2.0845949,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2025",
+     "value": -0.1664247,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2024",
+     "value": -0.2635247,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2023",
+     "value": -0.1617478,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2022",
+     "value": -0.224383,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2021",
+     "value": -0.1224277,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2020",
+     "value": -0.0475255,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2019",
+     "value": 0.0457315,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2018",
+     "value": -0.1538209,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2017",
+     "value": -0.1562563,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2016",
+     "value": -0.2212366,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2015",
+     "value": -0.0691099,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2014",
+     "value": -0.0935783,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2013",
+     "value": -0.0946215,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2012",
+     "value": -0.1594853,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2011",
+     "value": -0.3314719,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2010",
+     "value": -0.4277116,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2009",
+     "value": -0.0079948,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2008",
+     "value": -0.1681637,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2007",
+     "value": -0.2110995,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2006",
+     "value": -0.3012737,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2005",
+     "value": -0.2719644,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2004",
+     "value": -0.21342,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2003",
+     "value": -0.4881636,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2002",
+     "value": -0.4913901,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2000",
+     "value": -0.6263301,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2025",
+     "value": -0.4762071,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2024",
+     "value": -0.3694786,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2023",
+     "value": -0.2537311,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2022",
+     "value": -0.4896413,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2021",
+     "value": -0.5861267,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2020",
+     "value": -0.6744986,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2019",
+     "value": -0.5623156,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2018",
+     "value": -0.6649435,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2017",
+     "value": -0.6736725,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2016",
+     "value": -0.5352189,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2015",
+     "value": -0.4759577,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2014",
+     "value": -0.4974986,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2013",
+     "value": -0.4260471,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2012",
+     "value": -0.1477191,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2011",
+     "value": -0.1901875,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2010",
+     "value": -0.0853575,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2009",
+     "value": 0.0094859,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2008",
+     "value": -0.2448949,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2007",
+     "value": -0.3413291,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2006",
+     "value": -0.3665511,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2005",
+     "value": -0.5661641,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2004",
+     "value": -0.6620601,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2003",
+     "value": -1.0294047,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2002",
+     "value": -0.6071729,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2000",
+     "value": -1.0240796,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2025",
+     "value": -0.3816822,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2024",
+     "value": -0.4826863,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2023",
+     "value": -0.6307956,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2022",
+     "value": -0.6767641,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2021",
+     "value": -0.7676344,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2020",
+     "value": -0.2549405,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2019",
+     "value": -0.339427,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2018",
+     "value": -0.3015662,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2017",
+     "value": -0.388104,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2016",
+     "value": -0.3387461,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2015",
+     "value": -0.3113609,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2014",
+     "value": -0.2242523,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2013",
+     "value": -0.2516669,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2012",
+     "value": -0.1072603,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2011",
+     "value": -0.0316238,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2010",
+     "value": -0.038921,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2009",
+     "value": -0.0519142,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2008",
+     "value": -0.0080353,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2007",
+     "value": 0.1798187,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2006",
+     "value": -0.008614,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2005",
+     "value": -0.0151112,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2004",
+     "value": -0.0079557,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2003",
+     "value": -0.2419935,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2002",
+     "value": -0.3351583,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_PV.EST",
+      "value": "Political Stability - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2000",
+     "value": -0.3127999,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    }
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,3220 @@
+{
+ "code": "GOV_WGI_RQ.EST",
+ "api_source_id": 3,
+ "url": "https://api.worldbank.org/v2/country/NGA;KEN;GHA;ZAF;RWA;ETH;SEN;TZA/indicator/GOV_WGI_RQ.EST?source=3&date=2000:2026&format=json&per_page=1000",
+ "retrieved_utc": "2026-10-23T15:17:23+00:00",
+ "pages": [
+  [
+   {
+    "page": 1,
+    "pages": 1,
+    "per_page": 1000,
+    "total": 200,
+    "sourceid": "3",
+    "lastupdated": "2026-09-25"
+   },
+   [
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2025",
+     "value": -0.7298898,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2024",
+     "value": -0.8469336,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2023",
+     "value": -0.849905,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2022",
+     "value": -0.7962566,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2021",
+     "value": -0.7835559,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2020",
+     "value": -0.8332774,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2019",
+     "value": -0.8438178,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2018",
+     "value": -0.8623512,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2017",
+     "value": -0.9112314,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2016",
+     "value": -0.9880871,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2015",
+     "value": -0.9266766,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2014",
+     "value": -0.9312522,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2013",
+     "value": -1.1040483,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2012",
+     "value": -0.9343128,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2011",
+     "value": -0.8649325,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2010",
+     "value": -0.7288822,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2009",
+     "value": -0.7830035,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2008",
+     "value": -0.7140352,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2007",
+     "value": -0.7631582,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2006",
+     "value": -0.8202797,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2005",
+     "value": -0.9606803,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2004",
+     "value": -0.9642701,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2003",
+     "value": -1.3708781,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2002",
+     "value": -1.4369203,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2000",
+     "value": -1.3002912,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2025",
+     "value": -0.1842491,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2024",
+     "value": -0.1030059,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2023",
+     "value": -0.1539148,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2022",
+     "value": -0.1618371,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2021",
+     "value": -0.185558,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2020",
+     "value": -0.1495119,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2019",
+     "value": -0.1858937,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2018",
+     "value": -0.16359,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2017",
+     "value": -0.1547104,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2016",
+     "value": -0.2527945,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2015",
+     "value": -0.133782,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2014",
+     "value": -0.1404289,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2013",
+     "value": -0.0341251,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2012",
+     "value": -0.015826,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2011",
+     "value": -0.032587,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2010",
+     "value": -0.0189588,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2009",
+     "value": -0.0060914,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2008",
+     "value": -0.0406625,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2007",
+     "value": -0.0872963,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2006",
+     "value": -0.1048407,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2005",
+     "value": -0.3098604,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2004",
+     "value": -0.4987493,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2003",
+     "value": -0.6942472,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2002",
+     "value": -0.7503817,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2000",
+     "value": -0.1907474,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2025",
+     "value": -0.3732571,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2024",
+     "value": -0.359203,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2023",
+     "value": -0.4070105,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2022",
+     "value": -0.3962951,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2021",
+     "value": -0.4284848,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2020",
+     "value": -0.4655925,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2019",
+     "value": -0.3453778,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2018",
+     "value": -0.3051836,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2017",
+     "value": -0.205132,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2016",
+     "value": -0.2337934,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2015",
+     "value": -0.2869435,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2014",
+     "value": -0.327276,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2013",
+     "value": -0.5237213,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2012",
+     "value": -0.523083,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2011",
+     "value": -0.5376241,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2010",
+     "value": -0.3859667,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2009",
+     "value": -0.4286977,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2008",
+     "value": -0.3939087,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2007",
+     "value": -0.3400164,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2006",
+     "value": -0.3509549,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2005",
+     "value": -0.3978707,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2004",
+     "value": -0.4240673,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2003",
+     "value": -0.3133952,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2002",
+     "value": -0.2880213,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2000",
+     "value": -0.6944012,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2025",
+     "value": -0.6455435,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2024",
+     "value": -0.6582955,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2023",
+     "value": -0.8611515,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2022",
+     "value": -0.993902,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2021",
+     "value": -0.8759658,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2020",
+     "value": -0.9011604,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2019",
+     "value": -0.8801761,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2018",
+     "value": -0.8499508,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2017",
+     "value": -0.8045089,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2016",
+     "value": -0.8549861,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2015",
+     "value": -0.7748618,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2014",
+     "value": -0.8231624,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2013",
+     "value": -0.7637981,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2012",
+     "value": -0.7707704,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2011",
+     "value": -0.9151171,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2010",
+     "value": -0.9450459,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2009",
+     "value": -0.7802259,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2008",
+     "value": -0.8025933,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2007",
+     "value": -0.8760235,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2006",
+     "value": -0.9193994,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2005",
+     "value": -1.0505799,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2004",
+     "value": -1.2518171,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2003",
+     "value": -1.1281595,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2002",
+     "value": -1.1224895,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2000",
+     "value": -1.1690376,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2025",
+     "value": 0.2546363,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2024",
+     "value": 0.2612518,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2023",
+     "value": 0.2308868,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2022",
+     "value": 0.1287888,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2021",
+     "value": 0.1424011,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2020",
+     "value": 0.1053598,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2019",
+     "value": 0.09596,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2018",
+     "value": 0.1092493,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2017",
+     "value": 0.1621531,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2016",
+     "value": 0.1368293,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2015",
+     "value": 0.1627943,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2014",
+     "value": 0.105053,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2013",
+     "value": -0.0888227,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2012",
+     "value": -0.162781,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2011",
+     "value": -0.2008059,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2010",
+     "value": -0.3062608,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2009",
+     "value": -0.4095407,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2008",
+     "value": -0.4150575,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2007",
+     "value": -0.5803421,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2006",
+     "value": -0.5498744,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2005",
+     "value": -0.7631033,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2004",
+     "value": -0.7576209,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2003",
+     "value": -0.79264,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2002",
+     "value": -0.8618146,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2000",
+     "value": -1.6006917,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2025",
+     "value": -0.2630801,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2024",
+     "value": -0.2875115,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2023",
+     "value": -0.3047425,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2022",
+     "value": -0.2848952,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2021",
+     "value": -0.2722328,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2020",
+     "value": -0.2769476,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2019",
+     "value": -0.2299201,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2018",
+     "value": -0.24277,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2017",
+     "value": -0.2081293,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2016",
+     "value": -0.1834753,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2015",
+     "value": -0.179349,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2014",
+     "value": -0.2866168,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2013",
+     "value": -0.2575016,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2012",
+     "value": -0.2706796,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2011",
+     "value": -0.3554502,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2010",
+     "value": -0.4040532,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2009",
+     "value": -0.3905674,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2008",
+     "value": -0.3398646,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2007",
+     "value": -0.4398599,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2006",
+     "value": -0.4136181,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2005",
+     "value": -0.3114235,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2004",
+     "value": -0.3707691,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2003",
+     "value": -0.2384781,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2002",
+     "value": -0.1018082,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2000",
+     "value": -0.1506428,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2025",
+     "value": -0.493739,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2024",
+     "value": -0.5250399,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2023",
+     "value": -0.5686908,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2022",
+     "value": -0.6150265,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2021",
+     "value": -0.6894524,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2020",
+     "value": -0.7373775,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2019",
+     "value": -0.7043093,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2018",
+     "value": -0.6522238,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2017",
+     "value": -0.5551383,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2016",
+     "value": -0.4091901,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2015",
+     "value": -0.4275374,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2014",
+     "value": -0.4131505,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2013",
+     "value": -0.4295145,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2012",
+     "value": -0.4762733,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2011",
+     "value": -0.4322497,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2010",
+     "value": -0.409913,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2009",
+     "value": -0.4225692,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2008",
+     "value": -0.4606791,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2007",
+     "value": -0.4089513,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2006",
+     "value": -0.4100733,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2005",
+     "value": -0.4575399,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2004",
+     "value": -0.5435067,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2003",
+     "value": -0.699217,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2002",
+     "value": -0.8054416,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2000",
+     "value": -0.5459545,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2025",
+     "value": -0.0682228,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2024",
+     "value": -0.0679269,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2023",
+     "value": -0.0687678,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2022",
+     "value": -0.0246849,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2021",
+     "value": 0.05637,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2020",
+     "value": 0.1302661,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2019",
+     "value": 0.1445492,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2018",
+     "value": 0.0953946,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2017",
+     "value": 0.250417,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2016",
+     "value": 0.2780186,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2015",
+     "value": 0.3242011,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2014",
+     "value": 0.4219429,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2013",
+     "value": 0.6217765,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2012",
+     "value": 0.629243,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2011",
+     "value": 0.6467972,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2010",
+     "value": 0.6817266,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2009",
+     "value": 0.6584625,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2008",
+     "value": 0.6222985,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2007",
+     "value": 0.6238429,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2006",
+     "value": 0.6751801,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2005",
+     "value": 0.6150825,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2004",
+     "value": 0.598783,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2003",
+     "value": 0.8188292,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2002",
+     "value": 0.7962743,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_RQ.EST",
+      "value": "Regulatory Quality - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2000",
+     "value": 0.4794945,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    }
+   ]
+  ]
+ ]
+}

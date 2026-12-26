@@ -1,0 +1,3220 @@
+{
+ "code": "GOV_WGI_GE.EST",
+ "api_source_id": 3,
+ "url": "https://api.worldbank.org/v2/country/NGA;KEN;GHA;ZAF;RWA;ETH;SEN;TZA/indicator/GOV_WGI_GE.EST?source=3&date=2000:2026&format=json&per_page=1000",
+ "retrieved_utc": "2026-10-23T15:17:25+00:00",
+ "pages": [
+  [
+   {
+    "page": 1,
+    "pages": 1,
+    "per_page": 1000,
+    "total": 200,
+    "sourceid": "3",
+    "lastupdated": "2026-09-25"
+   },
+   [
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2025",
+     "value": -0.6157847,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2024",
+     "value": -0.6946115,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2023",
+     "value": -0.6746613,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2022",
+     "value": -0.6948355,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2021",
+     "value": -0.6322164,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2020",
+     "value": -0.5236534,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2019",
+     "value": -0.4973012,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2018",
+     "value": -0.5040568,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2017",
+     "value": -0.4963557,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2016",
+     "value": -0.4475366,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2015",
+     "value": -0.49444,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2014",
+     "value": -0.4215038,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2013",
+     "value": -0.4872512,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2012",
+     "value": -0.3868219,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2011",
+     "value": -0.4733776,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2010",
+     "value": -0.4406727,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2009",
+     "value": -0.4737793,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2008",
+     "value": -0.4735986,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2007",
+     "value": -0.6298295,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2006",
+     "value": -0.742791,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2005",
+     "value": -0.9519962,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2004",
+     "value": -1.0513294,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2003",
+     "value": -1.4861331,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2002",
+     "value": -1.4303107,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2000",
+     "value": -1.4964976,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2025",
+     "value": 0.1344768,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2024",
+     "value": 0.0862202,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2023",
+     "value": 0.0094895,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2022",
+     "value": -0.0168834,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2021",
+     "value": 0.0247972,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2020",
+     "value": 0.0556797,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2019",
+     "value": 0.0602059,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2018",
+     "value": 0.094711,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2017",
+     "value": 0.1459335,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2016",
+     "value": 0.1376348,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2015",
+     "value": 0.0326168,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2014",
+     "value": 0.0193647,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2013",
+     "value": 0.0108021,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2012",
+     "value": 0.1093008,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2011",
+     "value": 0.1204234,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2010",
+     "value": 0.1230111,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2009",
+     "value": 0.1558876,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2008",
+     "value": 0.1446189,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2007",
+     "value": 0.0445909,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2006",
+     "value": 0.0661802,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2005",
+     "value": -0.2615733,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2004",
+     "value": -0.3802082,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2003",
+     "value": -0.4425213,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2002",
+     "value": -0.3075056,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2000",
+     "value": -0.2097888,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2025",
+     "value": -0.0893561,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2024",
+     "value": -0.1852691,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2023",
+     "value": -0.1940689,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2022",
+     "value": -0.2344732,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2021",
+     "value": -0.2397162,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2020",
+     "value": -0.2550011,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2019",
+     "value": -0.1576748,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2018",
+     "value": -0.2212793,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2017",
+     "value": -0.1756591,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2016",
+     "value": -0.1972674,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2015",
+     "value": -0.2453976,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2014",
+     "value": -0.3143255,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2013",
+     "value": -0.3201863,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2012",
+     "value": -0.3561572,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2011",
+     "value": -0.4257489,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2010",
+     "value": -0.3989866,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2009",
+     "value": -0.4970716,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2008",
+     "value": -0.5082171,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2007",
+     "value": -0.5747141,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2006",
+     "value": -0.7018362,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2005",
+     "value": -0.7574903,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2004",
+     "value": -0.7675077,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2003",
+     "value": -1.1863596,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2002",
+     "value": -1.2144007,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2000",
+     "value": -1.0189724,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2025",
+     "value": -0.9134031,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2024",
+     "value": -0.96094,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2023",
+     "value": -0.8066545,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2022",
+     "value": -0.9680603,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2021",
+     "value": -0.9603874,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2020",
+     "value": -0.9158887,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2019",
+     "value": -0.8569739,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2018",
+     "value": -0.7333934,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2017",
+     "value": -0.7456827,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2016",
+     "value": -0.8143947,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2015",
+     "value": -0.8059715,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2014",
+     "value": -0.9942162,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2013",
+     "value": -0.9042171,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2012",
+     "value": -0.8833887,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2011",
+     "value": -1.0572761,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2010",
+     "value": -1.0699197,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2009",
+     "value": -1.0281517,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2008",
+     "value": -0.9387573,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2007",
+     "value": -0.9823497,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2006",
+     "value": -1.0648228,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2005",
+     "value": -1.1047117,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2004",
+     "value": -1.1103806,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2003",
+     "value": -1.3961084,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2002",
+     "value": -1.5285897,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2000",
+     "value": -1.2364921,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2025",
+     "value": 0.3614725,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2024",
+     "value": 0.3351462,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2023",
+     "value": 0.3283649,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2022",
+     "value": 0.2649969,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2021",
+     "value": 0.1930094,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2020",
+     "value": 0.243467,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2019",
+     "value": 0.2445731,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2018",
+     "value": 0.3126168,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2017",
+     "value": 0.3584605,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2016",
+     "value": 0.2112304,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2015",
+     "value": 0.0388895,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2014",
+     "value": 0.042102,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2013",
+     "value": 0.0750768,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2012",
+     "value": -0.0134166,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2011",
+     "value": -0.0397994,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2010",
+     "value": -0.0526814,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2009",
+     "value": -0.2119389,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2008",
+     "value": -0.2217165,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2007",
+     "value": -0.4006285,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2006",
+     "value": -0.3897808,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2005",
+     "value": -0.703061,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2004",
+     "value": -0.6857225,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2003",
+     "value": -1.4484212,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2002",
+     "value": -1.4458988,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2000",
+     "value": -1.3661873,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2025",
+     "value": 0.2506006,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2024",
+     "value": 0.2381223,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2023",
+     "value": 0.2003344,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2022",
+     "value": 0.171822,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2021",
+     "value": 0.1751505,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2020",
+     "value": 0.1247418,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2019",
+     "value": 0.2062571,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2018",
+     "value": -0.009469,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2017",
+     "value": 0.0436241,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2016",
+     "value": -0.1168647,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2015",
+     "value": -0.1092363,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2014",
+     "value": -0.0542887,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2013",
+     "value": -0.0705386,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2012",
+     "value": -0.1198791,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2011",
+     "value": -0.2374254,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2010",
+     "value": -0.2642544,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2009",
+     "value": -0.2909647,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2008",
+     "value": -0.2271208,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2007",
+     "value": -0.4414955,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2006",
+     "value": -0.5111564,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2005",
+     "value": -0.5192614,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2004",
+     "value": -0.6031615,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2003",
+     "value": -0.7522341,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2002",
+     "value": -0.6245194,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2000",
+     "value": -0.6873141,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2025",
+     "value": -0.2554783,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2024",
+     "value": -0.2750894,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2023",
+     "value": -0.3471089,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2022",
+     "value": -0.3739372,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2021",
+     "value": -0.4300406,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2020",
+     "value": -0.4372962,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2019",
+     "value": -0.4575062,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2018",
+     "value": -0.399803,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2017",
+     "value": -0.2821724,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2016",
+     "value": -0.2709021,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2015",
+     "value": -0.3063516,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2014",
+     "value": -0.4088244,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2013",
+     "value": -0.4703294,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2012",
+     "value": -0.4964453,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2011",
+     "value": -0.3992113,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2010",
+     "value": -0.3831303,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2009",
+     "value": -0.4016551,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2008",
+     "value": -0.4494321,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2007",
+     "value": -0.4061186,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2006",
+     "value": -0.4181474,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2005",
+     "value": -0.5261437,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2004",
+     "value": -0.6958714,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2003",
+     "value": -0.7742051,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2002",
+     "value": -0.7785861,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2000",
+     "value": -0.9025377,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2025",
+     "value": -0.0230339,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2024",
+     "value": -0.1559159,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2023",
+     "value": -0.1046157,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2022",
+     "value": 0.0755406,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2021",
+     "value": 0.1309068,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2020",
+     "value": 0.1938322,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2019",
+     "value": 0.2893485,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2018",
+     "value": 0.2515039,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2017",
+     "value": 0.3444004,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2016",
+     "value": 0.3264101,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2015",
+     "value": 0.3841004,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2014",
+     "value": 0.4424873,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2013",
+     "value": 0.4412131,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2012",
+     "value": 0.4237347,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2011",
+     "value": 0.4259423,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2010",
+     "value": 0.4125257,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2009",
+     "value": 0.4860134,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2008",
+     "value": 0.4180627,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2007",
+     "value": 0.3193377,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2006",
+     "value": 0.3612106,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2005",
+     "value": 0.4591732,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2004",
+     "value": 0.4436304,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2003",
+     "value": 0.4192295,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2002",
+     "value": 0.3932711,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    },
+    {
+     "indicator": {
+      "id": "GOV_WGI_GE.EST",
+      "value": "Government Effectiveness - Governance estimate (approx. -2.5 to +2.5)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2000",
+     "value": 0.4255401,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 1
+    }
+   ]
+  ]
+ ]
+}

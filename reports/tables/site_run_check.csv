@@ -1,0 +1,811 @@
+question,rule,slider,position,first,count
+search,any,all,,head,88
+search,any,all,,departments,19
+search,any,all,,mix,324
+search,any,all,,too close,73
+search,any,fog,2,head,24
+search,any,fog,2,departments,0
+search,any,fog,2,mix,0
+search,any,fog,2,too close,12
+search,any,fog,3,head,24
+search,any,fog,3,departments,7
+search,any,fog,3,mix,0
+search,any,fog,3,too close,5
+search,any,fog,4,head,24
+search,any,fog,4,departments,5
+search,any,fog,4,mix,4
+search,any,fog,4,too close,3
+search,any,fog,5,head,12
+search,any,fog,5,departments,2
+search,any,fog,5,mix,7
+search,any,fog,5,too close,15
+search,any,fog,6,head,1
+search,any,fog,6,departments,3
+search,any,fog,6,mix,19
+search,any,fog,6,too close,13
+search,any,fog,7,head,0
+search,any,fog,7,departments,1
+search,any,fog,7,mix,28
+search,any,fog,7,too close,7
+search,any,fog,8,head,0
+search,any,fog,8,departments,1
+search,any,fog,8,mix,32
+search,any,fog,8,too close,3
+search,any,fog,9,head,0
+search,any,fog,9,departments,0
+search,any,fog,9,mix,33
+search,any,fog,9,too close,3
+search,any,fog,10,head,0
+search,any,fog,10,departments,0
+search,any,fog,10,mix,33
+search,any,fog,10,too close,3
+search,any,fog,11,head,0
+search,any,fog,11,departments,0
+search,any,fog,11,mix,34
+search,any,fog,11,too close,2
+search,any,fog,12,head,1
+search,any,fog,12,departments,0
+search,any,fog,12,mix,34
+search,any,fog,12,too close,1
+search,any,fog,13,head,0
+search,any,fog,13,departments,0
+search,any,fog,13,mix,33
+search,any,fog,13,too close,3
+search,any,fog,14,head,1
+search,any,fog,14,departments,0
+search,any,fog,14,mix,34
+search,any,fog,14,too close,1
+search,any,fog,15,head,1
+search,any,fog,15,departments,0
+search,any,fog,15,mix,33
+search,any,fog,15,too close,2
+search,any,links,0,head,0
+search,any,links,0,departments,19
+search,any,links,0,mix,114
+search,any,links,0,too close,35
+search,any,links,1,head,36
+search,any,links,1,departments,0
+search,any,links,1,mix,115
+search,any,links,1,too close,17
+search,any,links,2,head,52
+search,any,links,2,departments,0
+search,any,links,2,mix,95
+search,any,links,2,too close,21
+search,any,looks,6,head,28
+search,any,looks,6,departments,10
+search,any,looks,6,mix,107
+search,any,looks,6,too close,23
+search,any,looks,9,head,28
+search,any,looks,9,departments,6
+search,any,looks,9,mix,115
+search,any,looks,9,too close,19
+search,any,looks,12,head,32
+search,any,looks,12,departments,3
+search,any,looks,12,mix,102
+search,any,looks,12,too close,31
+search,any,own,0,head,25
+search,any,own,0,departments,0
+search,any,own,0,mix,78
+search,any,own,0,too close,23
+search,any,own,1,head,21
+search,any,own,1,departments,1
+search,any,own,1,mix,88
+search,any,own,1,too close,16
+search,any,own,2,head,21
+search,any,own,2,departments,6
+search,any,own,2,mix,87
+search,any,own,2,too close,12
+search,any,own,3,head,21
+search,any,own,3,departments,12
+search,any,own,3,mix,71
+search,any,own,3,too close,22
+search,clear,all,,head,211
+search,clear,all,,departments,120
+search,clear,all,,mix,79
+search,clear,all,,too close,94
+search,clear,fog,2,head,24
+search,clear,fog,2,departments,0
+search,clear,fog,2,mix,0
+search,clear,fog,2,too close,12
+search,clear,fog,3,head,24
+search,clear,fog,3,departments,0
+search,clear,fog,3,mix,0
+search,clear,fog,3,too close,12
+search,clear,fog,4,head,24
+search,clear,fog,4,departments,9
+search,clear,fog,4,mix,0
+search,clear,fog,4,too close,3
+search,clear,fog,5,head,24
+search,clear,fog,5,departments,9
+search,clear,fog,5,mix,0
+search,clear,fog,5,too close,3
+search,clear,fog,6,head,22
+search,clear,fog,6,departments,9
+search,clear,fog,6,mix,0
+search,clear,fog,6,too close,5
+search,clear,fog,7,head,20
+search,clear,fog,7,departments,10
+search,clear,fog,7,mix,0
+search,clear,fog,7,too close,6
+search,clear,fog,8,head,18
+search,clear,fog,8,departments,12
+search,clear,fog,8,mix,1
+search,clear,fog,8,too close,5
+search,clear,fog,9,head,17
+search,clear,fog,9,departments,11
+search,clear,fog,9,mix,1
+search,clear,fog,9,too close,7
+search,clear,fog,10,head,14
+search,clear,fog,10,departments,11
+search,clear,fog,10,mix,3
+search,clear,fog,10,too close,8
+search,clear,fog,11,head,9
+search,clear,fog,11,departments,11
+search,clear,fog,11,mix,8
+search,clear,fog,11,too close,8
+search,clear,fog,12,head,7
+search,clear,fog,12,departments,11
+search,clear,fog,12,mix,13
+search,clear,fog,12,too close,5
+search,clear,fog,13,head,3
+search,clear,fog,13,departments,10
+search,clear,fog,13,mix,16
+search,clear,fog,13,too close,7
+search,clear,fog,14,head,3
+search,clear,fog,14,departments,9
+search,clear,fog,14,mix,18
+search,clear,fog,14,too close,6
+search,clear,fog,15,head,2
+search,clear,fog,15,departments,8
+search,clear,fog,15,mix,19
+search,clear,fog,15,too close,7
+search,clear,links,0,head,0
+search,clear,links,0,departments,93
+search,clear,links,0,mix,21
+search,clear,links,0,too close,54
+search,clear,links,1,head,88
+search,clear,links,1,departments,27
+search,clear,links,1,mix,29
+search,clear,links,1,too close,24
+search,clear,links,2,head,123
+search,clear,links,2,departments,0
+search,clear,links,2,mix,29
+search,clear,links,2,too close,16
+search,clear,looks,6,head,83
+search,clear,looks,6,departments,50
+search,clear,looks,6,mix,2
+search,clear,looks,6,too close,33
+search,clear,looks,9,head,67
+search,clear,looks,9,departments,38
+search,clear,looks,9,mix,32
+search,clear,looks,9,too close,31
+search,clear,looks,12,head,61
+search,clear,looks,12,departments,32
+search,clear,looks,12,mix,45
+search,clear,looks,12,too close,30
+search,clear,own,0,head,65
+search,clear,own,0,departments,0
+search,clear,own,0,mix,27
+search,clear,own,0,too close,34
+search,clear,own,1,head,60
+search,clear,own,1,departments,23
+search,clear,own,1,mix,24
+search,clear,own,1,too close,19
+search,clear,own,2,head,46
+search,clear,own,2,departments,39
+search,clear,own,2,mix,17
+search,clear,own,2,too close,24
+search,clear,own,3,head,40
+search,clear,own,3,departments,58
+search,clear,own,3,mix,11
+search,clear,own,3,too close,17
+search,twice,all,,head,315
+search,twice,all,,departments,91
+search,twice,all,,mix,3
+search,twice,all,,too close,95
+search,twice,fog,2,head,30
+search,twice,fog,2,departments,0
+search,twice,fog,2,mix,0
+search,twice,fog,2,too close,6
+search,twice,fog,3,head,26
+search,twice,fog,3,departments,0
+search,twice,fog,3,mix,0
+search,twice,fog,3,too close,10
+search,twice,fog,4,head,25
+search,twice,fog,4,departments,0
+search,twice,fog,4,mix,0
+search,twice,fog,4,too close,11
+search,twice,fog,5,head,23
+search,twice,fog,5,departments,0
+search,twice,fog,5,mix,0
+search,twice,fog,5,too close,13
+search,twice,fog,6,head,22
+search,twice,fog,6,departments,5
+search,twice,fog,6,mix,0
+search,twice,fog,6,too close,9
+search,twice,fog,7,head,23
+search,twice,fog,7,departments,6
+search,twice,fog,7,mix,0
+search,twice,fog,7,too close,7
+search,twice,fog,8,head,22
+search,twice,fog,8,departments,9
+search,twice,fog,8,mix,1
+search,twice,fog,8,too close,4
+search,twice,fog,9,head,20
+search,twice,fog,9,departments,9
+search,twice,fog,9,mix,2
+search,twice,fog,9,too close,5
+search,twice,fog,10,head,21
+search,twice,fog,10,departments,9
+search,twice,fog,10,mix,0
+search,twice,fog,10,too close,6
+search,twice,fog,11,head,20
+search,twice,fog,11,departments,9
+search,twice,fog,11,mix,0
+search,twice,fog,11,too close,7
+search,twice,fog,12,head,21
+search,twice,fog,12,departments,9
+search,twice,fog,12,mix,0
+search,twice,fog,12,too close,6
+search,twice,fog,13,head,20
+search,twice,fog,13,departments,11
+search,twice,fog,13,mix,0
+search,twice,fog,13,too close,5
+search,twice,fog,14,head,20
+search,twice,fog,14,departments,12
+search,twice,fog,14,mix,0
+search,twice,fog,14,too close,4
+search,twice,fog,15,head,22
+search,twice,fog,15,departments,12
+search,twice,fog,15,mix,0
+search,twice,fog,15,too close,2
+search,twice,links,0,head,38
+search,twice,links,0,departments,83
+search,twice,links,0,mix,0
+search,twice,links,0,too close,47
+search,twice,links,1,head,113
+search,twice,links,1,departments,8
+search,twice,links,1,mix,3
+search,twice,links,1,too close,44
+search,twice,links,2,head,164
+search,twice,links,2,departments,0
+search,twice,links,2,mix,0
+search,twice,links,2,too close,4
+search,twice,looks,6,head,113
+search,twice,looks,6,departments,30
+search,twice,looks,6,mix,0
+search,twice,looks,6,too close,25
+search,twice,looks,9,head,102
+search,twice,looks,9,departments,31
+search,twice,looks,9,mix,1
+search,twice,looks,9,too close,34
+search,twice,looks,12,head,100
+search,twice,looks,12,departments,30
+search,twice,looks,12,mix,2
+search,twice,looks,12,too close,36
+search,twice,own,0,head,116
+search,twice,own,0,departments,0
+search,twice,own,0,mix,0
+search,twice,own,0,too close,10
+search,twice,own,1,head,85
+search,twice,own,1,departments,28
+search,twice,own,1,mix,0
+search,twice,own,1,too close,13
+search,twice,own,2,head,59
+search,twice,own,2,departments,29
+search,twice,own,2,mix,0
+search,twice,own,2,too close,38
+search,twice,own,3,head,55
+search,twice,own,3,departments,34
+search,twice,own,3,mix,3
+search,twice,own,3,too close,34
+decide,any,all,,alone,0
+decide,any,all,,advice,541
+decide,any,all,,together,461
+decide,any,all,,alone-ai,37
+decide,any,all,,too close,2097
+decide,any,fog,2,alone,0
+decide,any,fog,2,advice,116
+decide,any,fog,2,together,1
+decide,any,fog,2,alone-ai,0
+decide,any,fog,2,too close,107
+decide,any,fog,3,alone,0
+decide,any,fog,3,advice,113
+decide,any,fog,3,together,0
+decide,any,fog,3,alone-ai,0
+decide,any,fog,3,too close,111
+decide,any,fog,4,alone,0
+decide,any,fog,4,advice,108
+decide,any,fog,4,together,2
+decide,any,fog,4,alone-ai,0
+decide,any,fog,4,too close,114
+decide,any,fog,5,alone,0
+decide,any,fog,5,advice,78
+decide,any,fog,5,together,13
+decide,any,fog,5,alone-ai,0
+decide,any,fog,5,too close,133
+decide,any,fog,6,alone,0
+decide,any,fog,6,advice,49
+decide,any,fog,6,together,29
+decide,any,fog,6,alone-ai,0
+decide,any,fog,6,too close,146
+decide,any,fog,7,alone,0
+decide,any,fog,7,advice,29
+decide,any,fog,7,together,34
+decide,any,fog,7,alone-ai,0
+decide,any,fog,7,too close,161
+decide,any,fog,8,alone,0
+decide,any,fog,8,advice,16
+decide,any,fog,8,together,42
+decide,any,fog,8,alone-ai,0
+decide,any,fog,8,too close,166
+decide,any,fog,9,alone,0
+decide,any,fog,9,advice,11
+decide,any,fog,9,together,43
+decide,any,fog,9,alone-ai,0
+decide,any,fog,9,too close,170
+decide,any,fog,10,alone,0
+decide,any,fog,10,advice,8
+decide,any,fog,10,together,48
+decide,any,fog,10,alone-ai,1
+decide,any,fog,10,too close,167
+decide,any,fog,11,alone,0
+decide,any,fog,11,advice,3
+decide,any,fog,11,together,50
+decide,any,fog,11,alone-ai,4
+decide,any,fog,11,too close,167
+decide,any,fog,12,alone,0
+decide,any,fog,12,advice,2
+decide,any,fog,12,together,53
+decide,any,fog,12,alone-ai,4
+decide,any,fog,12,too close,165
+decide,any,fog,13,alone,0
+decide,any,fog,13,advice,2
+decide,any,fog,13,together,48
+decide,any,fog,13,alone-ai,7
+decide,any,fog,13,too close,167
+decide,any,fog,14,alone,0
+decide,any,fog,14,advice,1
+decide,any,fog,14,together,47
+decide,any,fog,14,alone-ai,11
+decide,any,fog,14,too close,165
+decide,any,fog,15,alone,0
+decide,any,fog,15,advice,5
+decide,any,fog,15,together,51
+decide,any,fog,15,alone-ai,10
+decide,any,fog,15,too close,158
+decide,any,k,2,alone,0
+decide,any,k,2,advice,116
+decide,any,k,2,together,267
+decide,any,k,2,alone-ai,37
+decide,any,k,2,too close,364
+decide,any,k,4,alone,0
+decide,any,k,4,advice,253
+decide,any,k,4,together,175
+decide,any,k,4,alone-ai,0
+decide,any,k,4,too close,356
+decide,any,k,6,alone,0
+decide,any,k,6,advice,130
+decide,any,k,6,together,15
+decide,any,k,6,alone-ai,0
+decide,any,k,6,too close,639
+decide,any,k,8,alone,0
+decide,any,k,8,advice,42
+decide,any,k,8,together,4
+decide,any,k,8,alone-ai,0
+decide,any,k,8,too close,738
+decide,any,cases,100,alone,0
+decide,any,cases,100,advice,90
+decide,any,cases,100,together,10
+decide,any,cases,100,alone-ai,0
+decide,any,cases,100,too close,292
+decide,any,cases,200,alone,0
+decide,any,cases,200,advice,75
+decide,any,cases,200,together,48
+decide,any,cases,200,alone-ai,0
+decide,any,cases,200,too close,269
+decide,any,cases,300,alone,0
+decide,any,cases,300,advice,63
+decide,any,cases,300,together,62
+decide,any,cases,300,alone-ai,1
+decide,any,cases,300,too close,266
+decide,any,cases,400,alone,0
+decide,any,cases,400,advice,67
+decide,any,cases,400,together,63
+decide,any,cases,400,alone-ai,1
+decide,any,cases,400,too close,261
+decide,any,cases,500,alone,0
+decide,any,cases,500,advice,67
+decide,any,cases,500,together,64
+decide,any,cases,500,alone-ai,3
+decide,any,cases,500,too close,258
+decide,any,cases,600,alone,0
+decide,any,cases,600,advice,60
+decide,any,cases,600,together,66
+decide,any,cases,600,alone-ai,9
+decide,any,cases,600,too close,257
+decide,any,cases,700,alone,0
+decide,any,cases,700,advice,53
+decide,any,cases,700,together,69
+decide,any,cases,700,alone-ai,9
+decide,any,cases,700,too close,261
+decide,any,cases,800,alone,0
+decide,any,cases,800,advice,66
+decide,any,cases,800,together,79
+decide,any,cases,800,alone-ai,14
+decide,any,cases,800,too close,233
+decide,any,turb,0,alone,0
+decide,any,turb,0,advice,67
+decide,any,turb,0,together,65
+decide,any,turb,0,alone-ai,19
+decide,any,turb,0,too close,297
+decide,any,turb,5,alone,0
+decide,any,turb,5,advice,76
+decide,any,turb,5,together,72
+decide,any,turb,5,alone-ai,12
+decide,any,turb,5,too close,288
+decide,any,turb,10,alone,0
+decide,any,turb,10,advice,62
+decide,any,turb,10,together,70
+decide,any,turb,10,alone-ai,4
+decide,any,turb,10,too close,312
+decide,any,turb,15,alone,0
+decide,any,turb,15,advice,80
+decide,any,turb,15,together,60
+decide,any,turb,15,alone-ai,1
+decide,any,turb,15,too close,307
+decide,any,turb,20,alone,0
+decide,any,turb,20,advice,85
+decide,any,turb,20,together,71
+decide,any,turb,20,alone-ai,1
+decide,any,turb,20,too close,291
+decide,any,turb,25,alone,0
+decide,any,turb,25,advice,89
+decide,any,turb,25,together,64
+decide,any,turb,25,alone-ai,0
+decide,any,turb,25,too close,295
+decide,any,turb,30,alone,0
+decide,any,turb,30,advice,82
+decide,any,turb,30,together,59
+decide,any,turb,30,alone-ai,0
+decide,any,turb,30,too close,307
+decide,clear,all,,alone,2
+decide,clear,all,,advice,634
+decide,clear,all,,together,303
+decide,clear,all,,alone-ai,0
+decide,clear,all,,too close,2197
+decide,clear,fog,2,alone,0
+decide,clear,fog,2,advice,106
+decide,clear,fog,2,together,6
+decide,clear,fog,2,alone-ai,0
+decide,clear,fog,2,too close,112
+decide,clear,fog,3,alone,0
+decide,clear,fog,3,advice,98
+decide,clear,fog,3,together,2
+decide,clear,fog,3,alone-ai,0
+decide,clear,fog,3,too close,124
+decide,clear,fog,4,alone,0
+decide,clear,fog,4,advice,91
+decide,clear,fog,4,together,2
+decide,clear,fog,4,alone-ai,0
+decide,clear,fog,4,too close,131
+decide,clear,fog,5,alone,0
+decide,clear,fog,5,advice,92
+decide,clear,fog,5,together,0
+decide,clear,fog,5,alone-ai,0
+decide,clear,fog,5,too close,132
+decide,clear,fog,6,alone,0
+decide,clear,fog,6,advice,74
+decide,clear,fog,6,together,0
+decide,clear,fog,6,alone-ai,0
+decide,clear,fog,6,too close,150
+decide,clear,fog,7,alone,0
+decide,clear,fog,7,advice,49
+decide,clear,fog,7,together,2
+decide,clear,fog,7,alone-ai,0
+decide,clear,fog,7,too close,173
+decide,clear,fog,8,alone,0
+decide,clear,fog,8,advice,34
+decide,clear,fog,8,together,11
+decide,clear,fog,8,alone-ai,0
+decide,clear,fog,8,too close,179
+decide,clear,fog,9,alone,0
+decide,clear,fog,9,advice,29
+decide,clear,fog,9,together,22
+decide,clear,fog,9,alone-ai,0
+decide,clear,fog,9,too close,173
+decide,clear,fog,10,alone,0
+decide,clear,fog,10,advice,18
+decide,clear,fog,10,together,30
+decide,clear,fog,10,alone-ai,0
+decide,clear,fog,10,too close,176
+decide,clear,fog,11,alone,0
+decide,clear,fog,11,advice,12
+decide,clear,fog,11,together,35
+decide,clear,fog,11,alone-ai,0
+decide,clear,fog,11,too close,177
+decide,clear,fog,12,alone,2
+decide,clear,fog,12,advice,7
+decide,clear,fog,12,together,36
+decide,clear,fog,12,alone-ai,0
+decide,clear,fog,12,too close,179
+decide,clear,fog,13,alone,0
+decide,clear,fog,13,advice,9
+decide,clear,fog,13,together,50
+decide,clear,fog,13,alone-ai,0
+decide,clear,fog,13,too close,165
+decide,clear,fog,14,alone,0
+decide,clear,fog,14,advice,9
+decide,clear,fog,14,together,52
+decide,clear,fog,14,alone-ai,0
+decide,clear,fog,14,too close,163
+decide,clear,fog,15,alone,0
+decide,clear,fog,15,advice,6
+decide,clear,fog,15,together,55
+decide,clear,fog,15,alone-ai,0
+decide,clear,fog,15,too close,163
+decide,clear,k,2,alone,0
+decide,clear,k,2,advice,206
+decide,clear,k,2,together,261
+decide,clear,k,2,alone-ai,0
+decide,clear,k,2,too close,317
+decide,clear,k,4,alone,0
+decide,clear,k,4,advice,331
+decide,clear,k,4,together,27
+decide,clear,k,4,alone-ai,0
+decide,clear,k,4,too close,426
+decide,clear,k,6,alone,0
+decide,clear,k,6,advice,76
+decide,clear,k,6,together,7
+decide,clear,k,6,alone-ai,0
+decide,clear,k,6,too close,701
+decide,clear,k,8,alone,2
+decide,clear,k,8,advice,21
+decide,clear,k,8,together,8
+decide,clear,k,8,alone-ai,0
+decide,clear,k,8,too close,753
+decide,clear,cases,100,alone,1
+decide,clear,cases,100,advice,116
+decide,clear,cases,100,together,0
+decide,clear,cases,100,alone-ai,0
+decide,clear,cases,100,too close,275
+decide,clear,cases,200,alone,1
+decide,clear,cases,200,advice,95
+decide,clear,cases,200,together,13
+decide,clear,cases,200,alone-ai,0
+decide,clear,cases,200,too close,283
+decide,clear,cases,300,alone,0
+decide,clear,cases,300,advice,79
+decide,clear,cases,300,together,30
+decide,clear,cases,300,alone-ai,0
+decide,clear,cases,300,too close,283
+decide,clear,cases,400,alone,0
+decide,clear,cases,400,advice,76
+decide,clear,cases,400,together,42
+decide,clear,cases,400,alone-ai,0
+decide,clear,cases,400,too close,274
+decide,clear,cases,500,alone,0
+decide,clear,cases,500,advice,67
+decide,clear,cases,500,together,47
+decide,clear,cases,500,alone-ai,0
+decide,clear,cases,500,too close,278
+decide,clear,cases,600,alone,0
+decide,clear,cases,600,advice,59
+decide,clear,cases,600,together,50
+decide,clear,cases,600,alone-ai,0
+decide,clear,cases,600,too close,283
+decide,clear,cases,700,alone,0
+decide,clear,cases,700,advice,73
+decide,clear,cases,700,together,58
+decide,clear,cases,700,alone-ai,0
+decide,clear,cases,700,too close,261
+decide,clear,cases,800,alone,0
+decide,clear,cases,800,advice,69
+decide,clear,cases,800,together,63
+decide,clear,cases,800,alone-ai,0
+decide,clear,cases,800,too close,260
+decide,clear,turb,0,alone,1
+decide,clear,turb,0,advice,68
+decide,clear,turb,0,together,54
+decide,clear,turb,0,alone-ai,0
+decide,clear,turb,0,too close,325
+decide,clear,turb,5,alone,0
+decide,clear,turb,5,advice,89
+decide,clear,turb,5,together,58
+decide,clear,turb,5,alone-ai,0
+decide,clear,turb,5,too close,301
+decide,clear,turb,10,alone,0
+decide,clear,turb,10,advice,80
+decide,clear,turb,10,together,41
+decide,clear,turb,10,alone-ai,0
+decide,clear,turb,10,too close,327
+decide,clear,turb,15,alone,0
+decide,clear,turb,15,advice,90
+decide,clear,turb,15,together,46
+decide,clear,turb,15,alone-ai,0
+decide,clear,turb,15,too close,312
+decide,clear,turb,20,alone,1
+decide,clear,turb,20,advice,104
+decide,clear,turb,20,together,37
+decide,clear,turb,20,alone-ai,0
+decide,clear,turb,20,too close,306
+decide,clear,turb,25,alone,0
+decide,clear,turb,25,advice,101
+decide,clear,turb,25,together,41
+decide,clear,turb,25,alone-ai,0
+decide,clear,turb,25,too close,306
+decide,clear,turb,30,alone,0
+decide,clear,turb,30,advice,102
+decide,clear,turb,30,together,26
+decide,clear,turb,30,alone-ai,0
+decide,clear,turb,30,too close,320
+decide,twice,all,,alone,4
+decide,twice,all,,advice,967
+decide,twice,all,,together,118
+decide,twice,all,,alone-ai,0
+decide,twice,all,,too close,2047
+decide,twice,fog,2,alone,0
+decide,twice,fog,2,advice,112
+decide,twice,fog,2,together,7
+decide,twice,fog,2,alone-ai,0
+decide,twice,fog,2,too close,105
+decide,twice,fog,3,alone,0
+decide,twice,fog,3,advice,110
+decide,twice,fog,3,together,2
+decide,twice,fog,3,alone-ai,0
+decide,twice,fog,3,too close,112
+decide,twice,fog,4,alone,0
+decide,twice,fog,4,advice,114
+decide,twice,fog,4,together,1
+decide,twice,fog,4,alone-ai,0
+decide,twice,fog,4,too close,109
+decide,twice,fog,5,alone,0
+decide,twice,fog,5,advice,112
+decide,twice,fog,5,together,1
+decide,twice,fog,5,alone-ai,0
+decide,twice,fog,5,too close,111
+decide,twice,fog,6,alone,0
+decide,twice,fog,6,advice,91
+decide,twice,fog,6,together,1
+decide,twice,fog,6,alone-ai,0
+decide,twice,fog,6,too close,132
+decide,twice,fog,7,alone,0
+decide,twice,fog,7,advice,90
+decide,twice,fog,7,together,1
+decide,twice,fog,7,alone-ai,0
+decide,twice,fog,7,too close,133
+decide,twice,fog,8,alone,0
+decide,twice,fog,8,advice,71
+decide,twice,fog,8,together,1
+decide,twice,fog,8,alone-ai,0
+decide,twice,fog,8,too close,152
+decide,twice,fog,9,alone,0
+decide,twice,fog,9,advice,60
+decide,twice,fog,9,together,2
+decide,twice,fog,9,alone-ai,0
+decide,twice,fog,9,too close,162
+decide,twice,fog,10,alone,1
+decide,twice,fog,10,advice,53
+decide,twice,fog,10,together,3
+decide,twice,fog,10,alone-ai,0
+decide,twice,fog,10,too close,167
+decide,twice,fog,11,alone,0
+decide,twice,fog,11,advice,38
+decide,twice,fog,11,together,10
+decide,twice,fog,11,alone-ai,0
+decide,twice,fog,11,too close,176
+decide,twice,fog,12,alone,0
+decide,twice,fog,12,advice,38
+decide,twice,fog,12,together,14
+decide,twice,fog,12,alone-ai,0
+decide,twice,fog,12,too close,172
+decide,twice,fog,13,alone,0
+decide,twice,fog,13,advice,33
+decide,twice,fog,13,together,22
+decide,twice,fog,13,alone-ai,0
+decide,twice,fog,13,too close,169
+decide,twice,fog,14,alone,1
+decide,twice,fog,14,advice,23
+decide,twice,fog,14,together,28
+decide,twice,fog,14,alone-ai,0
+decide,twice,fog,14,too close,172
+decide,twice,fog,15,alone,2
+decide,twice,fog,15,advice,22
+decide,twice,fog,15,together,25
+decide,twice,fog,15,alone-ai,0
+decide,twice,fog,15,too close,175
+decide,twice,k,2,alone,0
+decide,twice,k,2,advice,314
+decide,twice,k,2,together,101
+decide,twice,k,2,alone-ai,0
+decide,twice,k,2,too close,369
+decide,twice,k,4,alone,0
+decide,twice,k,4,advice,487
+decide,twice,k,4,together,2
+decide,twice,k,4,alone-ai,0
+decide,twice,k,4,too close,295
+decide,twice,k,6,alone,0
+decide,twice,k,6,advice,135
+decide,twice,k,6,together,2
+decide,twice,k,6,alone-ai,0
+decide,twice,k,6,too close,647
+decide,twice,k,8,alone,4
+decide,twice,k,8,advice,31
+decide,twice,k,8,together,13
+decide,twice,k,8,alone-ai,0
+decide,twice,k,8,too close,736
+decide,twice,cases,100,alone,2
+decide,twice,cases,100,advice,149
+decide,twice,cases,100,together,1
+decide,twice,cases,100,alone-ai,0
+decide,twice,cases,100,too close,240
+decide,twice,cases,200,alone,1
+decide,twice,cases,200,advice,131
+decide,twice,cases,200,together,1
+decide,twice,cases,200,alone-ai,0
+decide,twice,cases,200,too close,259
+decide,twice,cases,300,alone,0
+decide,twice,cases,300,advice,133
+decide,twice,cases,300,together,6
+decide,twice,cases,300,alone-ai,0
+decide,twice,cases,300,too close,253
+decide,twice,cases,400,alone,1
+decide,twice,cases,400,advice,123
+decide,twice,cases,400,together,7
+decide,twice,cases,400,alone-ai,0
+decide,twice,cases,400,too close,261
+decide,twice,cases,500,alone,0
+decide,twice,cases,500,advice,107
+decide,twice,cases,500,together,18
+decide,twice,cases,500,alone-ai,0
+decide,twice,cases,500,too close,267
+decide,twice,cases,600,alone,0
+decide,twice,cases,600,advice,103
+decide,twice,cases,600,together,21
+decide,twice,cases,600,alone-ai,0
+decide,twice,cases,600,too close,268
+decide,twice,cases,700,alone,0
+decide,twice,cases,700,advice,108
+decide,twice,cases,700,together,31
+decide,twice,cases,700,alone-ai,0
+decide,twice,cases,700,too close,253
+decide,twice,cases,800,alone,0
+decide,twice,cases,800,advice,113
+decide,twice,cases,800,together,33
+decide,twice,cases,800,alone-ai,0
+decide,twice,cases,800,too close,246
+decide,twice,turb,0,alone,0
+decide,twice,turb,0,advice,132
+decide,twice,turb,0,together,25
+decide,twice,turb,0,alone-ai,0
+decide,twice,turb,0,too close,291
+decide,twice,turb,5,alone,0
+decide,twice,turb,5,advice,135
+decide,twice,turb,5,together,22
+decide,twice,turb,5,alone-ai,0
+decide,twice,turb,5,too close,291
+decide,twice,turb,10,alone,2
+decide,twice,turb,10,advice,132
+decide,twice,turb,10,together,20
+decide,twice,turb,10,alone-ai,0
+decide,twice,turb,10,too close,294
+decide,twice,turb,15,alone,1
+decide,twice,turb,15,advice,138
+decide,twice,turb,15,together,10
+decide,twice,turb,15,alone-ai,0
+decide,twice,turb,15,too close,299
+decide,twice,turb,20,alone,0
+decide,twice,turb,20,advice,138
+decide,twice,turb,20,together,15
+decide,twice,turb,20,alone-ai,0
+decide,twice,turb,20,too close,295
+decide,twice,turb,25,alone,1
+decide,twice,turb,25,advice,146
+decide,twice,turb,25,together,13
+decide,twice,turb,25,alone-ai,0
+decide,twice,turb,25,too close,288
+decide,twice,turb,30,alone,0
+decide,twice,turb,30,advice,146
+decide,twice,turb,30,together,13
+decide,twice,turb,30,alone-ai,0
+decide,twice,turb,30,too close,289

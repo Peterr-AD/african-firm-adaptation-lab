@@ -1,0 +1,3348 @@
+{
+ "code": "IT.NET.USER.ZS",
+ "api_source_id": 2,
+ "url": "https://api.worldbank.org/v2/country/NGA;KEN;GHA;ZAF;RWA;ETH;SEN;TZA/indicator/IT.NET.USER.ZS?source=2&date=2000:2026&format=json&per_page=1000",
+ "retrieved_utc": "2026-10-23T15:17:20+00:00",
+ "pages": [
+  [
+   {
+    "page": 1,
+    "pages": 1,
+    "per_page": 1000,
+    "total": 208,
+    "sourceid": "2",
+    "lastupdated": "2026-10-08"
+   },
+   [
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2024",
+     "value": 21.94129944,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2023",
+     "value": 20.33749962,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2022",
+     "value": 17.9836998,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2021",
+     "value": 16.6981031,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2020",
+     "value": 16.06959915,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2019",
+     "value": 15.98460007,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2018",
+     "value": 15.88619995,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2017",
+     "value": 15.62440014,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2016",
+     "value": 15.3669238595896,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2015",
+     "value": 13.8551755555556,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2014",
+     "value": 7.699999809,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2013",
+     "value": 4.599999905,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2012",
+     "value": 2.900000095,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2011",
+     "value": 1.100000024,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2010",
+     "value": 0.75,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2009",
+     "value": 0.540000021,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2008",
+     "value": 0.449999988,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2007",
+     "value": 0.37,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2006",
+     "value": 0.310592656856176,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2005",
+     "value": 0.219659818999505,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2004",
+     "value": 0.155334520794722,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2003",
+     "value": 0.105811658802603,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2002",
+     "value": 0.0724022618698295,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2001",
+     "value": 0.0371623810686744,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ET",
+      "value": "Ethiopia"
+     },
+     "countryiso3code": "ETH",
+     "date": "2000",
+     "value": 0.0152637672082567,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2024",
+     "value": 72.17569733,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2023",
+     "value": 70.67430115,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2022",
+     "value": 69.91329956,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2021",
+     "value": 68.6,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2020",
+     "value": 62.51760101,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2019",
+     "value": 22.0732,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2018",
+     "value": 43,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2017",
+     "value": 37.88420105,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2016",
+     "value": 28,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2015",
+     "value": 23,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2014",
+     "value": 19,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2013",
+     "value": 15,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2012",
+     "value": 10.6,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2011",
+     "value": 9,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2010",
+     "value": 7.8,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2009",
+     "value": 5.44,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2008",
+     "value": 4.27,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2007",
+     "value": 3.85,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2006",
+     "value": 2.72317597313987,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2005",
+     "value": 1.83119746104616,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2004",
+     "value": 1.71679770389504,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2003",
+     "value": 1.19305791098328,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2002",
+     "value": 0.830284033818738,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2001",
+     "value": 0.200008060324831,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "GH",
+      "value": "Ghana"
+     },
+     "countryiso3code": "GHA",
+     "date": "2000",
+     "value": 0.153615297625799,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2024",
+     "value": 34.97622513,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2023",
+     "value": 32.07040024,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2022",
+     "value": 29.40589905,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2021",
+     "value": 26.96290016,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2020",
+     "value": 24.7227993,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2019",
+     "value": 22.6687733618171,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2018",
+     "value": 19.5,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2017",
+     "value": 17.82710075,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2016",
+     "value": 16.6,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2015",
+     "value": 16.5878548475992,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2014",
+     "value": 16.5,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2013",
+     "value": 13,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2012",
+     "value": 10.5,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2011",
+     "value": 8.800000191,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2010",
+     "value": 7.2,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2009",
+     "value": 6.1,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2008",
+     "value": 5.199999809,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2007",
+     "value": 4.400000095,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2006",
+     "value": 3.599999905,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2005",
+     "value": 3.101900101,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2004",
+     "value": 3.0235280420962,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2003",
+     "value": 2.94190286101524,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2002",
+     "value": 1.20777388492125,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2001",
+     "value": 0.619782266151425,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "KE",
+      "value": "Kenya"
+     },
+     "countryiso3code": "KEN",
+     "date": "2000",
+     "value": 0.318059713612037,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2024",
+     "value": 41.21139908,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2023",
+     "value": 40.06399918,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2022",
+     "value": 39.14720154,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2021",
+     "value": 35.50979996,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2020",
+     "value": 31.88879967,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2019",
+     "value": 29.74410057,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2018",
+     "value": 27.74370003,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2017",
+     "value": 25.87789917,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2016",
+     "value": 24.13750076,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2015",
+     "value": 22.51420021,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2014",
+     "value": 21,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2013",
+     "value": 19.10000038,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2012",
+     "value": 16.10000038,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2011",
+     "value": 13.80000019,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2010",
+     "value": 11.5,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2009",
+     "value": 9.300000191,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2008",
+     "value": 8,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2007",
+     "value": 6.769999981,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2006",
+     "value": 5.54503608300536,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2005",
+     "value": 3.54915571796492,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2004",
+     "value": 1.28613764134527,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2003",
+     "value": 0.558576244860521,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2002",
+     "value": 0.320461975542327,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2001",
+     "value": 0.089901370457273,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "NG",
+      "value": "Nigeria"
+     },
+     "countryiso3code": "NGA",
+     "date": "2000",
+     "value": 0.0640808079494101,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2024",
+     "value": 31.70330048,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2023",
+     "value": 28.80579948,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2022",
+     "value": 28.01679993,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2021",
+     "value": 24.4416008,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2020",
+     "value": 23.8,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2019",
+     "value": 21.3579998,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2018",
+     "value": 19.16659927,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2017",
+     "value": 17.2,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2016",
+     "value": 14.63710022,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2015",
+     "value": 12.45600033,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2014",
+     "value": 10.60000038,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2013",
+     "value": 9,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2012",
+     "value": 8.023900032,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2011",
+     "value": 7,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2010",
+     "value": 8,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2009",
+     "value": 7.7,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2008",
+     "value": 4.5,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2007",
+     "value": 2.115400076,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2006",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2005",
+     "value": 0.555999994,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2004",
+     "value": 0.43085424337006,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2003",
+     "value": 0.356918467272361,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2002",
+     "value": 0.292784718792575,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2001",
+     "value": 0.240672409832383,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "RW",
+      "value": "Rwanda"
+     },
+     "countryiso3code": "RWA",
+     "date": "2000",
+     "value": 0.0628314595107164,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2024",
+     "value": 60.11780167,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2023",
+     "value": 59.18740082,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2022",
+     "value": 56.82830048,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2021",
+     "value": 55.04040146,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2020",
+     "value": 53.30879974,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2019",
+     "value": 43.37969971,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2018",
+     "value": 35.29999924,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2017",
+     "value": 29.64310074,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2016",
+     "value": 25.66480064,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2015",
+     "value": 21.70000076,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2014",
+     "value": 17.70000076,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2013",
+     "value": 13.10000038,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2012",
+     "value": 10.80000019,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2011",
+     "value": 9.800000191,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2010",
+     "value": 8,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2009",
+     "value": 7.5,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2008",
+     "value": 7.119999886,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2007",
+     "value": 6.889999866,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2006",
+     "value": 5.61173865217952,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2005",
+     "value": 4.78668408310535,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2004",
+     "value": 4.38602398008563,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2003",
+     "value": 2.10143642986685,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2002",
+     "value": 1.00645453672323,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2001",
+     "value": 0.983794058848003,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "SN",
+      "value": "Senegal"
+     },
+     "countryiso3code": "SEN",
+     "date": "2000",
+     "value": 0.403967485868965,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2024",
+     "value": 31.16209984,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2023",
+     "value": 28.43190002,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2022",
+     "value": 26.86059952,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2021",
+     "value": 22.87540054,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2020",
+     "value": 19.48139954,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2019",
+     "value": 16.59090042,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2018",
+     "value": 15.49069977,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2017",
+     "value": 14.46339989,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2016",
+     "value": 13.5042328468919,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2015",
+     "value": 10,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2014",
+     "value": 7,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2013",
+     "value": 4.400000095,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2012",
+     "value": 3.950000048,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2011",
+     "value": 3.200000048,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2010",
+     "value": 2.900000095,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2009",
+     "value": 2.400000095,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2008",
+     "value": 1.899999976,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2007",
+     "value": 1.6,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2006",
+     "value": 1.299999952,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2005",
+     "value": 1.100000024,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2004",
+     "value": 0.87757497099259,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2003",
+     "value": 0.676962856510303,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2002",
+     "value": 0.222484413923909,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2001",
+     "value": 0.171300350668948,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "TZ",
+      "value": "Tanzania"
+     },
+     "countryiso3code": "TZA",
+     "date": "2000",
+     "value": 0.11719444010825,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2025",
+     "value": null,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2024",
+     "value": 78.35759735,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2023",
+     "value": 78.33670044,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2022",
+     "value": 78.29319763,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2021",
+     "value": 74.96859741,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2020",
+     "value": 72.1128006,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2019",
+     "value": 69.69689941,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2018",
+     "value": 62.40000153,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2017",
+     "value": 56.16740036,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2016",
+     "value": 54,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2015",
+     "value": 51.91910172,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2014",
+     "value": 49,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2013",
+     "value": 46.5,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2012",
+     "value": 41,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2011",
+     "value": 33.97,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2010",
+     "value": 24,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2009",
+     "value": 10,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2008",
+     "value": 8.43,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2007",
+     "value": 8.06537517355504,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2006",
+     "value": 7.60713967477381,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2005",
+     "value": 7.48854252992921,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2004",
+     "value": 8.4251186825406,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2003",
+     "value": 7.00769172611251,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2002",
+     "value": 6.71032243705404,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2001",
+     "value": 6.34661931839768,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    },
+    {
+     "indicator": {
+      "id": "IT.NET.USER.ZS",
+      "value": "Individuals using the Internet (% of population)"
+     },
+     "country": {
+      "id": "ZA",
+      "value": "South Africa"
+     },
+     "countryiso3code": "ZAF",
+     "date": "2000",
+     "value": 5.34855973203537,
+     "unit": "",
+     "obs_status": "",
+     "decimal": 0
+    }
+   ]
+  ]
+ ]
+}
