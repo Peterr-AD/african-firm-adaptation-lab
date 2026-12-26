@@ -321,6 +321,34 @@ def test_links_work_in_a_subfolder(chromium, site):
     page.context.close()
 
 
+def test_only_the_cards_open_a_new_tab(chromium, site):
+    page = open_page(chromium, site)
+    a = json.loads(ADDRESSES.read_text(encoding="utf-8"))
+    cards = ["summary.pdf", "paper.pdf", a["repository"]] + [a["dashboard"]["address"]] * a["dashboard"]["online"]
+    assert page.evaluate("[...document.querySelectorAll('.links a')].map((e) => e.getAttribute('href'))") == cards
+    assert page.evaluate("[...document.querySelectorAll('.links a')].map((e) => [e.target, e.rel])") == [["_blank", "noopener"]] * len(cards)
+    assert page.locator("a[target]").count() == len(cards)                               # the menu and the links inside the page stay in this tab
+    for i in range(len(cards)):
+        card = page.locator(".links a").nth(i)
+        assert card.text_content().endswith(", opens in a new tab")
+        assert card.locator(".unseen").evaluate("(e) => e.offsetWidth * e.offsetHeight") == 1   # for screen readers, not for the eye
+    with page.context.expect_page():
+        page.locator(".links a").first.click()
+    assert page.url == site
+    page.context.close()
+
+
+@pytest.mark.parametrize("width, in_a_row", ((1920, 4), (1312, 4), (1101, 4), (1100, 2), (900, 2), (761, 2), (760, 1), (390, 1)))
+def test_the_rows_of_cards(chromium, site, width, in_a_row):
+    page = open_page(chromium, site, width)
+    boxes = page.locator(".links a").evaluate_all("(all) => all.map((e) => { const r = e.getBoundingClientRect(); return [r.top, r.width, r.height]; })")
+    rows = [boxes[i:i + in_a_row] for i in range(0, len(boxes), in_a_row)]
+    assert all(box == pytest.approx(row[0], abs=0.5) for row in rows for box in row)     # beside each other, equally wide and high
+    assert all(b[0][0] >= a[0][0] + a[0][2] for a, b in zip(rows, rows[1:]))             # and each row below the one before
+    assert [x for x in look.layout(page) if "outside" in x or "than its box" in x] == []
+    page.context.close()
+
+
 def test_the_card_of_the_dashboard(tmp_path):
     away = (build(tmp_path / "a", base="/") / "index.html").read_text(encoding="utf-8")
     here = (build(tmp_path / "b", base="/", as_if_online=True) / "index.html").read_text(encoding="utf-8")

@@ -150,9 +150,9 @@ svg text{font-family:"Red Hat Text",system-ui,sans-serif}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:32px clamp(32px,6vw,88px);margin-top:32px}.two ul{margin:0;padding-left:1.1em}.two li{margin-bottom:12px}
 .marks{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;max-width:420px;margin-bottom:18px}.marks i{aspect-ratio:1;border-radius:50%;background:var(--twice)}.marks .no{background:none;border:5px solid var(--any)}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
-.links{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}.links a{display:block;background:var(--blue);color:var(--bg);text-decoration:none;padding:26px 24px 30px;transition:transform .25s}.links a:hover{transform:translateY(-4px)}
+.links{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:28px}.links a{display:block;background:var(--blue);color:var(--bg);text-decoration:none;padding:26px 24px 30px;transition:transform .25s}.links a:hover{transform:translateY(-4px)}
 .links b{display:block;font:800 24px "Red Hat Display",system-ui,sans-serif}.links span{font-size:16px}
-@media(max-width:760px){.links{grid-template-columns:1fr}}
+@media(max-width:1100px){.links{grid-template-columns:1fr 1fr}}@media(max-width:760px){.links{grid-template-columns:1fr}}
 footer{background:var(--hero);color:#fff;padding:32px var(--side);font-size:15px}footer p{max-width:80ch;margin:0 0 6px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 

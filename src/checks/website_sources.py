@@ -86,6 +86,7 @@ SOURCES = {
         Code and data
         Full research dashboard
         Every design, setting and table
+        , opens in a new tab
         Page not found: African Firm Adaptation Lab
         There is nothing at this address.
         The link may be old or have a typing mistake.
